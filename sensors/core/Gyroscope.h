@@ -1,5 +1,7 @@
 /*
- * Copyright (C) 2024-2026 Robert Bosch GmbH
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -22,8 +24,10 @@
 #include <string>
 #include <unordered_map>
 
+#include "DynamicCalibrator.h"
 #include "ISensorThread.h"
 #include "SensorCore.h"
+#include "StillnessMonitor.h"
 
 namespace bosch {
 namespace sensors {
@@ -45,9 +49,23 @@ public:
   ~Gyroscope() = default;
 
   void init(int deviceNum) override;
+  void setOdr(int64_t samplingPeriodNs);
+
+  // ISensorValues interface: feed the bias estimator before distributing to observers.
+  void update(const std::vector<SensorValues>& values) override;
+
+  // Runtime-estimated gyro bias from the standalone zero-rate detection filter (rad/s).
+  std::array<float, 3> getEstimatedBias() const override { return mDynamicCalibrator.getBias(); }
+
+  // Attach the shared accelerometer stillness monitor used as an additional motion gate.
+  void setStillnessMonitor(const std::shared_ptr<StillnessMonitor>& monitor) {
+    mDynamicCalibrator.setStillnessMonitor(monitor);
+  }
+
+protected:
   void enableSensor(bool enable) override;
   void setSamplingRate(int64_t samplingPeriodNs, int64_t reportLatencyNs) override;
-  void setOdr(int64_t samplingPeriodNs);
+  void seedDynamicCalibrator(const std::array<float, 3>& bias) override;
 
 private:
   void writeWithPowerCheck(const std::string& file, const std::string& content);
@@ -56,15 +74,16 @@ private:
 
   const std::shared_ptr<ISensorThread> mSensorThread;
   const GyroData& mGyroData;
+  mutable DynamicCalibrator mDynamicCalibrator{BiasReference::ZeroRate};
 
   const std::string mSysfsPower = "in_anglvel_en";
   const std::string mSysfsOdr = "in_anglvel_sampling_frequency";
   const std::string mSysfsScale = "in_anglvel_scale";
-  const std::unordered_map<GyroRange, std::string> mRangeMap = {{GyroRange::RANGE_125_DEG_S, "0.003814697"},
-                                                                {GyroRange::RANGE_250_DEG_S, "0.007629395"},
-                                                                {GyroRange::RANGE_500_DEG_S, "0.015258789"},
-                                                                {GyroRange::RANGE_1000_DEG_S, "0.030517578"},
-                                                                {GyroRange::RANGE_2000_DEG_S, "0.061035156"}};
+  const std::unordered_map<GyroRange, std::string> mRangeMap = {{GyroRange::RANGE_125_DEG_S, "0.000066579"},
+                                                                {GyroRange::RANGE_250_DEG_S, "0.000133158"},
+                                                                {GyroRange::RANGE_500_DEG_S, "0.000266316"},
+                                                                {GyroRange::RANGE_1000_DEG_S, "0.000532632"},
+                                                                {GyroRange::RANGE_2000_DEG_S, "0.001065264"}};
 };
 
 }  // namespace sensors

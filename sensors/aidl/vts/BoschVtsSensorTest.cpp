@@ -1,6 +1,8 @@
 /*
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
  * Copyright (C) 2021 The Android Open Source Project
- * Copyright (C) 2025 Robert Bosch GmbH
+ * Copyright (C) 2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -21,12 +23,15 @@
 #include <android/binder_manager.h>
 #include <binder/IServiceManager.h>
 #include <binder/ProcessState.h>
+#include <dirent.h>
 #include <hardware/sensors.h>
 #include <log/log.h>
 #include <utils/SystemClock.h>
 
 #include <cinttypes>
+#include <cmath>
 #include <condition_variable>
+#include <fstream>
 #include <map>
 #include <regex>
 #include <unordered_map>
@@ -50,6 +55,42 @@ constexpr size_t kEventSize = static_cast<size_t>(ISensors::DIRECT_REPORT_SENSOR
 
 namespace {
 void checkIsOk(ndk::ScopedAStatus status) { ASSERT_TRUE(status.isOk()); }
+
+// Temperature scan elements of the Bosch IIO devices (SMI230 accelerometer, SMI240)
+std::vector<std::string> findTemperatureScanElements() {
+  static const std::string kIioDevices = "/sys/bus/iio/devices/";
+  std::vector<std::string> elements;
+  std::unique_ptr<DIR, int (*)(DIR*)> dir(opendir(kIioDevices.c_str()), closedir);
+  if (!dir) {
+    return elements;
+  }
+  for (const dirent* entry = readdir(dir.get()); entry != nullptr; entry = readdir(dir.get())) {
+    const std::string device = kIioDevices + entry->d_name + "/";
+    std::string name;
+    std::ifstream(device + "name") >> name;
+    if (name.rfind("smi", 0) != 0) {
+      continue;
+    }
+    const std::string element = device + "buffer0/in_temp_en";
+    if (std::ifstream(element).good()) {
+      elements.push_back(element);
+    }
+  }
+  return elements;
+}
+
+std::string readTrimmed(const std::string& path) {
+  std::string value;
+  std::ifstream(path) >> value;
+  return value;
+}
+
+bool writeValue(const std::string& path, const std::string& value) {
+  std::ofstream file(path);
+  file << value;
+  file.flush();
+  return file.good();
+}
 }  // namespace
 
 class BoschSensorTest : public testing::TestWithParam<std::string> {
@@ -98,6 +139,8 @@ protected:
 
   void checkDirectChVector(SensorType type, const Event::EventPayload::Vec3& lowerLimit,
                            const Event::EventPayload::Vec3& upperLimit);
+
+  void checkSensorTemperature(SensorType type);
 
   // All sensors and direct channnels used
   std::unordered_set<int32_t> mSensorHandles;
@@ -400,9 +443,69 @@ void BoschSensorTest::checkDirectChVector(SensorType type, const Event::EventPay
   EXPECT_LT(zAvg, upperLimit.z);
 }
 
+void BoschSensorTest::checkSensorTemperature(SensorType type) {
+  // VTS runs on boards sitting in an office/lab, so expect room temperature plus self-heating.
+  constexpr float kMinTemperatureC = 15.0f;
+  constexpr float kMaxTemperatureC = 60.0f;
+  SensorInfo sensorInfo{};
+
+  for (const SensorInfo& sensor : getSensorsList()) {
+    if (sensor.type == type) {
+      sensorInfo = sensor;
+      break;
+    }
+  }
+  if (!isValidType(sensorInfo.type)) {
+    // no default sensor of this type
+    return;
+  }
+
+  // Temperature additional-info frames are emitted once, synchronously, on the enable edge
+  // (Sensor::activate -> sendAdditionalInfoReport), so collection must be turned on BEFORE
+  // activate() is called or that single frame is posted before collectEvents() starts listening.
+  constexpr useconds_t kCollectionTimeoutUs = 5000 * 1000;  // 5s
+  constexpr size_t kNumEvents = 1;
+
+  getEnvironment()->setCollection(true);
+  checkIsOk(activate(sensorInfo.sensorHandle, 1));
+  std::vector<Event> events =
+    getEnvironment()->collectEvents(kCollectionTimeoutUs, kNumEvents, /*clearBeforeStart=*/false,
+                                    /*changeCollection=*/false);
+  checkIsOk(activate(sensorInfo.sensorHandle, 0));
+  getEnvironment()->setCollection(false);
+
+  bool foundTemperature = false;
+  for (const auto& ev : events) {
+    if (ev.sensorType != SensorType::ADDITIONAL_INFO || ev.payload.getTag() != Event::EventPayload::Tag::additional) {
+      continue;
+    }
+
+    const AdditionalInfo& info = ev.payload.get<Event::EventPayload::Tag::additional>();
+    if (info.type != AdditionalInfo::AdditionalInfoType::AINFO_INTERNAL_TEMPERATURE) {
+      continue;
+    }
+
+    ASSERT_EQ(info.payload.getTag(), AdditionalInfo::AdditionalInfoPayload::Tag::dataFloat);
+    const float temperature = info.payload.get<AdditionalInfo::AdditionalInfoPayload::Tag::dataFloat>().values[0];
+    ALOGD("Sensor temperature: %f", temperature);
+    EXPECT_GT(temperature, kMinTemperatureC);
+    EXPECT_LT(temperature, kMaxTemperatureC);
+    foundTemperature = true;
+  }
+
+  if (!foundTemperature) {
+    // activate() blocks until sendAdditionalInfoReport() has run, so a missing frame here means
+    // readSensorTemperature() returned false, not a race with collection start: the IIO device
+    // (e.g. SMI230's gyro) simply has no in_temp_* sysfs attributes. Not a HAL defect.
+    GTEST_SKIP() << "Sensor does not expose an internal temperature reading.";
+  }
+}
+
 // Test if sensor list contains Bosch sensor
 TEST_P(BoschSensorTest, SensorListContainsBoschSensor) {
   std::vector<SensorInfo> sensorInfoList = getSensorsList();
+  // The other tests pass vacuously without sensors, e.g. when the Bosch IIO driver failed to probe.
+  ASSERT_FALSE(sensorInfoList.empty()) << "No sensor registered, check that the Bosch IIO driver probed (dmesg)";
   for (const auto& sensor : sensorInfoList) {
     EXPECT_STREQ(sensor.vendor.c_str(), "Robert Bosch GmbH");
   }
@@ -487,6 +590,88 @@ TEST_P(BoschSensorTest, GravityCheckMultiChannelVector) {
   const Event::EventPayload::Vec3 upperLimit = {1.0, 1.0, GRAVITY_EARTH + 1.0};
   checkMultiChannelVector(SensorType::GRAVITY, lowerLimit, upperLimit);
 }
+// Test if the accelerometer reports a plausible internal temperature additional info frame
+TEST_P(BoschSensorTest, AccelerometerCheckTemperature) { checkSensorTemperature(SensorType::ACCELEROMETER); }
+
+// Test if the gyroscope reports a plausible internal temperature additional info frame
+TEST_P(BoschSensorTest, GyroscopeCheckTemperature) { checkSensorTemperature(SensorType::GYROSCOPE); }
+
+// A temperature scan element left enabled by another tool is not part of the frame layout of the
+// HAL: the HAL must disable it before it enables the buffer (SensorThread::disableOtherScanElements),
+// or the frames are longer than it expects (SMI240: the temperature comes before all axes).
+TEST_P(BoschSensorTest, AccelerometerIgnoresForeignScanElements) {
+  SensorInfo sensorInfo{};
+  for (const SensorInfo& sensor : getSensorsList()) {
+    if (sensor.type == SensorType::ACCELEROMETER) {
+      sensorInfo = sensor;
+      break;
+    }
+  }
+  if (!isValidType(sensorInfo.type)) {
+    GTEST_SKIP() << "No accelerometer.";
+  }
+  const std::vector<std::string> elements = findTemperatureScanElements();
+  if (elements.empty()) {
+    GTEST_SKIP() << "No Bosch IIO device with a temperature scan element (e.g. SMI330).";
+  }
+
+  // The scan elements can only change while the buffer is disabled, i.e. no sensor runs
+  checkIsOk(activate(sensorInfo.sensorHandle, 0));
+  usleep(100 * 1000);
+  for (const auto& element : elements) {
+    ASSERT_TRUE(writeValue(element, "1")) << "Cannot enable " << element;
+  }
+
+  // Count only the accelerometer samples: other events, such as the additional-info frames the HAL
+  // posts on the enable edge, can arrive during the collection and would end it too early.
+  constexpr useconds_t kCollectionTimeoutUs = 10 * 1000 * 1000;  // 10s
+  constexpr useconds_t kCollectionStepUs = 100 * 1000;           // 100ms
+  constexpr size_t kNumEvents = 50;
+  std::vector<Event> accel;
+  checkIsOk(activate(sensorInfo.sensorHandle, 1));
+  getEnvironment()->setCollection(true);
+  getEnvironment()->catEvents(nullptr);
+  for (useconds_t waited = 0; accel.size() < kNumEvents && waited < kCollectionTimeoutUs; waited += kCollectionStepUs) {
+    for (const auto& ev : getEnvironment()->collectEvents(kCollectionStepUs, kNumEvents, /*clearBeforeStart=*/false,
+                                                          /*changeCollection=*/false)) {
+      if (ev.sensorHandle == sensorInfo.sensorHandle && ev.payload.getTag() == Event::EventPayload::Tag::vec3) {
+        accel.push_back(ev);
+      }
+    }
+  }
+  getEnvironment()->setCollection(false);
+  checkIsOk(activate(sensorInfo.sensorHandle, 0));
+
+  std::vector<std::string> left;
+  for (const auto& element : elements) {
+    if (readTrimmed(element) != "0") {
+      left.push_back(element);
+      writeValue(element, "0");
+    }
+  }
+  for (const auto& element : left) {
+    ADD_FAILURE() << "The HAL left " << element << " enabled (ueventd rule for buffer0/in_temp_en missing?)";
+  }
+
+  // Frames of the right layout: gravity on z, and timestamps that increase and are not in the future
+  ASSERT_GE(accel.size(), kNumEvents);
+  float zSum = 0.0f;
+  const int64_t now = android::elapsedRealtimeNano();
+  for (size_t i = 0; i < accel.size(); i++) {
+    const auto& vec3 = accel[i].payload.get<Event::EventPayload::Tag::vec3>();
+    EXPECT_LT(std::abs(vec3.x), 2.0f) << "event " << i;
+    EXPECT_LT(std::abs(vec3.y), 2.0f) << "event " << i;
+    zSum += vec3.z;
+    EXPECT_LE(accel[i].timestamp, now) << "event " << i;
+    if (i > 0) {
+      EXPECT_GT(accel[i].timestamp, accel[i - 1].timestamp) << "event " << i;
+    }
+  }
+  const float zAvg = zSum / accel.size();
+  EXPECT_GT(zAvg, GRAVITY_EARTH - 1.0f);
+  EXPECT_LT(zAvg, GRAVITY_EARTH + 1.0f);
+}
+
 // Test if sensor name, vendor are as expected
 TEST_P(BoschSensorTest, ConfigCheck) {
   const std::regex smiPattern("SMI[0-9]+ BOSCH .* Sensor");

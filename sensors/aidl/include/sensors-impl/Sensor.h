@@ -1,6 +1,8 @@
 /*
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
  * Copyright (C) 2021 The Android Open Source Project
- * Copyright (C) 2025 Robert Bosch GmbH
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -57,7 +59,6 @@ public:
   const SensorInfo& getSensorInfo() const;
   void batch(int64_t samplingPeriodNs, int64_t maxReportLatencyNs);
   void activate(bool enable);
-  bool isEnabled();
   ndk::ScopedAStatus flush();
 
   ndk::ScopedAStatus setOperationMode(OperationMode mode);
@@ -81,9 +82,10 @@ private:
   bool mDirectChannelEnabled{false};
   int64_t mFlushRequestCount{0};
   int64_t mSamplingPeriodNs{0};
+  int64_t mMaxReportLatencyNs{0};
   int64_t mDirectChannelRateNs{0};
-  int64_t mNextSampleTimeNs{std::numeric_limits<int64_t>::max()};
-  int64_t mNextDirectChannelNs{std::numeric_limits<int64_t>::max()};
+  size_t mSampleCounter{0};
+  size_t mDirectSampleCounter{0};
 
   struct DirectChannel {
     bool enabled;

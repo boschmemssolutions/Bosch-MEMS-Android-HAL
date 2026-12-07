@@ -1,5 +1,7 @@
 /*
- * Copyright (C) 2024-2026 Robert Bosch GmbH
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -53,6 +55,21 @@ int ReadHandler::read(std::string& result) noexcept {
   }
   result = trim(result);
 
+  return 0;
+}
+
+int ReadHandler::readFloat(float& result) noexcept {
+  std::string data;
+  const int status = read(data);
+  if (status != 0) return status;
+
+  const char* begin = data.c_str();
+  char* end = nullptr;
+  errno = 0;
+  const float value = std::strtof(begin, &end);
+  if (end == begin || errno == ERANGE) return -1;
+
+  result = value;
   return 0;
 }
 

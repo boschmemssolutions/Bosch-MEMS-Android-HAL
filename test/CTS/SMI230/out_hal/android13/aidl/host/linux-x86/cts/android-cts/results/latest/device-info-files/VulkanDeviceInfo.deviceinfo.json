@@ -99,7 +99,7 @@
           "max_uniform_buffer_range": 1073741824,
           "max_storage_buffer_range": 1073741824,
           "max_push_constants_size": 128,
-          "max_memory_allocation_count": 484267,
+          "max_memory_allocation_count": 484259,
           "max_sampler_allocation_count": 65536,
           "buffer_image_granularity": "0x0000000000000100",
           "sparse_address_space_size": "0x0000000000000000",
@@ -293,7 +293,7 @@
         "memory_heap_count": 1,
         "memory_heaps": [
           {
-            "size": "0x00000000763ab800",
+            "size": "0x00000000763a3800",
             "flags": 1
           }
         ]

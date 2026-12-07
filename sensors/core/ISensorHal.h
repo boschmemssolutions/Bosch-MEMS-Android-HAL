@@ -1,5 +1,7 @@
 /*
- * Copyright (C) 2024 Robert Bosch GmbH
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -25,12 +27,8 @@
 namespace bosch {
 namespace sensors {
 
-/*
- * Accept sensor data with timestamp diffs > factor * expected diff.
- */
-constexpr float VALID_TIMESTAMP_FACTOR = 0.9f;
-
-constexpr float MIN_VALID_TIMESTAMP_FACTOR = 0.5f;
+constexpr size_t MAX_LOCAL_FRAMES = 32;
+constexpr size_t IIO_BUFFER_LENGTH = 32 * MAX_LOCAL_FRAMES;
 
 enum BoschSensorType {
   INVALID = -1,
@@ -76,24 +74,21 @@ struct SensorData {
   std::string driverName;
   std::string sensorName;
   std::string propertyIdentifier;
-  std::string temperatureSysfsRaw;
   BoschSensorType type;
   int32_t minDelayUs;
   int32_t maxDelayUs;
   float power;
   float range;
   float resolution;
-  float temperatureScale;
-  float temperatureOffset;
   SensorReportingMode reportMode;
   enum ScanType scanType;
 };
 
 struct SensorValues {
-  BoschSensorType type;
-  bool flushRequest;
-  int64_t timestamp;
-  std::vector<float> data;
+  BoschSensorType type{BoschSensorType::INVALID};
+  bool flushRequest{false};
+  int64_t timestamp{0};
+  std::array<float, 3> data{};
 };
 
 class ISensorValues {
@@ -123,9 +118,17 @@ public:
   virtual void activate(bool enable) = 0;
   virtual void batch(int64_t samplingPeriodNs, int64_t maxReportLatencyNs) = 0;
   virtual void flush() = 0;
+  virtual int64_t getOdrNs() const = 0;
   virtual const SensorData& getSensorData() const = 0;
   virtual const std::array<float, 9>& getRotationMatrix() const = 0;
   virtual const std::array<float, 3>& getLocationVector() const = 0;
+
+  virtual std::array<float, 3> getBias() const { return {0.0f, 0.0f, 0.0f}; }
+
+  // Runtime-estimated bias (rad/s for gyro, m/s^2 for accel) from the standalone bias estimator.
+  // Independent of getBias() (which is the static vendor-property offset). Defaults to zero for
+  // sensors without an estimator.
+  virtual std::array<float, 3> getEstimatedBias() const { return {0.0f, 0.0f, 0.0f}; }
 };
 
 }  // namespace sensors

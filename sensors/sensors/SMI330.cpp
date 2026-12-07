@@ -1,5 +1,7 @@
 /*
- * Copyright (C) 2024-2026 Robert Bosch GmbH
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -24,7 +26,6 @@ Smi330Acc::Smi330Acc(const std::shared_ptr<ISensorThread> sensorThread) : Accele
   mSensorData.driverName = "smi330";
   mSensorData.sensorName = "SMI330 BOSCH Accelerometer Sensor";
   mSensorData.propertyIdentifier = "smi330";
-  mSensorData.temperatureSysfsRaw = "in_temp_raw";
   mSensorData.minDelayUs = 5000;
   mSensorData.scanType = readScanType(ScanType::DRDY);
   if ((mSensorData.scanType == ScanType::DRDY) || (mSensorData.scanType == ScanType::HW_FIFO)) {
@@ -33,15 +34,12 @@ Smi330Acc::Smi330Acc(const std::shared_ptr<ISensorThread> sensorThread) : Accele
     mSensorData.maxDelayUs = 2000000;
   }
   mSensorData.power = 0.4f;
-  mSensorData.temperatureScale = 1.0f / 512;
-  mSensorData.temperatureOffset = 23.0f * 512;
 }
 
 Smi330Gyro::Smi330Gyro(const std::shared_ptr<ISensorThread> sensorThread) : Gyroscope(sensorThread, mGyroData) {
   mSensorData.driverName = "smi330";
   mSensorData.sensorName = "SMI330 BOSCH Gyroscope Sensor";
   mSensorData.propertyIdentifier = "smi330";
-  mSensorData.temperatureSysfsRaw = "in_temp_raw";
   mSensorData.minDelayUs = 5000;
   mSensorData.scanType = readScanType(ScanType::DRDY);
   if ((mSensorData.scanType == ScanType::DRDY) || (mSensorData.scanType == ScanType::HW_FIFO)) {
@@ -50,16 +48,11 @@ Smi330Gyro::Smi330Gyro(const std::shared_ptr<ISensorThread> sensorThread) : Gyro
     mSensorData.maxDelayUs = 2000000;
   }
   mSensorData.power = 0.4f;
-  mSensorData.temperatureScale = 1.0f / 512;
-  mSensorData.temperatureOffset = 23.0f * 512;
 }
 
 Smi330LinearAcc::Smi330LinearAcc(const std::shared_ptr<SensorCore> accel, const std::shared_ptr<SensorCore> gyro)
   : LinearAcceleration(accel, gyro) {
   mSensorData.sensorName = "SMI330 BOSCH Linear Accelerometer Sensor";
-  mSensorData.minDelayUs = 5000;
-  mSensorData.maxDelayUs = 20000;
-  mSensorData.reportMode = CONTINUOUS;
 
   mGyroVar = SMI330_GYRO_VAR;
 }
@@ -67,23 +60,18 @@ Smi330LinearAcc::Smi330LinearAcc(const std::shared_ptr<SensorCore> accel, const 
 Smi330Gravity::Smi330Gravity(const std::shared_ptr<SensorCore> accel, const std::shared_ptr<SensorCore> gyro)
   : Gravity(accel, gyro) {
   mSensorData.sensorName = "SMI330 BOSCH Gravity Sensor";
-  mSensorData.minDelayUs = 5000;
-  mSensorData.maxDelayUs = 20000;
-  mSensorData.reportMode = CONTINUOUS;
 
   mGyroVar = SMI330_GYRO_VAR;
 }
 
-Smi330AccUncalibrated::Smi330AccUncalibrated(const std::shared_ptr<SensorCore> base) : Dummy(base) {
+Smi330AccUncalibrated::Smi330AccUncalibrated(const std::shared_ptr<SensorCore> base) : Uncalibrated(base) {
   mSensorData.sensorName = "SMI330 BOSCH Accelerometer Uncalibrated Sensor";
   mSensorData.type = BoschSensorType::ACCEL_UNCALIBRATED;
-  mSensorData.minDelayUs = 5000;
 }
 
-Smi330GyroUncalibrated::Smi330GyroUncalibrated(const std::shared_ptr<SensorCore> base) : Dummy(base) {
+Smi330GyroUncalibrated::Smi330GyroUncalibrated(const std::shared_ptr<SensorCore> base) : Uncalibrated(base) {
   mSensorData.sensorName = "SMI330 BOSCH Gyroscope Uncalibrated Sensor";
   mSensorData.type = BoschSensorType::GYRO_UNCALIBRATED;
-  mSensorData.minDelayUs = 5000;
 }
 
 }  // namespace bosch::sensors

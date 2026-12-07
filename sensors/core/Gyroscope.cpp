@@ -1,5 +1,7 @@
 /*
- * Copyright (C) 2024-2026 Robert Bosch GmbH
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -38,7 +40,6 @@ void Gyroscope::init(int deviceNum) {
 }
 
 void Gyroscope::enableSensor(bool enable) {
-  checkAndUpdateRange();
   mSensorThread->enable(GYRO_IDX, enable, mSysfsPower, enable ? mGyroData.sysfsEnable : mGyroData.sysfsDisable);
 }
 
@@ -130,5 +131,37 @@ void Gyroscope::writeWithPowerCheck(const std::string& file, const std::string& 
     bosch::hwctl::WriteHandler(mDevice, mSysfsPower, mGyroData.sysfsDisable);
   }
 }
+
+void Gyroscope::update(const std::vector<SensorValues>& values) {
+  // Feed RAW gyro samples to the zero-rate bias estimator so it learns the ABSOLUTE bias. This is
+  // persisted to the single shared <gyro>_bias.config property (last writer wins with the oneshot
+  // calibration service) and applied once downstream in SensorCore::update via mBias. Suspend this
+  // while the static calibration service is running so the two calibrators never write the shared
+  // bias property concurrently.
+  const bool dynamicActive = mDynamicCalibrationEnabled && !isStaticCalibrationActive();
+  int64_t lastTimestampNs = 0;
+  for (const auto& value : values) {
+    if (!value.flushRequest && value.data.size() >= 3) {
+      if (dynamicActive) {
+        mDynamicCalibrator.process(value.data[0], value.data[1], value.data[2], value.timestamp);
+      }
+      lastTimestampNs = value.timestamp;
+    }
+  }
+
+  // Refresh the single applied bias from the estimator (absolute bias) so runtime drift correction
+  // reaches both the calibrated stream (SensorCore::update) and the uncalibrated stream (getBias),
+  // then persist it (throttled) so it can be seeded at the next startup.
+  if (dynamicActive && lastTimestampNs != 0) {
+    const auto estimatedBias = mDynamicCalibrator.getBias();
+    setBias(estimatedBias);
+    maybePersistDynamicBias(estimatedBias, lastTimestampNs);
+  }
+
+  // Forward to base class for normal distribution to observers.
+  SensorCore::update(values);
+}
+
+void Gyroscope::seedDynamicCalibrator(const std::array<float, 3>& bias) { mDynamicCalibrator.seedBias(bias); }
 
 }  // namespace bosch::sensors

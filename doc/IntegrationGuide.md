@@ -67,6 +67,8 @@ repo sync
 2. Edit `drivers/iio/imu/Kconfig` -> add: `source "drivers/iio/imu/smi330/Kconfig"`
 3. Edit `drivers/iio/imu/Makefile` -> add: `obj-y += smi330/`
 
+> ⚠️ **Driver version**: Use a Bosch IIO driver release that matches this HAL release. The HAL expects the driver to report acceleration in m/s² (`in_accel_scale`) and angular rate in rad/s (`in_anglvel_scale`), to timestamp samples with `CLOCK_BOOTTIME` (`current_timestamp_clock` reads `boottime`), and, for SMI330, to accept the sampling frequency in Hz with six decimal places (e.g. `12.500000`). An older driver leads to wrong sensor values and CTS timestamp failures.
+
 ### 3.2 Enable via Configuration
 Load the standard kernel configuration for your hardware. Dependent on the HW, you can find the standard configuration under build.config.xxx. Example: for the Qualcomm db845c board, the standard configuration is db845c_gki_defconfig defined in build.config.db845c.
 
@@ -135,9 +137,37 @@ Append to `$(ANDROID_ROOT)/device/<vendor>/<device>/sepolicy/file_contexts`:
 # Bosch Sensor HAL (AIDL only)
 /vendor/bin/hw/android\.hardware\.sensors@aidl-service\.bosch            u:object_r:hal_sensors_default_exec:s0
 /vendor/bin/hw/android\.hardware\.sensors@aidl-service\.multihal\.bosch  u:object_r:hal_sensors_default_exec:s0
+
+# Bosch Sensor Calibration Service (standalone oneshot binary)
+/vendor/bin/hw/vendor\.bosch\.sensors\.calibrate                         u:object_r:bosch_sensor_calibrate_exec:s0
 ```
 
+The calibration binary is not a binder service and needs no `service_contexts` entry.
+
 ### 4.2 SELinux Policy Rules
+The Bosch properties get their own property type: on devices launching with Android P or later, AOSP forbids every domain except `init` and `vendor_init` to set `vendor_default_prop`, the default type of `persist.vendor.*` and `vendor.*`.
+
+Append to `$(ANDROID_ROOT)/device/<vendor>/<device>/sepolicy/property.te`:
+```te
+# Configuration, bias and calibration lock of the Bosch sensors:
+# persist.vendor.bosch.sensor.* and vendor.bosch.sensor.*
+vendor_restricted_prop(vendor_bosch_sensor_prop)
+
+# ctl.start/ctl.stop of the Bosch sensor HAL services (used by the calibration binary)
+vendor_internal_prop(vendor_bosch_sensor_ctl_prop)
+```
+
+Append to `$(ANDROID_ROOT)/device/<vendor>/<device>/sepolicy/property_contexts`:
+```plaintext
+# Bosch sensors
+persist.vendor.bosch.sensor.                     u:object_r:vendor_bosch_sensor_prop:s0
+vendor.bosch.sensor.                             u:object_r:vendor_bosch_sensor_prop:s0
+ctl.start$vendor.sensors-hal-aidl-bosch          u:object_r:vendor_bosch_sensor_ctl_prop:s0 exact string
+ctl.stop$vendor.sensors-hal-aidl-bosch           u:object_r:vendor_bosch_sensor_ctl_prop:s0 exact string
+ctl.start$vendor.sensors-hal-aidl-multihal-bosch u:object_r:vendor_bosch_sensor_ctl_prop:s0 exact string
+ctl.stop$vendor.sensors-hal-aidl-multihal-bosch  u:object_r:vendor_bosch_sensor_ctl_prop:s0 exact string
+```
+
 Append to `$(ANDROID_ROOT)/device/<vendor>/<device>/sepolicy/hal_sensors.te`:
 ```te
 # Allow hal_sensors_default to create IIO hrtimer triggers in configfs
@@ -148,13 +178,47 @@ allow hal_sensors_default configfs:file { create write open read getattr setattr
 # Allow hal_sensors_default access to sysfs device iio
 allow hal_sensors_default sysfs:dir { open read };
 allow hal_sensors_default sysfs:file { open read write getattr };
-allow hal_sensors_default sensors_device:chr_file rw_file_perms;
+allow hal_sensors_default iio_device:chr_file rw_file_perms;
+
+# Read the sensor configuration and the calibration lock, persist the dynamic calibration bias
+set_prop(hal_sensors_default, vendor_bosch_sensor_prop)
+
+# Binder calls to the sensor service, e.g. on the ISensorsCallback passed to initialize()
+binder_call(hal_sensors_server, hal_sensors_client)
+```
+
+Create `$(ANDROID_ROOT)/device/<vendor>/<device>/sepolicy/bosch_sensor_calibrate.te`:
+```te
+# Bosch sensor calibration (oneshot binary vendor.bosch.sensors.calibrate)
+type bosch_sensor_calibrate, domain;
+type bosch_sensor_calibrate_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(bosch_sensor_calibrate)
+
+# Stop and restart the Bosch sensor HAL services
+set_prop(bosch_sensor_calibrate, vendor_bosch_sensor_ctl_prop)
+
+# Read the sample count, write the bias and the calibration lock
+set_prop(bosch_sensor_calibrate, vendor_bosch_sensor_prop)
+
+# Configure the IIO devices and read raw samples from sysfs
+allow bosch_sensor_calibrate sysfs:dir { open read };
+allow bosch_sensor_calibrate sysfs:file { open read write getattr };
 ```
 
 These policy rules grant the sensor HAL the necessary permissions to:
 - Create and manage IIO hrtimer triggers in configfs for timer-based sampling modes
 - Read and write sysfs attributes for IIO sensor device configuration
-- Access IIO device character files for reading sensor data
+- Read sensor data from the IIO character devices (`/dev/iio:deviceN`, labelled `iio_device` by AOSP)
+- Read the `persist.vendor.bosch.sensor.*` configuration and write the bias of the dynamic calibration
+- Call back into the sensor service
+
+The calibration binary runs in its own domain and may only:
+- Stop and restart the Bosch sensor HAL services via `ctl.stop`/`ctl.start`
+- Configure the IIO devices and read raw samples from sysfs
+- Read the sample count and write the bias and the lock `vendor.bosch.sensor.static_calibration.active`
+
+The Multi-HAL proxy is labelled `hal_sensors_default_exec` as well (Section 4.1), so the same rules apply to it.
 
 ### 4.3 UEvent Rules (Permissions to IIO)
 Append to `$(ANDROID_ROOT)/device/<vendor>/<device>/ramdisk/ueventd.rc`:
@@ -182,12 +246,10 @@ Append to `$(ANDROID_ROOT)/device/<vendor>/<device>/ramdisk/ueventd.rc`:
 /sys/bus/iio/devices/iio:device* buffer0/in_anglvel_y_en          0666 system system
 /sys/bus/iio/devices/iio:device* buffer0/in_anglvel_z_en          0666 system system
 /sys/bus/iio/devices/iio:device* buffer0/in_timestamp_en          0666 system system
-# SMI230-specific attributes
-/sys/bus/iio/devices/iio:device* pwr                              0666 system system
-/sys/bus/iio/devices/iio:device* odr                              0666 system system
-/sys/bus/iio/devices/iio:device* bw_odr                           0666 system system
-/sys/bus/iio/devices/iio:device* range                            0666 system system
+/sys/bus/iio/devices/iio:device* buffer0/in_temp_en               0666 system system
 ```
+
+The HAL buffers only the accelerometer, gyroscope and timestamp scan elements. Before it enables the buffer, it disables any other scan element that is enabled, e.g. the temperature of SMI230 and SMI240 left on by another tool; such an element would change the frame layout. If one cannot be disabled, the HAL keeps the buffer disabled and logs `cannot disable scan element`.
 
 ### 4.4 Init Script
 Append to `$(ANDROID_ROOT)/device/<vendor>/<device>/ramdisk/init.rc`:
@@ -198,34 +260,82 @@ on post-fs
     chmod 0775 /config/iio/triggers/hrtimer
 ```
 
+### 4.5 Calibration Service Init RC
+The calibration service ships with its own init script (`vendor.bosch.sensors.calibrate.rc`) installed automatically alongside the binary. Verify it is present after build:
+```bash
+adb shell ls /vendor/etc/init/ | grep calibrate
+```
+
+Expected content (for reference):
+```plaintext
+service vendor.bosch.sensors.calibrate /vendor/bin/hw/vendor.bosch.sensors.calibrate
+    class vendor
+    user system
+    group system
+    disabled
+    oneshot
+```
+
+The `disabled` + `oneshot` flags ensure the service only runs when explicitly triggered via `ctl.start vendor.bosch.sensors.calibrate` (see Section 7.1).
+
 ---
 
 ## 5. Runtime Configuration & Properties
 
-Extend system properties :
+Extend the system properties in one of two ways:
 
-open $(ANDROID_ROOT)/device/<my device>/device.mk and add the following content
-```plaintext
-PRODUCT_VENDOR_PROPERTIES += \
-    persist.vendor.bosch.sensor.smi230.rotation_matrix.config=1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0 \
-    persist.vendor.bosch.sensor.smi230.location_vector.config=0.0,0.0,0.0 \
-    persist.vendor.bosch.sensor.smi230.scan_type.config=drdy \
-    persist.vendor.bosch.sensor.smi230.acc_range.config=4 \
-    persist.vendor.bosch.sensor.smi230.gyro_range.config=2000 \
-    persist.vendor.bosch.sensor.smi240.rotation_matrix.config=1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0 \
-    persist.vendor.bosch.sensor.smi240.location_vector.config=0.0,0.0,0.0 \
-    persist.vendor.bosch.sensor.smi240.scan_type.config=sw_timer \
-    persist.vendor.bosch.sensor.smi330.rotation_matrix.config=1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0 \
-    persist.vendor.bosch.sensor.smi330.location_vector.config=0.0,0.0,0.0 \
-    persist.vendor.bosch.sensor.smi330.scan_type.config=drdy \
-    persist.vendor.bosch.sensor.smi330.acc_range.config=8 \
-    persist.vendor.bosch.sensor.smi330.gyro_range.config=250
-```
+1. Add them to `PRODUCT_VENDOR_PROPERTIES` in `$(ANDROID_ROOT)/device/<my device>/device.mk` (`key=value` without spaces around `=`), for example:
+   ```makefile
+   PRODUCT_VENDOR_PROPERTIES += \
+       persist.vendor.bosch.sensor.smi330.rotation_matrix.config=1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0 \
+       persist.vendor.bosch.sensor.smi330.location_vector.config=0.0,0.0,0.0 \
+       persist.vendor.bosch.sensor.smi330.scan_type.config=drdy \
+       persist.vendor.bosch.sensor.smi330.acc_range.config=8 \
+       persist.vendor.bosch.sensor.smi330.gyro_range.config=250
+   ```
+2. Alternatively use the property file `sensors/bosch_sensors.prop` of this repository, which contains the defaults listed below. Open `$(ANDROID_ROOT)/device/<my device>/device.mk` and add:
+   ```makefile
+   TARGET_VENDOR_PROP += $(YOUR_PATH_TO)/bosch_sensors.prop
+   ```
 
-alternatively use the bosch_sensors.prop
-open $(ANDROID_ROOT)/device/<my device>/device.mk and add the following content
-```plaintext
-TARGET_VENDOR_PROP += $(YOUR_PATH_TO)/bosch_sensors.prop
+Available properties with example values (format of `bosch_sensors.prop`):
+```properties
+# SMI230
+persist.vendor.bosch.sensor.smi230.rotation_matrix.config = 1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+persist.vendor.bosch.sensor.smi230.location_vector.config = 0.0,0.0,0.0
+persist.vendor.bosch.sensor.smi230.scan_type.config = drdy
+persist.vendor.bosch.sensor.smi230.acc_range.config = 4
+persist.vendor.bosch.sensor.smi230.gyro_range.config = 250
+
+# SMI240
+persist.vendor.bosch.sensor.smi240.rotation_matrix.config = 1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+persist.vendor.bosch.sensor.smi240.location_vector.config = 0.0,0.0,0.0
+persist.vendor.bosch.sensor.smi240.scan_type.config = sw_timer
+
+# SMI330
+persist.vendor.bosch.sensor.smi330.rotation_matrix.config = 1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+persist.vendor.bosch.sensor.smi330.location_vector.config = 0.0,0.0,0.0
+persist.vendor.bosch.sensor.smi330.scan_type.config = drdy
+persist.vendor.bosch.sensor.smi330.acc_range.config = 8
+persist.vendor.bosch.sensor.smi330.gyro_range.config = 250
+
+# Calibration bias defaults (all sensors, updated automatically by calibration service)
+persist.vendor.bosch.sensor.smi230.acc_bias.config = 0.0,0.0,0.0
+persist.vendor.bosch.sensor.smi230.gyro_bias.config = 0.0,0.0,0.0
+persist.vendor.bosch.sensor.smi240.acc_bias.config = 0.0,0.0,0.0
+persist.vendor.bosch.sensor.smi240.gyro_bias.config = 0.0,0.0,0.0
+persist.vendor.bosch.sensor.smi330.acc_bias.config = 0.0,0.0,0.0
+persist.vendor.bosch.sensor.smi330.gyro_bias.config = 0.0,0.0,0.0
+
+# Number of samples collected per sensor during calibration (default: 30)
+persist.vendor.bosch.sensor.smi230.calibration_samples.config = 30
+persist.vendor.bosch.sensor.smi240.calibration_samples.config = 30
+persist.vendor.bosch.sensor.smi330.calibration_samples.config = 30
+
+# Dynamic calibration: track slow bias drift while driving (default: off)
+persist.vendor.bosch.sensor.smi230.dynamic_calibration.config = off
+persist.vendor.bosch.sensor.smi240.dynamic_calibration.config = off
+persist.vendor.bosch.sensor.smi330.dynamic_calibration.config = off
 ```
 
 > 📝 **Note**: SMI240 does not support configurable range properties as its measurement ranges are hardware-dependent.
@@ -243,9 +353,12 @@ TARGET_VENDOR_PROP += $(YOUR_PATH_TO)/bosch_sensors.prop
   - **SMI230/SMI330**: Valid values are `2`, `4`, `8`, `16` (±2g, ±4g, ±8g, ±16g)
   - **SMI240**: Not configurable (hardware dependent, fixed at ±16g)
 - `gyro_range.config`: Gyroscope measurement range in degrees per second
-  - **SMI230**: Valid values are `125`, `250`, `500`, `1000`, `2000` (±125°/s, ±250°/s, ±500°/s, ±1000°/s, ±2000°/s)
-  - **SMI330**: Valid values are `125`, `250`, `500` (±125°/s, ±250°/s, ±500°/s)
+  - **SMI230/SMI330**: Valid values are `125`, `250`, `500`, `1000`, `2000` (±125°/s, ±250°/s, ±500°/s, ±1000°/s, ±2000°/s)
   - **SMI240**: Not configurable (hardware dependent, fixed at ±300°/s)
+- `acc_bias.config`: Accelerometer bias offset (X,Y,Z in m/s²). Automatically updated by the calibration service, but can be set manually.
+- `gyro_bias.config`: Gyroscope bias offset (X,Y,Z in rad/s). Automatically updated by the calibration service, but can be set manually.
+- `calibration_samples.config`: Number of sysfs samples collected per sensor during calibration (default: `30`, minimum: `2`). Higher values yield a more accurate bias estimate at the cost of longer calibration time (each sample is spaced by one ODR period).
+- `dynamic_calibration.config`: Enable (`on`) / disable (`off`) dynamic calibration (default: `off`; a missing property also means off). When enabled, an in-memory Kalman-filter estimator tracks slow bias drift (e.g. temperature) while driving. It shares the unified `*_bias.config` bias: seeded from the persisted value at startup, fed raw samples so it learns the **absolute** bias, applied at runtime (no restart needed) and persisted (throttled) so a converged estimate survives reboots. A change takes effect on the next HAL start.
 
 ---
 
@@ -256,20 +369,23 @@ Create folder:
 ```
 $(ANDROID_ROOT)/hardware/bosch/sensors
 ```
-Copy the Bosch HAL source contents there (core, hwctl, sensors, multihal, aidl directories etc.).
+Copy the Bosch HAL source contents there (core, hwctl, sensors, multihal, aidl, calibration directories etc.).
 
 ### 6.2 Choose HAL Variant (device.mk)
 Add exactly one of the following blocks depending on your needs:
 ```makefile
 # AIDL Single-HAL
 PRODUCT_PACKAGES += android.hardware.sensors@aidl-service.bosch
+PRODUCT_PACKAGES += vendor.bosch.sensors.calibrate
 
 # AIDL Multi-HAL
 PRODUCT_PACKAGES += android.hardware.sensors@aidl-service.multihal.bosch
+PRODUCT_PACKAGES += vendor.bosch.sensors.calibrate
 PRODUCT_COPY_FILES += \
   hardware/bosch/sensors/multihal/common/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf
 ```
-> **Note**: This HAL implementation is designed for Android 15 and only supports AIDL interfaces.
+
+> **Note**: This HAL implementation is designed for Android 13 and Android 15 and only supports AIDL interfaces.
 
 ### 6.3 Build 
 ```bash
@@ -308,6 +424,45 @@ List sensors via framework:
 adb shell dumpsys sensorservice | grep -i bosch -A3
 ```
 
+### 7.1 Calibration Service
+
+The calibration service is a standalone oneshot binary (`vendor.bosch.sensors.calibrate`) that:
+1. Sets a transient lock `vendor.bosch.sensor.static_calibration.active=1` so the running HAL suspends dynamic calibration
+2. Stops the running Bosch sensor HAL service and waits for it to reach the `stopped` state: `vendor.sensors-hal-aidl-bosch` for the AIDL HAL, `vendor.sensors-hal-aidl-multihal-bosch` for the AIDL Multi-HAL (stopping the Multi-HAL also pauses the other sub-HALs it hosts)
+3. Reads directly from IIO sysfs (disables buffer, enables sensor channels)
+4. Collects 30 samples per sensor (configurable via property)
+5. Computes bias: mean of samples, with gravity removed from the dominant accelerometer axis
+6. Persists bias to `persist.vendor.bosch.sensor.<id>.*_bias.config` (the same property the dynamic estimator uses; last writer wins)
+7. Clears the lock and restarts the HAL service it stopped — which seeds the new bias into the dynamic estimator and applies it from the first sample
+
+**Trigger calibration:**
+```bash
+adb shell setprop ctl.start vendor.bosch.sensors.calibrate
+```
+
+**Watch progress:**
+```bash
+adb logcat | grep vendor.bosch.sensors.calibrate
+```
+
+**Check computed bias values after completion:**
+```bash
+adb shell getprop persist.vendor.bosch.sensor.smi330.acc_bias.config
+adb shell getprop persist.vendor.bosch.sensor.smi330.gyro_bias.config
+```
+
+**Configure number of samples (optional, default 30):**
+```bash
+adb shell setprop persist.vendor.bosch.sensor.smi330.calibration_samples.config 50
+```
+
+**Set bias manually (without running calibration):**
+```bash
+adb shell setprop persist.vendor.bosch.sensor.smi330.acc_bias.config "0.1,0.05,0.0"
+```
+
+> 📝 **Note**: The sensor must be stationary during calibration. For accelerometers, gravity (9.80665 m/s²) is automatically subtracted from the dominant axis. Bias values survive reboots via `persist.*` properties. The service is declared `disabled` + `oneshot` in its RC file — it runs once and stops automatically (~3 seconds total).
+
 ---
 
 ## 8. Troubleshooting
@@ -321,6 +476,9 @@ adb shell dumpsys sensorservice | grep -i bosch -A3
 | Wrong / zero sensor values | Incorrect rotation matrix or range | Adjust properties, reboot (or setprop + restart service if supported) |
 | Sensor fails with scan type error | Kernel mode incompatible with HAL scan type | SMI240 requires `sw_timer`, check kernel driver operating mode matches scan type |
 | No sensor data in `hw_fifo` or `drdy` mode | Missing interrupt configuration | Verify device tree interrupt lines, check kernel driver compiled with interrupt support |
+| Calibration binary not found | Not included in `PRODUCT_PACKAGES` | Add `vendor.bosch.sensors.calibrate` to `PRODUCT_PACKAGES` (Section 6.2); rebuild vendor image |
+| Calibration produces zero bias | Sensor not powered on or IIO buffer not released | Check logcat; verify `buffer0/enable` ueventd rule (Section 4.3) |
+| Calibration service stuck / long wait | Sensor not stationary or ODR not readable | Ensure sensor is at rest; check `in_accel_sampling_frequency` sysfs attribute |
 
 Quick SELinux check:
 ```bash
@@ -330,7 +488,7 @@ adb logcat | grep -i "avc: denied" | grep sensors
 ---
 
 ## Notes
-* This HAL implementation is designed specifically for Android 15 and only supports AIDL interfaces.
+* This HAL implementation is designed specifically for Android 13 and Android 15 and only supports AIDL interfaces.
 * Re-run full images after SELinux or uevent permission changes; incremental pushes may miss ramdisk updates.
 * Scan type `hw_fifo` provides the best power efficiency through hardware batching.
 * Scan type `drdy` provides the lowest latency for real-time applications.

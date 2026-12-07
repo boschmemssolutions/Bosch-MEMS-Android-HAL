@@ -3,14 +3,14 @@
   "num_emulated": 1,
   "raw_partition": [
     "Filesystem           1K-blocks    Used Available Use% Mounted on",
-    "/dev/block/mmcblk0p2   2064208 1574468    473356  77% /",
-    "tmpfs                  3994276    1220   3993056   1% /dev",
-    "tmpfs                  3994276       0   3994276   0% /mnt",
-    "/dev/block/mmcblk0p3    245728  126472    114016  53% /vendor",
-    "tmpfs                  3994276      12   3994264   1% /apex",
-    "tmpfs                  3994276     568   3993708   1% /linkerconfig",
-    "tmpfs                  3994276       0   3994276   0% /data_mirror",
-    "/dev/fuse              4612280   96588   4256876   3% /storage/emulated"
+    "/dev/block/mmcblk0p2   2064208 1574472    473352  77% /",
+    "tmpfs                  3994244    1220   3993024   1% /dev",
+    "tmpfs                  3994244       0   3994244   0% /mnt",
+    "/dev/block/mmcblk0p3    245728  126532    113956  53% /vendor",
+    "tmpfs                  3994244      12   3994232   1% /apex",
+    "tmpfs                  3994244     568   3993676   1% /linkerconfig",
+    "tmpfs                  3994244       0   3994244   0% /data_mirror",
+    "/dev/fuse              4612280   97856   4255608   3% /storage/emulated"
   ],
   "compression": false
 }

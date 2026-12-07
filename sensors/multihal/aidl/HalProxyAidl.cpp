@@ -1,5 +1,8 @@
 /*
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
  * Copyright (C) 2021 The Android Open Source Project
+ * Copyright (C) 2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -20,6 +23,7 @@
 #include <fmq/AidlMessageQueue.h>
 #include <hidl/HidlSupport.h>
 #include <hidl/Status.h>
+#include <log/log.h>
 
 #include "ConvertUtils.h"
 #include "EventMessageQueueWrapperAidl.h"
@@ -70,7 +74,8 @@ static ::android::hardware::sensors::V1_0::RateLevel convertRateLevel(ISensors::
     case ISensors::RateLevel::VERY_FAST:
       return ::android::hardware::sensors::V1_0::RateLevel::VERY_FAST;
     default:
-      assert(false);
+      ALOGE("Unknown RateLevel: %d", static_cast<int>(rateLevel));
+      return ::android::hardware::sensors::V1_0::RateLevel::STOP;
   }
 }
 
@@ -81,7 +86,8 @@ static ::android::hardware::sensors::V1_0::OperationMode convertOperationMode(IS
     case ISensors::OperationMode::DATA_INJECTION:
       return ::android::hardware::sensors::V1_0::OperationMode::DATA_INJECTION;
     default:
-      assert(false);
+      ALOGE("Unknown OperationMode: %d", static_cast<int>(operationMode));
+      return ::android::hardware::sensors::V1_0::OperationMode::NORMAL;
   }
 }
 
@@ -93,7 +99,8 @@ static ::android::hardware::sensors::V1_0::SharedMemType convertSharedMemType(
     case ISensors::SharedMemInfo::SharedMemType::GRALLOC:
       return ::android::hardware::sensors::V1_0::SharedMemType::GRALLOC;
     default:
-      assert(false);
+      ALOGE("Unknown SharedMemType: %d", static_cast<int>(sharedMemType));
+      return ::android::hardware::sensors::V1_0::SharedMemType::ASHMEM;
   }
 }
 
@@ -103,7 +110,8 @@ static ::android::hardware::sensors::V1_0::SharedMemFormat convertSharedMemForma
     case ISensors::SharedMemInfo::SharedMemFormat::SENSORS_EVENT:
       return ::android::hardware::sensors::V1_0::SharedMemFormat::SENSORS_EVENT;
     default:
-      assert(false);
+      ALOGE("Unknown SharedMemFormat: %d", static_cast<int>(sharedMemFormat));
+      return ::android::hardware::sensors::V1_0::SharedMemFormat::SENSORS_EVENT;
   }
 }
 

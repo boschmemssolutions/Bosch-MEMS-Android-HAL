@@ -1,6 +1,8 @@
 /*
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
  * Copyright (C) 2019 The Android Open Source Project
- * Copyright (C) 2024-2025 Robert Bosch GmbH
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -101,11 +103,6 @@ private:
    * the same operation mode.
    */
   OperationMode mCurrentOperationMode = OperationMode::NORMAL;
-
-  /**
-   * The next available sensor handle
-   */
-  int32_t mNextHandle = 1;
 
   /**
    * A list of the available sensors

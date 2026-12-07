@@ -2,25 +2,25 @@ TEXT:
 ============================================
 ================= Results ==================
 =============== Consumed Time ==============
-    arm64-v8a BoschAidlHalSensorsTargetTest: 1m 59s
-    arm64-v8a VtsAidlHalSensorsTargetTest: 1m 42s
-    arm64-v8a VtsHalSensorManagerV1_0TargetTest: 51s
-Total aggregated tests run time: 4m 34s
+    arm64-v8a BoschAidlHalSensorsTargetTest: 2m 12s
+    arm64-v8a VtsAidlHalSensorsTargetTest: 1m 46s
+    arm64-v8a VtsHalSensorManagerV1_0TargetTest: 52s
+Total aggregated tests run time: 4m 51s
 ============== TOP 3 Slow Modules ==============
-    arm64-v8a VtsHalSensorManagerV1_0TargetTest: 0.08 tests/sec [4 tests / 51790 msec]
-    arm64-v8a BoschAidlHalSensorsTargetTest: 0.12 tests/sec [14 tests / 119984 msec]
-    arm64-v8a VtsAidlHalSensorsTargetTest: 0.12 tests/sec [12 tests / 102414 msec]
+    arm64-v8a VtsHalSensorManagerV1_0TargetTest: 0.08 tests/sec [4 tests / 52077 msec]
+    arm64-v8a VtsAidlHalSensorsTargetTest: 0.11 tests/sec [12 tests / 106809 msec]
+    arm64-v8a BoschAidlHalSensorsTargetTest: 0.13 tests/sec [17 tests / 132744 msec]
 ============== Modules Preparation Times ==============
-    arm64-v8a VtsAidlHalSensorsTargetTest => prep = 3991 ms || clean = 36105 ms
-    arm64-v8a VtsHalSensorManagerV1_0TargetTest => prep = 3412 ms || clean = 51010 ms
-    arm64-v8a BoschAidlHalSensorsTargetTest => prep = 4112 ms || clean = 36452 ms
-Total preparation time: 11s  ||  Total tear down time: 2m 3s
+    arm64-v8a VtsAidlHalSensorsTargetTest => prep = 4092 ms || clean = 38105 ms
+    arm64-v8a VtsHalSensorManagerV1_0TargetTest => prep = 3331 ms || clean = 50859 ms
+    arm64-v8a BoschAidlHalSensorsTargetTest => prep = 4126 ms || clean = 36129 ms
+Total preparation time: 11s  ||  Total tear down time: 2m 5s
 =======================================================
 =============== Summary ===============
-Total Run time: 6m 5s
+Total Run time: 6m 23s
 3/3 modules completed
-Total Tests       : 30
-PASSED            : 29
+Total Tests       : 33
+PASSED            : 32
 FAILED            : 0
 IGNORED           : 1
 ============== End of Results ==============

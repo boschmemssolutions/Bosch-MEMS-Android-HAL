@@ -1,5 +1,7 @@
 /*
- * Copyright (C) 2024-2025 Robert Bosch GmbH
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -17,6 +19,7 @@
 #ifndef ANDROID_HARDWARE_BOSCH_SENSOR_LIST_H
 #define ANDROID_HARDWARE_BOSCH_SENSOR_LIST_H
 
+#include <array>
 #include <memory>
 #include <vector>
 
@@ -25,17 +28,21 @@
 #include "SMI330.h"
 #include "SensorCore.h"
 #include "SensorThread.h"
+#include "StillnessMonitor.h"
 
 namespace bosch {
 namespace sensors {
 
 class SensorList {
 public:
+  SensorList();
+
   std::vector<std::shared_ptr<ISensorHal>> getAvailableSensors();
 
 private:
   enum SensorThreadIndex { SMI330_THREAD, SMI240_THREAD, SMI230_ACC_THREAD, SMI230_GYRO_THREAD };
   enum SensorCoreIndex { SMI330_ACC, SMI330_GYRO, SMI240_ACC, SMI240_GYRO, SMI230_ACC, SMI230_GYRO };
+  enum StillnessMonitorIndex { SMI330_MON, SMI240_MON, SMI230_MON };
 
   std::vector<std::shared_ptr<ISensorThread>> mSensorThread{
     std::make_shared<SensorThreadCombined>(),  // SMI330_THREAD (ACC and GYRO combined)
@@ -64,6 +71,11 @@ private:
     std::make_shared<Smi230GyroUncalibrated>(mSensorList[SMI230_GYRO]),
     std::make_shared<Smi230Gravity>(mSensorList[SMI230_ACC], mSensorList[SMI230_GYRO]),
     std::make_shared<Smi230LinearAcc>(mSensorList[SMI230_ACC], mSensorList[SMI230_GYRO])};
+
+  // One shared stillness monitor per chip: the accelerometer publishes the rest verdict and both
+  // the accelerometer's and gyroscope's bias estimators consume it as a cross-sensor motion gate.
+  std::array<std::shared_ptr<StillnessMonitor>, 3> mStillnessMonitors{
+    std::make_shared<StillnessMonitor>(), std::make_shared<StillnessMonitor>(), std::make_shared<StillnessMonitor>()};
 };
 
 }  // namespace sensors

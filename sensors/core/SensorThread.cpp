@@ -1,5 +1,7 @@
 /*
- * Copyright (C) 2024-2026 Robert Bosch GmbH
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -16,15 +18,33 @@
 
 #include "SensorThread.h"
 
+#include <android-base/unique_fd.h>
+#include <dirent.h>
+#include <inttypes.h>
 #include <log/log.h>
 #include <poll.h>
-#include <utils/SystemClock.h>
+#include <unistd.h>
 
+#include <cerrno>
+#include <cstring>
 #include <iomanip>
+#include <memory>
 #include <sstream>
 
 using namespace bosch::sensors;
 using namespace bosch::hwctl;
+
+namespace {
+
+constexpr char kScanElementDir[] = "buffer0/";
+constexpr char kTimestampScanElement[] = "in_timestamp_en";
+// Scan elements of each sensor, below kScanElementDir.
+constexpr std::array<std::array<const char*, 3>, IDX_LENGTH> kScanElements = {{
+  {"in_accel_x_en", "in_accel_y_en", "in_accel_z_en"},
+  {"in_anglvel_x_en", "in_anglvel_y_en", "in_anglvel_z_en"},
+}};
+
+}  // namespace
 
 template <IioDevice Mode>
 SensorThread<Mode>::~SensorThread() {
@@ -47,7 +67,7 @@ void SensorThread<Mode>::init(SensorTypeIndex idx, int deviceNum, std::function<
 
     { WriteReadbackHandler(mIioDevice, "buffer0/enable", "0"); }
     { WriteReadbackHandler(mIioDevice, "buffer0/in_timestamp_en", "1"); }
-    { WriteReadbackHandler(mIioDevice, "buffer0/length", std::to_string(kIioBufferLength)); }
+    { WriteReadbackHandler(mIioDevice, "buffer0/length", std::to_string(IIO_BUFFER_LENGTH)); }
     { WriteReadbackHandler(mIioDevice, "buffer0/watermark", "1"); }
 
     if (mScanType == ScanType::DRDY) {
@@ -61,16 +81,133 @@ void SensorThread<Mode>::init(SensorTypeIndex idx, int deviceNum, std::function<
 
   mOdrCallback[idx] = odrCallback;
 
-  if (idx == ACCEL_IDX) {
-    // SMI230 has a separate thread for accel and gyro
-    { WriteReadbackHandler(mIioDevice, "buffer0/in_accel_x_en", "1"); }
-    { WriteReadbackHandler(mIioDevice, "buffer0/in_accel_y_en", "1"); }
-    { WriteReadbackHandler(mIioDevice, "buffer0/in_accel_z_en", "1"); }
-  } else if (idx == GYRO_IDX) {
-    { WriteReadbackHandler(mIioDevice, "buffer0/in_anglvel_x_en", "1"); }
-    { WriteReadbackHandler(mIioDevice, "buffer0/in_anglvel_y_en", "1"); }
-    { WriteReadbackHandler(mIioDevice, "buffer0/in_anglvel_z_en", "1"); }
+  // SMI230 has a separate thread (IIO device) for accel and gyro. The scan elements of a sensor
+  // are enabled only while the sensor is enabled (see updateSamplingRate()); start disabled, also
+  // if a previous HAL instance left them enabled.
+  mHasScanElements[idx] = true;
+  if (!writeScanElements(idx, false)) {
+    mScanUnconfirmed = true;
   }
+  mFrameLayout.scanEnabled[idx] = false;
+  mFrameLayout = computeFrameLayout(mFrameLayout.scanEnabled);
+}
+
+template <IioDevice Mode>
+typename SensorThread<Mode>::FrameLayout SensorThread<Mode>::computeFrameLayout(
+  const std::array<bool, IDX_LENGTH>& scanEnabled) {
+  FrameLayout layout{};
+  layout.scanEnabled = scanEnabled;
+
+  size_t offset = 0;
+  for (size_t idx = 0; idx < IDX_LENGTH; idx++) {
+    if (scanEnabled[idx]) {
+      layout.dataOffset[idx] = offset;
+      offset += kAxisCount * kAxisStorageBytes;
+    }
+  }
+  layout.timestampOffset = (offset + kTimestampBytes - 1) / kTimestampBytes * kTimestampBytes;
+  layout.length = layout.timestampOffset + kTimestampBytes;
+  return layout;
+}
+
+template <IioDevice Mode>
+bool SensorThread<Mode>::writeScanElements(SensorTypeIndex idx, bool enable) {
+  bool ok = true;
+  for (const char* element : kScanElements[idx]) {
+    WriteReadbackHandler handler(mIioDevice, std::string(kScanElementDir) + element);
+    if (handler.writeAndRead(enable ? "1" : "0") != 0) {
+      ALOGE("Failed to %s scan element %s%s%s", enable ? "enable" : "disable", mIioDevice.c_str(), kScanElementDir,
+            element);
+      ok = false;
+    }
+  }
+  return ok;
+}
+
+template <IioDevice Mode>
+bool SensorThread<Mode>::disableOtherScanElements() {
+  // The frame layout holds only the scan elements of this HAL and the timestamp. A device can have
+  // more, e.g. the temperature of SMI230 and SMI240, which another tool may have left enabled.
+  // Returns false if one of them stays enabled: the layout of the IIO buffer is then unknown.
+  const std::string dirPath = mIioDevice + kScanElementDir;
+  std::unique_ptr<DIR, int (*)(DIR*)> dir(opendir(dirPath.c_str()), closedir);
+  if (!dir) {
+    ALOGE("SensorThread[%d]: cannot list %s (errno: %d)", mDeviceNum, dirPath.c_str(), errno);
+    return false;
+  }
+
+  bool ok = true;
+  for (const dirent* entry = readdir(dir.get()); entry != nullptr; entry = readdir(dir.get())) {
+    const std::string name = entry->d_name;
+    const std::string suffix = "_en";
+    if (name.size() <= suffix.size() || name.compare(name.size() - suffix.size(), suffix.size(), suffix) != 0 ||
+        name == kTimestampScanElement) {
+      continue;
+    }
+    bool own = false;
+    for (size_t idx = 0; idx < IDX_LENGTH; idx++) {
+      for (const char* element : kScanElements[idx]) {
+        own = own || (mHasScanElements[idx] && name == element);
+      }
+    }
+    if (own) {
+      continue;
+    }
+
+    std::string value;
+    if (ReadHandler(dirPath, name).read(value) != 0) {
+      ok = false;
+    } else if (value != "0" && WriteReadbackHandler(dirPath, name).writeAndRead("0") != 0) {
+      ALOGE("SensorThread[%d]: cannot disable scan element %s%s", mDeviceNum, dirPath.c_str(), name.c_str());
+      ok = false;
+    }
+  }
+  return ok;
+}
+
+template <IioDevice Mode>
+bool SensorThread<Mode>::updateScanElements(const std::array<bool, IDX_LENGTH>& enable) {
+  // Must only be called while the buffer is disabled: the IIO core rejects scan element changes
+  // of an enabled buffer, and the frame layout must not change while frames are read. Returns
+  // false if the scan elements, and so the layout of the IIO buffer, are unknown.
+  std::array<bool, IDX_LENGTH> scanEnabled;
+  {
+    std::lock_guard<std::mutex> lock(mRunMutex);
+    scanEnabled = mFrameLayout.scanEnabled;
+  }
+
+  bool changed = false;
+  // Checked on every update: a scan element can be enabled from outside while the buffer is off.
+  bool confirmed = disableOtherScanElements();
+  for (size_t idx = 0; idx < IDX_LENGTH; idx++) {
+    const bool wanted = mHasScanElements[idx] && enable[idx];
+    // After a failed rollback the cache is not trusted: write all scan elements again.
+    if (!mHasScanElements[idx] || (scanEnabled[idx] == wanted && !mScanUnconfirmed)) {
+      continue;
+    }
+    const auto sensor = static_cast<SensorTypeIndex>(idx);
+    if (writeScanElements(sensor, wanted)) {
+      scanEnabled[idx] = wanted;
+    } else if (writeScanElements(sensor, false)) {
+      // Axes switched only in part do not match the frame layout. All axes of the sensor are off
+      // again, so that it is not reported; the next sampling rate update retries.
+      scanEnabled[idx] = false;
+    } else {
+      ALOGE("SensorThread[%d]: scan elements of sensor %zu unknown", mDeviceNum, idx);
+      scanEnabled[idx] = false;
+      confirmed = false;
+    }
+    changed = true;
+  }
+  mScanUnconfirmed = !confirmed;
+
+  if (changed) {
+    std::lock_guard<std::mutex> lock(mRunMutex);
+    mFrameLayout = computeFrameLayout(scanEnabled);
+    ALOGD("SensorThread[%d]: scan accel=%d gyro=%d, frame length %zu", mDeviceNum, scanEnabled[ACCEL_IDX],
+          scanEnabled[GYRO_IDX], mFrameLayout.length);
+  }
+  return confirmed;
 }
 
 template <IioDevice Mode>
@@ -138,8 +275,6 @@ void SensorThread<Mode>::start() {
     ALOGW("SensorThread[%d]: already running", mDeviceNum);
     return;
   }
-  mCurrentTime = android::elapsedRealtimeNano();
-  mLastSampleTime = 0;
 
   mStopThread.store(false);
   mRunThread = std::thread(startThread, this);
@@ -169,16 +304,19 @@ void SensorThread<Mode>::startThread(SensorThread<Mode>* sensor) {
 
 template <IioDevice Mode>
 void SensorThread<Mode>::run() {
-  pollfd iioPollfd;
-  iioPollfd.fd = open(mCharDevice.c_str(), O_RDONLY | O_NONBLOCK);
-  if (iioPollfd.fd < 0) {
+  android::base::unique_fd fd(open(mCharDevice.c_str(), O_RDONLY | O_NONBLOCK));
+  if (fd.get() < 0) {
     ALOGE("Failed to open iio char device: %s", mCharDevice.c_str());
     return;
   }
+
+  pollfd iioPollfd;
+  iioPollfd.fd = fd.get();
   iioPollfd.events = POLLIN;
 
-  updateSamplingRate(false);
-  { WriteReadbackHandler(mIioDevice, "buffer0/enable", "1"); }
+  if (updateSamplingRate(false)) {
+    WriteReadbackHandler(mIioDevice, "buffer0/enable", "1");
+  }
 
   while (!mStopThread.load()) {
     bool specialEvent = false;
@@ -199,11 +337,6 @@ void SensorThread<Mode>::run() {
     }
   }
 
-  if (iioPollfd.fd >= 0) {
-    close(iioPollfd.fd);
-    iioPollfd.fd = -1;
-  }
-
   WriteReadbackHandler(mIioDevice, "buffer0/enable", "0");
 }
 
@@ -212,15 +345,35 @@ void SensorThread<Mode>::readIioBufferAndNotify(int fd) {
   ssize_t readSize = 0;
   ssize_t combinedReadSize = 0;
   std::array<uint8_t, kMaxLocalBufferSize> buffer{};
+  size_t frameLength;
+  {
+    // Only this thread changes the frame layout, so it stays valid for this read.
+    std::lock_guard<std::mutex> lock(mRunMutex);
+    frameLength = mFrameLayout.length;
+  }
+  const size_t readLength = MAX_LOCAL_FRAMES * frameLength;
 
-  while ((readSize = read(fd, buffer.data(), kMaxLocalBufferSize)) > 0) {
+  if (mScanUnconfirmed) {
+    // The buffer is disabled, but frames of the previous layout can remain in it and keep poll()
+    // reporting data. Their layout is unknown: drop them unparsed. A flush completes without data.
+    while (read(fd, buffer.data(), buffer.size()) > 0) {
+    }
+  }
+
+  while (!mScanUnconfirmed && (readSize = read(fd, buffer.data(), readLength)) > 0) {
     notify(buffer, readSize, false);
     combinedReadSize += readSize;
 
-    if (combinedReadSize >= (mWatermark * kFrameLength)) {
+    if (mFlushRequestCount.load() > 0) {
+      // A flush completes after all samples batched before it, not after a watermark: read until
+      // the IIO buffer, which the driver refills from its hardware FIFO, returns fewer frames.
+      if (readSize < static_cast<ssize_t>(readLength)) {
+        break;
+      }
+    } else if (combinedReadSize >= static_cast<ssize_t>(mWatermark * frameLength)) {
       break;
     }
-    if (readSize == static_cast<ssize_t>(kMaxLocalBufferSize)) {
+    if (readSize == static_cast<ssize_t>(readLength)) {
       usleep(100);  // Yield to other threads
     }
   }
@@ -231,59 +384,82 @@ void SensorThread<Mode>::readIioBufferAndNotify(int fd) {
 }
 
 template <IioDevice Mode>
-void SensorThread<Mode>::notify(const std::array<uint8_t, kMaxLocalBufferSize>& buf, int readSize, bool flushRequest) {
+void SensorThread<Mode>::notify(const std::array<uint8_t, kMaxLocalBufferSize>& buf, ssize_t readSize,
+                                bool flushRequest) {
   std::vector<SensorValues> accValues{};
   std::vector<SensorValues> gyroValues{};
   std::vector<std::weak_ptr<ISensorValues>> accObserversCopy;
   std::vector<std::weak_ptr<ISensorValues>> gyroObserversCopy;
   {
     std::lock_guard<std::mutex> lock(mRunMutex);
-    for (int i = 0; i < readSize / kFrameLength; i++) {
-      const int idx = i * kFrameLength;
-      const int64_t timestamp = *(int64_t*)(buf.data() + kTimestampIdx + idx);
+    const FrameLayout& layout = mFrameLayout;
+    const ssize_t frameCount = readSize / static_cast<ssize_t>(layout.length);
 
-      int64_t delta = mHwSamplingPeriodNs;
-      if ((mLastSampleTime != 0) && (timestamp > mLastSampleTime)) {
-        delta = timestamp - mLastSampleTime;
-        if (delta > 10 * mHwSamplingPeriodNs) {  // Clamp delta
-          delta = mHwSamplingPeriodNs;
-        }
+    // A sensor is reported only if it is enabled and its scan elements are in the frame. Both can
+    // differ briefly after enable()/disable() until the thread has updated the scan elements.
+    const bool reportAcc = mIsEnabled[ACCEL_IDX] && layout.scanEnabled[ACCEL_IDX];
+    const bool reportGyro = mIsEnabled[GYRO_IDX] && layout.scanEnabled[GYRO_IDX];
+    const size_t accXIdx = layout.dataOffset[ACCEL_IDX];
+    const size_t accYIdx = accXIdx + kAxisStorageBytes;
+    const size_t accZIdx = accYIdx + kAxisStorageBytes;
+    const size_t gyroXIdx = layout.dataOffset[GYRO_IDX];
+    const size_t gyroYIdx = gyroXIdx + kAxisStorageBytes;
+    const size_t gyroZIdx = gyroYIdx + kAxisStorageBytes;
+    const size_t timestampIdx = layout.timestampOffset;
+
+    if (frameCount > 1) {
+      if (reportAcc) {
+        accValues.reserve(frameCount);
       }
+      if (reportGyro) {
+        gyroValues.reserve(frameCount);
+      }
+    }
 
-      if (mIsEnabled[ACCEL_IDX]) {
+    for (ssize_t i = 0; i < frameCount; i++) {
+      const size_t idx = i * layout.length;
+      // The kernel emits IIO timestamps in the CLOCK_BOOTTIME domain (the driver calls
+      // iio_device_set_clock(indio_dev, CLOCK_BOOTTIME)), which is exactly the domain of
+      // Android's elapsedRealtimeNano(). Use it verbatim so that on SMI230 the accel and gyro
+      // (separate IIO devices) share one common clock and their samples can be paired for
+      // gravity/linear-acceleration fusion. Samples are captured before we read them, so the
+      // timestamp is always <= now, which satisfies CTS EventTimestampSynchronizationVerification
+      // without any synthetic-clock correction. For HW-FIFO batches the driver already back-dates
+      // each historical frame, so per-sample spacing is preserved.
+      int64_t timestamp;
+      memcpy(&timestamp, buf.data() + timestampIdx + idx, sizeof(timestamp));
+
+      if (reportAcc) {
         SensorValues value{};
         value.type = BoschSensorType::ACCEL;
-        value.timestamp = mCurrentTime;
-        const int16_t x = static_cast<int16_t>((buf.at(kAccXIdx + idx + 1) << 8) | buf.at(kAccXIdx + idx));
-        const int16_t y = static_cast<int16_t>((buf.at(kAccYIdx + idx + 1) << 8) | buf.at(kAccYIdx + idx));
-        const int16_t z = static_cast<int16_t>((buf.at(kAccZIdx + idx + 1) << 8) | buf.at(kAccZIdx + idx));
+        value.timestamp = timestamp;
+        const int16_t x = static_cast<int16_t>((buf.at(accXIdx + idx + 1) << 8) | buf.at(accXIdx + idx));
+        const int16_t y = static_cast<int16_t>((buf.at(accYIdx + idx + 1) << 8) | buf.at(accYIdx + idx));
+        const int16_t z = static_cast<int16_t>((buf.at(accZIdx + idx + 1) << 8) | buf.at(accZIdx + idx));
         const float x_rot = mRotationMatrix[0] * x + mRotationMatrix[1] * y + mRotationMatrix[2] * z;
         const float y_rot = mRotationMatrix[3] * x + mRotationMatrix[4] * y + mRotationMatrix[5] * z;
         const float z_rot = mRotationMatrix[6] * x + mRotationMatrix[7] * y + mRotationMatrix[8] * z;
-        value.data.push_back(x_rot * mAccResolution);
-        value.data.push_back(y_rot * mAccResolution);
-        value.data.push_back(z_rot * mAccResolution);
+        value.data[0] = x_rot * mAccResolution;
+        value.data[1] = y_rot * mAccResolution;
+        value.data[2] = z_rot * mAccResolution;
         accValues.push_back(value);
       }
 
-      if (mIsEnabled[GYRO_IDX]) {
+      if (reportGyro) {
         SensorValues value{};
         value.type = BoschSensorType::GYRO;
-        value.timestamp = mCurrentTime;
-        const int16_t x = static_cast<int16_t>((buf.at(kGyroXIdx + idx + 1) << 8) | buf.at(kGyroXIdx + idx));
-        const int16_t y = static_cast<int16_t>((buf.at(kGyroYIdx + idx + 1) << 8) | buf.at(kGyroYIdx + idx));
-        const int16_t z = static_cast<int16_t>((buf.at(kGyroZIdx + idx + 1) << 8) | buf.at(kGyroZIdx + idx));
+        value.timestamp = timestamp;
+        const int16_t x = static_cast<int16_t>((buf.at(gyroXIdx + idx + 1) << 8) | buf.at(gyroXIdx + idx));
+        const int16_t y = static_cast<int16_t>((buf.at(gyroYIdx + idx + 1) << 8) | buf.at(gyroYIdx + idx));
+        const int16_t z = static_cast<int16_t>((buf.at(gyroZIdx + idx + 1) << 8) | buf.at(gyroZIdx + idx));
         const float x_rot = mRotationMatrix[0] * x + mRotationMatrix[1] * y + mRotationMatrix[2] * z;
         const float y_rot = mRotationMatrix[3] * x + mRotationMatrix[4] * y + mRotationMatrix[5] * z;
         const float z_rot = mRotationMatrix[6] * x + mRotationMatrix[7] * y + mRotationMatrix[8] * z;
-        value.data.push_back(x_rot * mGyroResolution);
-        value.data.push_back(y_rot * mGyroResolution);
-        value.data.push_back(z_rot * mGyroResolution);
+        value.data[0] = x_rot * mGyroResolution;
+        value.data[1] = y_rot * mGyroResolution;
+        value.data[2] = z_rot * mGyroResolution;
         gyroValues.push_back(value);
       }
-
-      mLastSampleTime = timestamp;
-      mCurrentTime += delta;
     }
 
     if (flushRequest) {
@@ -411,7 +587,32 @@ void SensorThread<Mode>::setSamplingRate(SensorTypeIndex idx, int64_t samplingPe
 }
 
 template <IioDevice Mode>
-void SensorThread<Mode>::updateSamplingRate(bool isRunning) {
+size_t SensorThread<Mode>::capToHwFifoWatermark(size_t watermark) {
+  static const std::string kAttr = "buffer0/hwfifo_watermark_max";
+  // Not all drivers report the limit (e.g. SMI230); ReadHandler would log a missing file as error.
+  if (access((mIioDevice + kAttr).c_str(), R_OK) != 0) {
+    return watermark;
+  }
+
+  float max = 0;
+  ReadHandler handler(mIioDevice, kAttr);
+  if (handler.readFloat(max) != 0 || max < 1) {
+    return watermark;
+  }
+  const size_t limit = static_cast<size_t>(max);
+  if (watermark <= limit) {
+    return watermark;
+  }
+  // Split into equal batches that fit the hardware FIFO: 500 samples with a limit of 335 become
+  // 2 x 250. Capping at the limit instead delivers 335 samples per batch, so the second batch
+  // comes after 670 samples, later than the requested latency allows for two batches.
+  const size_t batches = (watermark + limit - 1) / limit;
+  return (watermark + batches - 1) / batches;
+}
+
+template <IioDevice Mode>
+bool SensorThread<Mode>::updateSamplingRate(bool isRunning) {
+  // Returns false if the buffer must stay disabled, as the layout of the IIO buffer is unknown.
   int64_t usedHwSamplingPeriodNs = INT64_MAX;
   int64_t usedReportLatencyNs = INT64_MAX;
   size_t watermark = 1;
@@ -422,25 +623,27 @@ void SensorThread<Mode>::updateSamplingRate(bool isRunning) {
     std::lock_guard<std::mutex> lock(mRunMutex);
 
     if (!mIsEnabled[ACCEL_IDX] && !mIsEnabled[GYRO_IDX]) {
-      return;
+      return !mScanUnconfirmed;
     }
 
     mSamplingRateChangeRequest.store(false);
 
     for (size_t idx = 0; idx < IDX_LENGTH; idx++) {
       if (mIsEnabled[idx]) {
-        usedHwSamplingPeriodNs = std::min(usedHwSamplingPeriodNs, mSamplingPeriodNs[idx]);
-        usedReportLatencyNs = std::min(usedReportLatencyNs, mReportLatencyNs[idx]);
+        usedHwSamplingPeriodNs = std::min<int64_t>(usedHwSamplingPeriodNs, mSamplingPeriodNs[idx]);
+        usedReportLatencyNs = std::min<int64_t>(usedReportLatencyNs, mReportLatencyNs[idx]);
       }
     }
 
-    watermark =
-      std::max(1ul, std::min(kIioBufferLength / 2, static_cast<size_t>(usedReportLatencyNs / usedHwSamplingPeriodNs)));
+    if (usedHwSamplingPeriodNs <= 0) {
+      ALOGE("Invalid sampling period: %" PRId64, usedHwSamplingPeriodNs);
+      return !mScanUnconfirmed;
+    }
 
-    mHwSamplingPeriodNs = usedHwSamplingPeriodNs;
+    watermark = std::max(
+      size_t{1}, std::min(IIO_BUFFER_LENGTH / 2, static_cast<size_t>(usedReportLatencyNs / usedHwSamplingPeriodNs)));
+
     mWatermark = watermark;
-    mCurrentTime = android::elapsedRealtimeNano();
-    mLastSampleTime = 0;
 
     callbacks = mOdrCallback;
     enabledCopy = mIsEnabled;
@@ -450,10 +653,26 @@ void SensorThread<Mode>::updateSamplingRate(bool isRunning) {
     WriteReadbackHandler(mIioDevice, "buffer0/enable", "0");
   }
 
+  // Buffer only the enabled sensors. A disabled sensor keeps its last ODR, so leaving its scan
+  // elements enabled lets the SMI330 driver reject the buffer when the ODRs differ, and would
+  // buffer data nobody reads. With one sensor, the ODR is not bound to the other sensor and the
+  // hardware FIFO stores only this sensor.
+  const bool scanConfirmed = updateScanElements(enabledCopy);
+
   for (size_t idx = 0; idx < IDX_LENGTH; idx++) {
     if (enabledCopy[idx] && callbacks[idx]) {
       callbacks[idx](usedHwSamplingPeriodNs);
     }
+  }
+
+  if (mScanType == ScanType::HW_FIFO && watermark > kOpModeChangeWmLimit) {
+    // The hardware FIFO interrupts after at most hwfifo_watermark_max samples, which follows the
+    // scan elements set above. poll() reports data once the IIO buffer holds the watermark, so a
+    // larger watermark can wait for more than one hardware batch, beyond the requested latency:
+    // use equal batches that fit the hardware FIFO, whether or not the driver splits it itself.
+    watermark = capToHwFifoWatermark(watermark);
+    std::lock_guard<std::mutex> lock(mRunMutex);
+    mWatermark = watermark;
   }
 
   {
@@ -476,9 +695,16 @@ void SensorThread<Mode>::updateSamplingRate(bool isRunning) {
     WriteReadbackHandler(sysfsPath, "sampling_frequency", oss.str());
   }
 
+  if (!scanConfirmed) {
+    // Frames of an unknown layout cannot be parsed: keep the buffer disabled until the next
+    // sampling rate update writes the scan elements again.
+    ALOGE("SensorThread[%d]: scan elements unknown, IIO buffer stays disabled", mDeviceNum);
+    return false;
+  }
   if (isRunning) {
     WriteReadbackHandler(mIioDevice, "buffer0/enable", "1");
   }
+  return true;
 }
 
 template class bosch::sensors::SensorThread<IioDevice::ACC_AND_GYRO_COMBINED>;

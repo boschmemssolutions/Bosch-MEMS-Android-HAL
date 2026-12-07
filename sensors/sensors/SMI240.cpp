@@ -1,5 +1,7 @@
 /*
- * Copyright (C) 2024,2026 Robert Bosch GmbH
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -27,15 +29,12 @@ Smi240Acc::Smi240Acc(const std::shared_ptr<ISensorThread> sensorThread)
   mSensorData.driverName = "smi240";
   mSensorData.sensorName = "SMI240 BOSCH Accelerometer Sensor";
   mSensorData.propertyIdentifier = "smi240";
-  mSensorData.temperatureSysfsRaw = "in_temp_raw";
   mSensorData.type = BoschSensorType::ACCEL;
   mSensorData.minDelayUs = 5000;
   mSensorData.maxDelayUs = 2000000;
   mSensorData.power = 5.0f;
   mSensorData.range = gravityToAcceleration(16);
   mSensorData.resolution = gravityToAcceleration(1.0f / 2000);
-  mSensorData.temperatureScale = 1.0f / 256;
-  mSensorData.temperatureOffset = 25.0f * 256;
   mSensorData.reportMode = CONTINUOUS;
   mSensorData.scanType = readScanType(ScanType::SW_TIMER);
 
@@ -64,15 +63,12 @@ Smi240Gyro::Smi240Gyro(const std::shared_ptr<ISensorThread> sensorThread)
   mSensorData.driverName = "smi240";
   mSensorData.sensorName = "SMI240 BOSCH Gyroscope Sensor";
   mSensorData.propertyIdentifier = "smi240";
-  mSensorData.temperatureSysfsRaw = "in_temp_raw";
   mSensorData.type = BoschSensorType::GYRO;
   mSensorData.minDelayUs = 5000;
   mSensorData.maxDelayUs = 2000000;
   mSensorData.power = 5.0f;
   mSensorData.range = degreeToRad(300);
   mSensorData.resolution = degreeToRad(1.0f / 100);
-  mSensorData.temperatureScale = 1.0f / 256;
-  mSensorData.temperatureOffset = 25.0f * 256;
   mSensorData.reportMode = CONTINUOUS;
   mSensorData.scanType = readScanType(ScanType::SW_TIMER);
 
@@ -99,9 +95,6 @@ void Smi240Gyro::setSamplingRate(int64_t samplingPeriodNs, int64_t reportLatency
 Smi240LinearAcc::Smi240LinearAcc(const std::shared_ptr<SensorCore> accel, const std::shared_ptr<SensorCore> gyro)
   : LinearAcceleration(accel, gyro) {
   mSensorData.sensorName = "SMI240 BOSCH Linear Accelerometer Sensor";
-  mSensorData.minDelayUs = 5000;
-  mSensorData.maxDelayUs = 20000;
-  mSensorData.reportMode = CONTINUOUS;
 
   mGyroVar = SMI240_GYRO_VAR;
 }
@@ -109,23 +102,18 @@ Smi240LinearAcc::Smi240LinearAcc(const std::shared_ptr<SensorCore> accel, const 
 Smi240Gravity::Smi240Gravity(const std::shared_ptr<SensorCore> accel, const std::shared_ptr<SensorCore> gyro)
   : Gravity(accel, gyro) {
   mSensorData.sensorName = "SMI240 BOSCH Gravity Sensor";
-  mSensorData.minDelayUs = 5000;
-  mSensorData.maxDelayUs = 20000;
-  mSensorData.reportMode = CONTINUOUS;
 
   mGyroVar = SMI240_GYRO_VAR;
 }
 
-Smi240AccUncalibrated::Smi240AccUncalibrated(const std::shared_ptr<SensorCore> base) : Dummy(base) {
+Smi240AccUncalibrated::Smi240AccUncalibrated(const std::shared_ptr<SensorCore> base) : Uncalibrated(base) {
   mSensorData.sensorName = "SMI240 BOSCH Accelerometer Uncalibrated Sensor";
   mSensorData.type = BoschSensorType::ACCEL_UNCALIBRATED;
-  mSensorData.minDelayUs = 5000;
 }
 
-Smi240GyroUncalibrated::Smi240GyroUncalibrated(const std::shared_ptr<SensorCore> base) : Dummy(base) {
+Smi240GyroUncalibrated::Smi240GyroUncalibrated(const std::shared_ptr<SensorCore> base) : Uncalibrated(base) {
   mSensorData.sensorName = "SMI240 BOSCH Gyroscope Uncalibrated Sensor";
   mSensorData.type = BoschSensorType::GYRO_UNCALIBRATED;
-  mSensorData.minDelayUs = 5000;
 }
 
 }  // namespace bosch::sensors

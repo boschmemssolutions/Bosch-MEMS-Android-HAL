@@ -1,5 +1,8 @@
 /*
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
  * Copyright (C) 2021 The Android Open Source Project
+ * Copyright (C) 2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -291,11 +294,41 @@ void convertToAidlEvent(const V2_1Event& hidlEvent, AidlEvent* aidlEvent) {
       additionalInfo.type = (AdditionalInfo::AdditionalInfoType)hidlEvent.u.additional.type;
       additionalInfo.serial = hidlEvent.u.additional.serial;
 
-      AdditionalInfo::AdditionalInfoPayload::Int32Values int32Values;
-      std::copy(hidlEvent.u.additional.u.data_int32.data(),
-                hidlEvent.u.additional.u.data_int32.data() + hidlEvent.u.additional.u.data_int32.size(),
-                std::begin(int32Values.values));
-      additionalInfo.payload.set<AdditionalInfo::AdditionalInfoPayload::dataInt32>(int32Values);
+      // The HIDL union carries no tag, so derive it from the AINFO type's documented payload format.
+      bool isFloatPayload = false;
+      switch (additionalInfo.type) {
+        case AdditionalInfo::AdditionalInfoType::AINFO_UNTRACKED_DELAY:
+        case AdditionalInfo::AdditionalInfoType::AINFO_INTERNAL_TEMPERATURE:
+        case AdditionalInfo::AdditionalInfoType::AINFO_VEC3_CALIBRATION:
+        case AdditionalInfo::AdditionalInfoType::AINFO_SENSOR_PLACEMENT:
+        case AdditionalInfo::AdditionalInfoType::AINFO_SAMPLING:
+        case AdditionalInfo::AdditionalInfoType::AINFO_CHANNEL_NOISE:
+        case AdditionalInfo::AdditionalInfoType::AINFO_CHANNEL_SAMPLER:
+        case AdditionalInfo::AdditionalInfoType::AINFO_CHANNEL_LINEAR_TRANSFORM:
+        case AdditionalInfo::AdditionalInfoType::AINFO_CHANNEL_NONLINEAR_MAP:
+        case AdditionalInfo::AdditionalInfoType::AINFO_CHANNEL_RESAMPLER:
+        case AdditionalInfo::AdditionalInfoType::AINFO_LOCAL_GEOMAGNETIC_FIELD:
+        case AdditionalInfo::AdditionalInfoType::AINFO_LOCAL_GRAVITY:
+        case AdditionalInfo::AdditionalInfoType::AINFO_MAGNETIC_FIELD_CALIBRATION:
+          isFloatPayload = true;
+          break;
+        default:
+          break;
+      }
+
+      if (isFloatPayload) {
+        AdditionalInfo::AdditionalInfoPayload::FloatValues floatValues;
+        std::copy(hidlEvent.u.additional.u.data_float.data(),
+                  hidlEvent.u.additional.u.data_float.data() + hidlEvent.u.additional.u.data_float.size(),
+                  std::begin(floatValues.values));
+        additionalInfo.payload.set<AdditionalInfo::AdditionalInfoPayload::dataFloat>(floatValues);
+      } else {
+        AdditionalInfo::AdditionalInfoPayload::Int32Values int32Values;
+        std::copy(hidlEvent.u.additional.u.data_int32.data(),
+                  hidlEvent.u.additional.u.data_int32.data() + hidlEvent.u.additional.u.data_int32.size(),
+                  std::begin(int32Values.values));
+        additionalInfo.payload.set<AdditionalInfo::AdditionalInfoPayload::dataInt32>(int32Values);
+      }
       aidlEvent->payload.set<Event::EventPayload::additional>(additionalInfo);
       break;
     }

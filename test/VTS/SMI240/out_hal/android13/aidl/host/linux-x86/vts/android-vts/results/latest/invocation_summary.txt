@@ -2,26 +2,25 @@ TEXT:
 ============================================
 ================= Results ==================
 =============== Consumed Time ==============
-    arm64-v8a BoschAidlHalSensorsTargetTest: 2m 0s
-    arm64-v8a VtsAidlHalSensorsTargetTest: 1m 34s
-    arm64-v8a VtsHalSensorManagerV1_0TargetTest: 51s
-Total aggregated tests run time: 4m 26s
+    arm64-v8a BoschAidlHalSensorsTargetTest: 2m 7s
+    arm64-v8a VtsAidlHalSensorsTargetTest: 1m 32s
+    arm64-v8a VtsHalSensorManagerV1_0TargetTest: 52s
+Total aggregated tests run time: 4m 32s
 ============== TOP 3 Slow Modules ==============
-    arm64-v8a VtsHalSensorManagerV1_0TargetTest: 0.08 tests/sec [4 tests / 51915 msec]
-    arm64-v8a BoschAidlHalSensorsTargetTest: 0.12 tests/sec [14 tests / 120581 msec]
-    arm64-v8a VtsAidlHalSensorsTargetTest: 0.13 tests/sec [12 tests / 94461 msec]
+    arm64-v8a VtsHalSensorManagerV1_0TargetTest: 0.08 tests/sec [4 tests / 52181 msec]
+    arm64-v8a VtsAidlHalSensorsTargetTest: 0.13 tests/sec [12 tests / 92950 msec]
+    arm64-v8a BoschAidlHalSensorsTargetTest: 0.13 tests/sec [17 tests / 127474 msec]
 ============== Modules Preparation Times ==============
-    arm64-v8a VtsAidlHalSensorsTargetTest => prep = 3969 ms || clean = 37085 ms
-    arm64-v8a VtsHalSensorManagerV1_0TargetTest => prep = 3382 ms || clean = 51156 ms
-    arm64-v8a BoschAidlHalSensorsTargetTest => prep = 4168 ms || clean = 37959 ms
-Total preparation time: 11s  ||  Total tear down time: 2m 6s
+    arm64-v8a VtsAidlHalSensorsTargetTest => prep = 4168 ms || clean = 35936 ms
+    arm64-v8a VtsHalSensorManagerV1_0TargetTest => prep = 3383 ms || clean = 50950 ms
+    arm64-v8a BoschAidlHalSensorsTargetTest => prep = 4186 ms || clean = 36038 ms
+Total preparation time: 11s  ||  Total tear down time: 2m 2s
 =======================================================
 =============== Summary ===============
-Total Run time: 6m 3s
+Total Run time: 6m 5s
 3/3 modules completed
-Total Tests       : 30
-PASSED            : 29
+Total Tests       : 33
+PASSED            : 33
 FAILED            : 0
-IGNORED           : 1
 ============== End of Results ==============
 ============================================

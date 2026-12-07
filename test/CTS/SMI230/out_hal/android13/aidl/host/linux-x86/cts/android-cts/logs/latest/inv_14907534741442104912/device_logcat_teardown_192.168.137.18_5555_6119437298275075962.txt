@@ -1,0 +1,114 @@
+11-25 22:03:09.333 10102  1369  1633 W MediaProvider: isAppCloneUserPair for user 0: false
+11-25 22:03:09.336 10102  1369  1633 V MediaProvider: Inserted id:1000000101 less than next row id backup:1000001000.
+11-25 22:03:09.567 10102  1369  1515 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to com.android.shell
+11-25 22:03:10.365 shell 10778 10778 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-25 22:03:10.375 shell 10778 10778 I AndroidRuntime: Using default boot image
+11-25 22:03:10.375 shell 10778 10778 I AndroidRuntime: Leaving lock profiling enabled
+11-25 22:03:10.381 shell 10778 10778 W app_process: ART APEX data files are untrusted.
+11-25 22:03:10.381 shell 10778 10778 I app_process: Core platform API reporting enabled, enforcing=false
+11-25 22:03:10.623 shell 10778 10778 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+11-25 22:03:10.623 shell 10778 10778 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt70l.dat
+11-25 22:03:10.682 shell 10778 10778 D AndroidRuntime: Calling main entry com.android.commands.content.Content
+11-25 22:03:10.687  1000   484   780 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 1010111; state: DISABLED
+11-25 22:03:10.687  1000   484   780 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 1010111; state: DISABLED
+11-25 22:03:10.687  1000   484   780 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 1010111; state: DISABLED
+11-25 22:03:10.687  1000   484   780 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 1010111; state: DISABLED
+11-25 22:03:10.688  1000   484   511 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 1010111; state: DISABLED
+11-25 22:03:10.688  root   254   254 W Zygote  : forkRepeatedly terminated due to non-simple command
+11-25 22:03:10.688  root   254   254 D Zygote  : mbuffer starts with 15, nice name is , mEnd = 2261, mNext = 35, mLinesLeft = 13, mFd = 5
+11-25 22:03:10.692  root   254   254 I Zygote  : Entering forkRepeatedly native zygote loop
+11-25 22:03:10.701  root   254   254 D Zygote  : Forked child process 10797
+11-25 22:03:10.702  1000   484   511 I ActivityManager: Start proc 10797:android.tradefed.contentprovider/u10a111 for content provider {android.tradefed.contentprovider/android.tradefed.contentprovider.ManagedFileContentProvider}
+11-25 22:03:10.709  root 10797 10797 I Zygote  : seccomp disabled by setenforce 0
+11-25 22:03:10.710 1010111 10797 10797 I libc    : SetHeapTaggingLevel: tag level set to 0
+11-25 22:03:10.726 shell   323   368 I adbd    : jdwp connection from 10797
+11-25 22:03:10.737  1000   484   782 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 1010111; state: DISABLED
+11-25 22:03:10.738  1000   484   782 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 1010111; state: DISABLED
+11-25 22:03:10.744 1010111 10797 10797 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 1010111; state: DISABLED
+11-25 22:03:10.752 1010111 10797 10797 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+11-25 22:03:10.795 1010111 10797 10797 V GraphicsEnvironment: ANGLE Developer option for 'android.tradefed.contentprovider' set to: 'default'
+11-25 22:03:10.796 1010111 10797 10797 V GraphicsEnvironment: ANGLE GameManagerService for android.tradefed.contentprovider: false
+11-25 22:03:10.796 1010111 10797 10797 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+11-25 22:03:10.799 1010111 10797 10797 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+11-25 22:03:10.799 1010111 10797 10797 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+11-25 22:03:10.806 1010111 10797 10810 E TradefedContentProvider: Query - File from uri: 'content://android.tradefed.contentprovider/%252Fsdcard%252Freport-log-files%252F' does not exists.
+11-25 22:03:10.809 shell 10778 10778 D AndroidRuntime: Shutting down VM
+11-25 22:03:11.770  1000   484   510 I ActivityManager: Force stopping android.tradefed.contentprovider appid=10111 user=-1: deletePackageX
+11-25 22:03:11.770  1000   484   510 I ActivityManager: Killing 10797:android.tradefed.contentprovider/u10a111 (adj 905): stop android.tradefed.contentprovider due to deletePackageX
+11-25 22:03:11.775  1000   484   512 I libprocessgroup: Successfully killed process cgroup uid 1010111 pid 10797 in 0ms
+11-25 22:03:11.784  root   334  3053 D installd: Found valid user 12
+11-25 22:03:11.784  root   334  3053 D installd: Found valid user 11
+11-25 22:03:11.784  root   334  3053 D installd: Found valid user 10
+11-25 22:03:11.789  1000   484   782 V ActivityManager: Got obituary of 10797:android.tradefed.contentprovider
+11-25 22:03:11.789  root   254   254 I Zygote  : Process 10797 exited due to signal 9 (Killed)
+01-01 02:34:06.250  root     0     0 I logd    : start watching /data/system/packages.list ...
+01-01 02:34:06.257  root     0     0 I logd    : ReadPackageList, total packages: 116
+11-25 22:03:11.938  1000   484   529 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+11-25 22:03:11.938  1000   484   529 D PackageManager: Clear ephemeral installer activity
+11-25 22:03:11.938  1000   484   501 W Looper  : Slow dispatch took 151ms android.fg h=android.os.Handler c=<recycled PooledLambda@d66d38c> m=0
+11-25 22:03:11.940  1000   484  1371 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-25 22:03:11.940  1000   484  1371 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-25 22:03:11.942  1000   484  1371 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-25 22:03:11.952  1000   484   529 I ActivityManager: Force stopping android.tradefed.contentprovider appid=10111 user=10: pkg removed
+11-25 22:03:11.960  1000   484   529 I ActivityManager: Force stopping android.tradefed.contentprovider appid=10111 user=0: pkg removed
+11-25 22:03:12.013 1010102  1698  1698 I MediaProvider: Invalidating LocalCallingIdentity cache for package android.tradefed.contentprovider. Reason: package android.intent.action.PACKAGE_REMOVED
+11-25 22:03:12.013 1010102  1698  1698 W MediaProvider: WorkProfileOwnerApps cache is empty
+11-25 22:03:12.018  1000   484   573 V StorageManagerService: Package android.tradefed.contentprovider does not have legacy storage
+11-25 22:03:12.020  1000   484   555 I RoleService: Granting default roles...
+11-25 22:03:12.020 radio   734   734 D CarrierSvcBindHelper: onPackageRemoved: android.tradefed.contentprovider
+11-25 22:03:12.024  1000   695   930 D CarPackageManagerService: Updating allowlist and denylist mapping for package: android.tradefed.contentprovider for UserId: 10
+11-25 22:03:12.036 10102  1369  1369 I MediaProvider: Invalidating LocalCallingIdentity cache for package android.tradefed.contentprovider. Reason: package android.intent.action.PACKAGE_REMOVED
+11-25 22:03:12.037  1000   695   930 W CarPackageManagerService: android.tradefed.contentprovider not installed! User Id: 10
+11-25 22:03:12.037  1000   695   930 D CarPackageManagerService: Updating allowlist and denylist mapping for package: android.tradefed.contentprovider for UserId: 0
+11-25 22:03:12.037 10102  1369  1369 W MediaProvider: WorkProfileOwnerApps cache is empty
+11-25 22:03:12.044 1010100  2376 10586 W Role    : Cannot get ApplicationInfo for default holder: com.android.messaging
+11-25 22:03:12.047  1000   484   599 W WifiService: Couldn't get PackageInfo for package:android.tradefed.contentprovider
+11-25 22:03:12.047  1000   484   599 D WifiService: Remove settings for package:android.tradefed.contentprovider
+11-25 22:03:12.047  1000   484   599 D WifiConfigManager: Remove all networks for app ApplicationInfo{c973345 android.tradefed.contentprovider}
+11-25 22:03:12.049  1000   484   565 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+11-25 22:03:12.051  1000   484   573 V StorageManagerService: Package android.tradefed.contentprovider does not have legacy storage
+11-25 22:03:12.051  1000   695   930 W CarPackageManagerService: android.tradefed.contentprovider not installed! User Id: 0
+11-25 22:03:12.054  1000   695   930 D CarPackageManagerService: Updating allowlist and denylist mapping for package: android.tradefed.contentprovider for UserId: 10
+11-25 22:03:12.055  1000   695   930 W CarPackageManagerService: android.tradefed.contentprovider not installed! User Id: 10
+11-25 22:03:12.055  1000   695   930 D CarPackageManagerService: Updating allowlist and denylist mapping for package: android.tradefed.contentprovider for UserId: 0
+11-25 22:03:12.056  1000   695   930 W CarPackageManagerService: android.tradefed.contentprovider not installed! User Id: 0
+11-25 22:03:12.068 radio   734   734 D CarrierSvcBindHelper: onPackageRemoved: android.tradefed.contentprovider
+11-25 22:03:12.075  1000   484   599 D WifiConfigStore: Writing to stores completed in 28 ms.
+11-25 22:03:12.075  1000   484   599 I PasspointManager: No app ops listener found for android.tradefed.contentprovider
+11-25 22:03:12.078  1000   484   509 W TextServicesManagerService: no available spell checker services found
+11-25 22:03:12.080  1000   484   549 I RollbackManager: broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=android.tradefed.contentprovider
+11-25 22:03:12.080  1000   484   549 I RollbackManager: broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=android.tradefed.contentprovider
+11-25 22:03:12.084  1000   484   599 W WifiService: Couldn't get PackageInfo for package:android.tradefed.contentprovider
+11-25 22:03:12.084  1000   484   599 D WifiService: Remove settings for package:android.tradefed.contentprovider
+11-25 22:03:12.084  1000   484   599 D WifiConfigManager: Remove all networks for app ApplicationInfo{4ab07ec android.tradefed.contentprovider}
+11-25 22:03:12.106  1000   484   510 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package: flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+11-25 22:03:12.109  1000   484   484 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 1001000; state: DISABLED
+11-25 22:03:12.109  1000   484   484 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 1001000; state: DISABLED
+11-25 22:03:12.111  1000   484   596 W BestClock: java.time.DateTimeException: Missing NTP fix
+11-25 22:03:12.112  1000   484   484 W Looper  : Slow dispatch took 103ms main h=android.app.ActivityThread$H c=android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0@3b18608 m=0
+11-25 22:03:12.112  1000   484   484 I GameManagerService: Disabling downscale for android.tradefed.contentprovider
+11-25 22:03:12.116  1000   484   509 W TextServicesManagerService: no available spell checker services found
+11-25 22:03:12.124  root   334  3053 D installd: Found valid user 12
+11-25 22:03:12.124  root   334  3053 D installd: Found valid user 11
+11-25 22:03:12.124  root   334  3053 D installd: Found valid user 10
+11-25 22:03:12.133  1000   484   599 D WifiConfigStore: Writing to stores completed in 47 ms.
+11-25 22:03:12.133  1000   484   599 I PasspointManager: No app ops listener found for android.tradefed.contentprovider
+11-25 22:03:12.142  1000   484   596 W BestClock: java.time.DateTimeException: Missing NTP fix
+11-25 22:03:12.198  1000   484   510 I ActivityManager: Force stopping com.android.tradefed.utils.wifi appid=10109 user=-1: deletePackageX
+11-25 22:03:12.241  1000   484   494 I system_server: Background concurrent copying GC freed 318533(18MB) AllocSpace objects, 54(2096KB) LOS objects, 50% free, 16MB/33MB, paused 1.880ms,191us total 300.478ms
+01-01 02:34:06.629  root     0     0 I logd    : start watching /data/system/packages.list ...
+01-01 02:34:06.637  root     0     0 I logd    : ReadPackageList, total packages: 115
+11-25 22:03:12.372  1000   484   484 W Looper  : Slow dispatch took 230ms main h=android.app.ActivityThread$H c=android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0@6ac3f50 m=0
+11-25 22:03:12.373  1000   484   484 W Looper  : Slow delivery took 362ms main h=android.app.ActivityThread$H c=android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0@a818549 m=0
+11-25 22:03:12.373  1000   484   529 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+11-25 22:03:12.373  1000   484   529 D PackageManager: Clear ephemeral installer activity
+11-25 22:03:12.375  1000   484   596 W system_server: Long monitor contention with owner android.fg (501) at com.android.server.pm.Computer com.android.server.pm.PackageManagerService.snapshotComputer()(PackageManagerService.java:1111) waiters=2 in com.android.server.pm.Computer com.android.server.pm.PackageManagerService.snapshotComputer() for 227ms
+11-25 22:03:12.379  1000   484   510 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package: flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+11-25 22:03:12.380  1000   484   501 W Looper  : Slow dispatch took 273ms android.fg h=android.os.Handler c=<recycled PooledLambda@75bab6f> m=0
+11-25 22:03:12.381  1000   484   501 W Looper  : Slow delivery took 432ms android.fg h=android.os.Handler c=<recycled PooledLambda@1850293> m=0
+11-25 22:03:12.382  1000   484  1371 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-25 22:03:12.382  1000   484  1371 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-25 22:03:12.384  1000   484  1371 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-25 22:03:12.389  1000   484   555 I RoleService: Granting default roles...
+11-25 22:03:12.394  1000   484   510 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 1010036; state: DISABLED
+11-25 22:03:12.395  1000   484   510 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 1010036; state: DISABLED

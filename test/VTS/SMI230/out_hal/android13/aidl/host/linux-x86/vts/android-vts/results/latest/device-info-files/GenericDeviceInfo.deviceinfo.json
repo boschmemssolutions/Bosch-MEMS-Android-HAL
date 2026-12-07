@@ -7,7 +7,7 @@
   "build_brand": "Raspberry",
   "build_model": "Raspberry Pi 4",
   "build_type": "userdebug",
-  "build_fingerprint": "Raspberry/bosch_hal_aidl/rpi4:13/TQ3A.230901.001/4:userdebug/test-keys",
+  "build_fingerprint": "Raspberry/bosch_hal_aidl/rpi4:13/TQ3A.230901.001/3:userdebug/test-keys",
   "build_abi": "arm64-v8a",
   "build_abi2": "",
   "build_serial": "100000009d2b0d07",

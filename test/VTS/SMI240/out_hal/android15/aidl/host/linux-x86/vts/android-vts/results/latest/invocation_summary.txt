@@ -2,26 +2,25 @@ TEXT:
 ============================================
 ================= Results ==================
 =============== Consumed Time ==============
-    arm64-v8a BoschAidlHalSensorsTargetTest: 2m 13s
-    arm64-v8a VtsAidlHalSensorsTargetTest: 1m 34s
+    arm64-v8a BoschAidlHalSensorsTargetTest: 2m 28s
+    arm64-v8a VtsAidlHalSensorsTargetTest: 1m 49s
     arm64-v8a VtsHalSensorManagerTargetTest: 6s
-Total aggregated tests run time: 3m 54s
+Total aggregated tests run time: 4m 25s
 ============== TOP 3 Slow Modules ==============
-    arm64-v8a BoschAidlHalSensorsTargetTest: 0.11 tests/sec [15 tests / 133464 msec]
-    arm64-v8a VtsAidlHalSensorsTargetTest: 0.14 tests/sec [13 tests / 94586 msec]
-    arm64-v8a VtsHalSensorManagerTargetTest: 0.78 tests/sec [5 tests / 6406 msec]
+    arm64-v8a VtsAidlHalSensorsTargetTest: 0.12 tests/sec [13 tests / 109691 msec]
+    arm64-v8a BoschAidlHalSensorsTargetTest: 0.12 tests/sec [18 tests / 148876 msec]
+    arm64-v8a VtsHalSensorManagerTargetTest: 0.73 tests/sec [5 tests / 6885 msec]
 ============== Modules Preparation Times ==============
-    arm64-v8a VtsHalSensorManagerTargetTest => prep = 13057 ms || clean = 6080 ms
-    arm64-v8a VtsAidlHalSensorsTargetTest => prep = 3713 ms || clean = 37491 ms
-    arm64-v8a BoschAidlHalSensorsTargetTest => prep = 13216 ms || clean = 54161 ms
-Total preparation time: 29s  ||  Total tear down time: 1m 37s
+    arm64-v8a VtsHalSensorManagerTargetTest => prep = 2971 ms || clean = 6050 ms
+    arm64-v8a VtsAidlHalSensorsTargetTest => prep = 3779 ms || clean = 54140 ms
+    arm64-v8a BoschAidlHalSensorsTargetTest => prep = 13325 ms || clean = 58079 ms
+Total preparation time: 20s  ||  Total tear down time: 1m 58s
 =======================================================
 =============== Summary ===============
-Total Run time: 7m 2s
+Total Run time: 7m 19s
 3/3 modules completed
-Total Tests       : 33
-PASSED            : 32
+Total Tests       : 36
+PASSED            : 36
 FAILED            : 0
-IGNORED           : 1
 ============== End of Results ==============
 ============================================

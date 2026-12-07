@@ -3,7 +3,7 @@
   "os_name": "Linux",
   "node_name": "localhost",
   "os_release": "6.6.116-v8-g06e9d6ca8fe9-dirty",
-  "os_version": "#1 SMP PREEMPT Wed Dec 17 09:53:32 UTC 2025",
+  "os_version": "#1 SMP PREEMPT Wed Nov 25 15:43:22 UTC 2026",
   "hardware_id": "aarch64",
   "kernel_version": "6.6.116",
   "sepolicy_version": "202404",

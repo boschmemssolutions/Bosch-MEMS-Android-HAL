@@ -12,7 +12,7 @@ Test Report
 | Suite / Plan | CTS / cts |
 | Suite / Build | 13\_r5 / eng.she2rt.20251128.190128 |
 | Host Info | Result/@start RT-C-008FN (Linux - 5.15.0-139-generic) |
-| Start time / End Time | Thu Jan 22 09:31:26 UTC 2026 / Thu Jan 22 11:48:27 UTC 2026 |
+| Start time / End Time | Fri Nov 27 22:10:35 UTC 2026 / Sat Nov 28 00:28:55 UTC 2026 |
 | Tests Passed | 1215 |
 | Tests Failed | 0 |
 | Modules Done | 3 |

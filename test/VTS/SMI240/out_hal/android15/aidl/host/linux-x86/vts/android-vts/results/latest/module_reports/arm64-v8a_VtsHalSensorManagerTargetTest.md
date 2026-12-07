@@ -13,4 +13,4 @@
 | PerInstance/SensorManagerTest#List/0\_android\_frameworks\_sensorservice\_ISensorManager\_default | pass |  |
 | PerInstance/SensorManagerTest#Ashmem/0\_android\_frameworks\_sensorservice\_ISensorManager\_default | pass |  |
 | PerInstance/SensorManagerTest#GetDefaultAccelerometer/0\_android\_frameworks\_sensorservice\_ISensorManager\_default | pass |  |
-| PerInstance/SensorManagerTest#Accelerometer/0\_android\_frameworks\_sensorservice\_ISensorManager\_default | IGNORED |  |
+| PerInstance/SensorManagerTest#Accelerometer/0\_android\_frameworks\_sensorservice\_ISensorManager\_default | pass |  |

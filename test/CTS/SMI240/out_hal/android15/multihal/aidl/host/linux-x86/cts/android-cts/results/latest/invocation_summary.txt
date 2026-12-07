@@ -2,19 +2,19 @@ TEXT:
 ============================================
 ================= Results ==================
 =============== Consumed Time ==============
-    arm64-v8a CtsSensorTestCases[instant]: 47m 56s
-    arm64-v8a CtsSensorTestCases: 43m 45s
-Total aggregated tests run time: 1h 31m 42s
+    arm64-v8a CtsSensorTestCases[instant]: 47m 58s
+    arm64-v8a CtsSensorTestCases: 44m 29s
+Total aggregated tests run time: 1h 32m 28s
 ============== TOP 2 Slow Modules ==============
-    arm64-v8a CtsSensorTestCases[instant]: 0.15 tests/sec [428 tests / 2876379 msec]
-    arm64-v8a CtsSensorTestCases: 0.16 tests/sec [418 tests / 2625649 msec]
+    arm64-v8a CtsSensorTestCases[instant]: 0.15 tests/sec [428 tests / 2878893 msec]
+    arm64-v8a CtsSensorTestCases: 0.16 tests/sec [418 tests / 2669119 msec]
 ============== Modules Preparation Times ==============
-    arm64-v8a CtsSensorTestCases => prep = 5066 ms || clean = 1930 ms
-    arm64-v8a CtsSensorTestCases[instant] => prep = 2825 ms || clean = 2338 ms
-Total preparation time: 7s  ||  Total tear down time: 4s
+    arm64-v8a CtsSensorTestCases => prep = 5827 ms || clean = 1673 ms
+    arm64-v8a CtsSensorTestCases[instant] => prep = 3217 ms || clean = 1940 ms
+Total preparation time: 9s  ||  Total tear down time: 3s
 =======================================================
 =============== Summary ===============
-Total Run time: 1h 35m 1s
+Total Run time: 1h 35m 48s
 2/2 modules completed
 Total Tests       : 846
 PASSED            : 846

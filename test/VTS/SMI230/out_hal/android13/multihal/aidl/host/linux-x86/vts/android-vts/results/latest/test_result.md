@@ -12,12 +12,12 @@ Test Report
 | Suite / Plan | VTS / vts-bosch |
 | Suite / Build | 13\_r4 / eng.she2rt.20250514.110827 |
 | Host Info | Result/@start RT-C-008FN (Linux - 5.15.0-139-generic) |
-| Start time / End Time | Thu Jan 22 12:24:01 UTC 2026 / Thu Jan 22 12:29:57 UTC 2026 |
-| Tests Passed | 29 |
+| Start time / End Time | Fri Nov 27 18:09:24 UTC 2026 / Fri Nov 27 18:15:44 UTC 2026 |
+| Tests Passed | 32 |
 | Tests Failed | 0 |
 | Modules Done | 3 |
 | Modules Total | 3 |
-| Fingerprint | Raspberry/bosch\_hal\_aidl/rpi4:13/TQ3A.230901.001/4:userdebug/test-keys |
+| Fingerprint | Raspberry/bosch\_hal\_aidl/rpi4:13/TQ3A.230901.001/3:userdebug/test-keys |
 | Security Patch | 2023-09-01 |
 | Release (SDK) | 13 (33) |
 | ABIs | arm64-v8a,armeabi-v7a,armeabi |
@@ -26,9 +26,9 @@ Test Report
 
 | Module | Passed | Failed | Assumption Failure | Ignored | Total Tests | Done | Reason |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [arm64-v8a BoschAidlHalSensorsTargetTest](#arm64-v8a%C2%A0BoschAidlHalSensorsTargetTest) | 14 | 0 | 0 | 0 | 14 | true |  |
+| [arm64-v8a BoschAidlHalSensorsTargetTest](#arm64-v8a%C2%A0BoschAidlHalSensorsTargetTest) | 16 | 0 | 0 | 1 | 17 | true |  |
 | [arm64-v8a VtsAidlHalSensorsTargetTest](#arm64-v8a%C2%A0VtsAidlHalSensorsTargetTest) | 12 | 0 | 0 | 0 | 12 | true |  |
-| [arm64-v8a VtsHalSensorManagerV1\_0TargetTest](#arm64-v8a%C2%A0VtsHalSensorManagerV1_0TargetTest) | 3 | 0 | 0 | 1 | 4 | true |  |  
+| [arm64-v8a VtsHalSensorManagerV1\_0TargetTest](#arm64-v8a%C2%A0VtsHalSensorManagerV1_0TargetTest) | 4 | 0 | 0 | 0 | 4 | true |  |  
 
 |  |  |  |
 | --- | --- | --- |
@@ -47,6 +47,9 @@ Test Report
 | Sensors/BoschSensorTest#GyroscopeCheckMultiChannelVector/0\_android\_hardware\_sensors\_ISensors\_default | pass |  |
 | Sensors/BoschSensorTest#LinearAccelerationCheckMultiChannelVector/0\_android\_hardware\_sensors\_ISensors\_default | pass |  |
 | Sensors/BoschSensorTest#GravityCheckMultiChannelVector/0\_android\_hardware\_sensors\_ISensors\_default | pass |  |
+| Sensors/BoschSensorTest#AccelerometerCheckTemperature/0\_android\_hardware\_sensors\_ISensors\_default | pass |  |
+| Sensors/BoschSensorTest#GyroscopeCheckTemperature/0\_android\_hardware\_sensors\_ISensors\_default | IGNORED |  |
+| Sensors/BoschSensorTest#AccelerometerIgnoresForeignScanElements/0\_android\_hardware\_sensors\_ISensors\_default | pass |  |
 | Sensors/BoschSensorTest#ConfigCheck/0\_android\_hardware\_sensors\_ISensors\_default | pass |  |
 
 |  |  |  |
@@ -73,4 +76,4 @@ Test Report
 | PerInstance/SensorManagerTest#List/0\_default | pass |  |
 | PerInstance/SensorManagerTest#Ashmem/0\_default | pass |  |
 | PerInstance/SensorManagerTest#GetDefaultAccelerometer/0\_default | pass |  |
-| PerInstance/SensorManagerTest#Accelerometer/0\_default | IGNORED |  |
+| PerInstance/SensorManagerTest#Accelerometer/0\_default | pass |  |

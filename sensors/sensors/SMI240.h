@@ -1,5 +1,7 @@
 /*
- * Copyright (C) 2024,2026 Robert Bosch GmbH
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -30,6 +32,8 @@ public:
   ~Smi240Acc() = default;
 
   void init(int deviceNum) override;
+
+protected:
   void enableSensor(bool enable) override;
   void setSamplingRate(int64_t samplingPeriodNs, int64_t reportLatencyNs) override;
 
@@ -43,6 +47,8 @@ public:
   ~Smi240Gyro() = default;
 
   void init(int deviceNum) override;
+
+protected:
   void enableSensor(bool enable) override;
   void setSamplingRate(int64_t samplingPeriodNs, int64_t reportLatencyNs) override;
 
@@ -62,13 +68,13 @@ public:
   ~Smi240Gravity() = default;
 };
 
-class Smi240AccUncalibrated : public Dummy {
+class Smi240AccUncalibrated : public Uncalibrated {
 public:
   Smi240AccUncalibrated(const std::shared_ptr<SensorCore> base);
   ~Smi240AccUncalibrated() = default;
 };
 
-class Smi240GyroUncalibrated : public Dummy {
+class Smi240GyroUncalibrated : public Uncalibrated {
 public:
   Smi240GyroUncalibrated(const std::shared_ptr<SensorCore> base);
   ~Smi240GyroUncalibrated() = default;

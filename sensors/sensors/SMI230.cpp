@@ -1,5 +1,7 @@
 /*
- * Copyright (C) 2024-2026 Robert Bosch GmbH
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -24,7 +26,6 @@ Smi230Acc::Smi230Acc(const std::shared_ptr<ISensorThread> sensorThread) : Accele
   mSensorData.driverName = "smi230acc";
   mSensorData.sensorName = "SMI230 BOSCH Accelerometer Sensor";
   mSensorData.propertyIdentifier = "smi230";
-  mSensorData.temperatureSysfsRaw = "in_temp_raw";
   mSensorData.minDelayUs = 5000;
   mSensorData.scanType = readScanType(ScanType::DRDY);
   if ((mSensorData.scanType == ScanType::DRDY) || (mSensorData.scanType == ScanType::HW_FIFO)) {
@@ -33,8 +34,6 @@ Smi230Acc::Smi230Acc(const std::shared_ptr<ISensorThread> sensorThread) : Accele
     mSensorData.maxDelayUs = 2000000;
   }
   mSensorData.power = 0.2f;
-  mSensorData.temperatureScale = 0.001f;
-  mSensorData.temperatureOffset = 0;
 };
 
 Smi230Gyro::Smi230Gyro(const std::shared_ptr<ISensorThread> sensorThread) : Gyroscope(sensorThread, mGyroData) {
@@ -54,9 +53,6 @@ Smi230Gyro::Smi230Gyro(const std::shared_ptr<ISensorThread> sensorThread) : Gyro
 Smi230LinearAcc::Smi230LinearAcc(const std::shared_ptr<SensorCore> accel, const std::shared_ptr<SensorCore> gyro)
   : LinearAcceleration(accel, gyro) {
   mSensorData.sensorName = "SMI230 BOSCH Linear Accelerometer Sensor";
-  mSensorData.minDelayUs = 5000;
-  mSensorData.maxDelayUs = 20000;
-  mSensorData.reportMode = CONTINUOUS;
 
   mGyroVar = SMI230_GYRO_VAR;
 }
@@ -65,23 +61,18 @@ Smi230Gravity::Smi230Gravity(const std::shared_ptr<SensorCore> accel, const std:
   : Gravity(accel, gyro) {
   mSensorData.sensorName = "SMI230 BOSCH Gravity Sensor";
   mSensorData.type = BoschSensorType::GRAVITY;
-  mSensorData.minDelayUs = 5000;
-  mSensorData.maxDelayUs = 20000;
-  mSensorData.reportMode = CONTINUOUS;
 
   mGyroVar = SMI230_GYRO_VAR;
 }
 
-Smi230AccUncalibrated::Smi230AccUncalibrated(const std::shared_ptr<SensorCore> base) : Dummy(base) {
+Smi230AccUncalibrated::Smi230AccUncalibrated(const std::shared_ptr<SensorCore> base) : Uncalibrated(base) {
   mSensorData.sensorName = "SMI230 BOSCH Accelerometer Uncalibrated Sensor";
   mSensorData.type = BoschSensorType::ACCEL_UNCALIBRATED;
-  mSensorData.minDelayUs = 5000;
 }
 
-Smi230GyroUncalibrated::Smi230GyroUncalibrated(const std::shared_ptr<SensorCore> base) : Dummy(base) {
+Smi230GyroUncalibrated::Smi230GyroUncalibrated(const std::shared_ptr<SensorCore> base) : Uncalibrated(base) {
   mSensorData.sensorName = "SMI230 BOSCH Gyroscope Uncalibrated Sensor";
   mSensorData.type = BoschSensorType::GYRO_UNCALIBRATED;
-  mSensorData.minDelayUs = 5000;
 }
 
 }  // namespace bosch::sensors

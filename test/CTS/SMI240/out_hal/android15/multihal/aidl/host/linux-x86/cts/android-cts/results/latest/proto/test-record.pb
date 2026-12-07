@@ -1,443 +1,444 @@
-ÿ•
-$4d05b320-d7a5-4a40-898c-dcb8b1fce2c7†”‚”
-%arm64-v8a CtsSensorTestCases[instant]$4d05b320-d7a5-4a40-898c-dcb8b1fce2c7¡ùù
-%arm64-v8a CtsSensorTestCases[instant]%arm64-v8a CtsSensorTestCases[instant]‹
-Fandroid.hardware.cts.SensorAdditionalInfoTest#testSensorAdditionalInfo%arm64-v8a CtsSensorTestCases[instant](:ÈË€¶åB¥ÈË€˜öSŒ
-Gandroid.hardware.cts.SensorBatchingFifoTest#testAccelerometerFifoLength%arm64-v8a CtsSensorTestCases[instant](:¥ÈËÀòÑxB¥ÈËÀòÑx”‘
-Landroid.hardware.cts.SensorBatchingFifoTest#testGameRotationVectorFifoLength%arm64-v8a CtsSensorTestCases[instant](:¥ÈË€÷yB¥ÈË€÷yŒ‰
-Bandroid.hardware.cts.SensorBatchingFifoTest#testPressureFifoLength%arm64-v8a CtsSensorTestCases[instant](:¥ÈËÀç„…B¥ÈË€ìÁ…•’
-Kandroid.hardware.cts.SensorBatchingFifoTest#testUncalMagnetometerFifoLength%arm64-v8a CtsSensorTestCases[instant](:¥ÈË€ìÁ…B¥ÈË€ìÁ…ˆ…
->android.hardware.cts.SensorBatchingTests#testAccelUncalibrated%arm64-v8a CtsSensorTestCases[instant](:¥ÈË€ìÁ…BµÈË€¾ºÄ–“
-Landroid.hardware.cts.SensorBatchingTests#testAccelUncalibrated_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:µÈËÀÂ÷ÄBÅÈËÀµ×Ş“
-Iandroid.hardware.cts.SensorBatchingTests#testAccelUncalibrated_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:ÅÈË€º”ßBÍÈË€†”Æ•’
-Landroid.hardware.cts.SensorBatchingTests#testAccelUncalibrated_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:ÍÈË€ûÆÒBÖÈË€…Ô™–
-Qandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibrated%arm64-v8a CtsSensorTestCases[instant](:ÖÈË€ú†(BæÈËÀúC§¤
-_android.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibrated_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:æÈË€ÿÚCBöÈËÀíı\¤¡
-\android.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibrated_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:öÈËÀíı\BşÈËÀ×ãu«¨
-bandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibrated_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:şÈË€Ü vBÈËÀ¶üš©¦
-_android.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibrated_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:ÈË€»¹›B–ÈË€ñ•¡š
-Sandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxes_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:–ÈËÀõÒ¡B¦ÈËÀñ¬¼š—
-Pandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxes_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:¦ÈË€öé¼B®ÈË€³íĞ 
-Vandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxes_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:®ÈËÀ·ªÑB¾ÈË€¯Çëš
-Sandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxes_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:¾ÈËÀ³„ìBÆÈËÀŞ“ş¡
-Wandroid.hardware.cts.SensorBatchingTests#testAccelerometerUncalibrated_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:ÆÈË€ãĞşBÖÈË€è¤š’
-Handroid.hardware.cts.SensorBatchingTests#testAccelerometer_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:ÖÈËÀìášBæÈË€¥¨®Œ
-Eandroid.hardware.cts.SensorBatchingTests#testAccelerometer_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:æÈËÀ©å®BîÈËÀşŞ–•’
-Kandroid.hardware.cts.SensorBatchingTests#testAccelerometer_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:îÈË€ƒœ—BşÈË€ë®½’
-Handroid.hardware.cts.SensorBatchingTests#testAccelerometer_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:şÈËÀïë½B‡‘ÈË€óè“—”
-Mandroid.hardware.cts.SensorBatchingTests#testGameRotationVector_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:‡‘ÈËÀ÷¥”B—‘ÈËÀÁ¤”‘
-Jandroid.hardware.cts.SensorBatchingTests#testGameRotationVector_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:—‘ÈË€•ş¤BŸ‘ÈË€“«²š—
-Pandroid.hardware.cts.SensorBatchingTests#testGameRotationVector_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:Ÿ‘ÈË€“«²B¯‘ÈËÀö€Ø—”
-Mandroid.hardware.cts.SensorBatchingTests#testGameRotationVector_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:¯‘ÈËÀö€ØB·‘ÈË€ùêå›
-Tandroid.hardware.cts.SensorBatchingTests#testGeomagneticRotationVector_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:·‘ÈË€ùêåB·‘ÈËÀéàñ›˜
-Qandroid.hardware.cts.SensorBatchingTests#testGeomagneticRotationVector_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:·‘ÈË€îòB·‘ÈË€îò¡
-Wandroid.hardware.cts.SensorBatchingTests#testGeomagneticRotationVector_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:·‘ÈË€îòB·‘ÈË€îò›
-Tandroid.hardware.cts.SensorBatchingTests#testGeomagneticRotationVector_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:·‘ÈË€îòB·‘ÈË€îòŒ‰
-Bandroid.hardware.cts.SensorBatchingTests#testGravity_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:·‘ÈË€îòBÇ‘ÈËÀÓÆŠ‰†
-?android.hardware.cts.SensorBatchingTests#testGravity_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:Ç‘ÈË€Øƒ‹BÏ‘ÈËÀÃ®õŒ
-Eandroid.hardware.cts.SensorBatchingTests#testGravity_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:Ï‘ÈËÀÃ®õBß‘ÈËÀÏ©Ÿ‹ˆ
-Bandroid.hardware.cts.SensorBatchingTests#testGravity_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:ß‘ÈË€ÔæŸBè‘ÈËÀÅïs¤¡
-[android.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxesUncalibrated_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:è‘ÈË€Ê¬tBø‘ÈËÀğş…¢Ÿ
-Xandroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxesUncalibrated_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:ø‘ÈËÀğş…B€’ÈË€•ş¤¨¥
-^android.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxesUncalibrated_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:€’ÈËÀ™»¥B’ÈË€µÀÃ¥¢
-[android.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxesUncalibrated_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:’ÈËÀ¹ıÃB˜’ÈËÀ¥¶Ï™–
-Oandroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxes_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:˜’ÈË€–¬ÛB¨’ÈË€Ó¯ï–“
-Landroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxes_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:¨’ÈËÀ×ìïB°’ÈËÀ¯Ş†œ™
-Randroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxes_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:°’ÈËÀ¤‘“BÀ’ÈË€äş´™–
-Oandroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxes_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:À’ÈË€äş´BÈ’ÈËÀÔôÀš—
-Pandroid.hardware.cts.SensorBatchingTests#testGyroscopeUncalibrated_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:È’ÈËÀÔôÀBØ’ÈË€»Ô—”
-Mandroid.hardware.cts.SensorBatchingTests#testGyroscopeUncalibrated_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:Ø’ÈË€‚îàBà’ÈË€àáÉœ™
-Sandroid.hardware.cts.SensorBatchingTests#testGyroscopeUncalibrated_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:à’ÈËÀäÊBñ’ÈË€´‰™–
-Pandroid.hardware.cts.SensorBatchingTests#testGyroscopeUncalibrated_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:ñ’ÈË€´‰Bù’ÈËÀ§‰Â‹
-Dandroid.hardware.cts.SensorBatchingTests#testGyroscope_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:ù’ÈË€¬ÆÂB‰“ÈË€¼çÑ‹ˆ
-Aandroid.hardware.cts.SensorBatchingTests#testGyroscope_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:‰“ÈË€¼çÑB‘“ÈËÀæèÂ‘
-Gandroid.hardware.cts.SensorBatchingTests#testGyroscope_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:‘“ÈË€ë¥ÃB¡“ÈËÀ¡™äŠ
-Dandroid.hardware.cts.SensorBatchingTests#testGyroscope_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:¡“ÈË€¦ÖäBª“ÈËÀÏ1•’
-Mandroid.hardware.cts.SensorBatchingTests#testLinearAcceleration_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:ª“ÈË€ÔË1Bº“ÈËÀñ£B“
-Jandroid.hardware.cts.SensorBatchingTests#testLinearAcceleration_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:º“ÈËÀñ£BBÂ“ÈË€É‡¸š—
-Pandroid.hardware.cts.SensorBatchingTests#testLinearAcceleration_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:Â“ÈËÀÍÄ¸BÒ“ÈËÀÇËà—”
-Mandroid.hardware.cts.SensorBatchingTests#testLinearAcceleration_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:Ò“ÈË€ÌˆáBÚ“ÈË€á††›
-Tandroid.hardware.cts.SensorBatchingTests#testMagneticFieldUncalibrated_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈËÀåÃ†BÚ“ÈË€ê€‡›˜
-Qandroid.hardware.cts.SensorBatchingTests#testMagneticFieldUncalibrated_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈËÀÚö’BÚ“ÈËÀÚö’¡
-Wandroid.hardware.cts.SensorBatchingTests#testMagneticFieldUncalibrated_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈË€ß³“BÚ“ÈË€ß³“›
-Tandroid.hardware.cts.SensorBatchingTests#testMagneticFieldUncalibrated_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈË€ß³“BÚ“ÈË€ß³“’
-Handroid.hardware.cts.SensorBatchingTests#testMagneticField_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈËÀãğ“BÚ“ÈËÀãğ“Œ
-Eandroid.hardware.cts.SensorBatchingTests#testMagneticField_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈËÀãğ“BÚ“ÈËÀãğ“•’
-Kandroid.hardware.cts.SensorBatchingTests#testMagneticField_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈËÀãğ“BÚ“ÈËÀãğ“’
-Handroid.hardware.cts.SensorBatchingTests#testMagneticField_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈË€ÔæŸBÚ“ÈËÀØ£ 
-Fandroid.hardware.cts.SensorBatchingTests#testOrientation_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈËÀØ£ BÚ“ÈËÀØ£ Š
-Candroid.hardware.cts.SensorBatchingTests#testOrientation_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈËÀØ£ BÚ“ÈËÀØ£ “
-Iandroid.hardware.cts.SensorBatchingTests#testOrientation_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈËÀØ£ BÚ“ÈËÀØ£ 
-Fandroid.hardware.cts.SensorBatchingTests#testOrientation_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈËÀØ£ BÚ“ÈËÀØ£ Š
-Candroid.hardware.cts.SensorBatchingTests#testPressure_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈË€É™¬BÚ“ÈËÀÍÖ¬Š‡
-@android.hardware.cts.SensorBatchingTests#testPressure_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈËÀÍÖ¬BÚ“ÈËÀÍÖ¬
-Fandroid.hardware.cts.SensorBatchingTests#testPressure_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈËÀÍÖ¬BÚ“ÈË€Ò“­Š
-Candroid.hardware.cts.SensorBatchingTests#testPressure_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈË€Ò“­BÚ“ÈË€Ò“­“
-Iandroid.hardware.cts.SensorBatchingTests#testRotationVector_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈË€Ò“­BÚ“ÈË€Ò“­
-Fandroid.hardware.cts.SensorBatchingTests#testRotationVector_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈË€Ò“­BÚ“ÈËÀÖĞ­–“
-Landroid.hardware.cts.SensorBatchingTests#testRotationVector_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈË€ÇÆ¹BÚ“ÈË€ÇÆ¹“
-Iandroid.hardware.cts.SensorBatchingTests#testRotationVector_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈË€ÇÆ¹BÚ“ÈËÀËƒºŒ
-Gandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemFast%arm64-v8a CtsSensorTestCases[instant](:Ú“ÈËÀËƒºB
-Û“ÈË€‰z–“
-Nandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:Û“ÈË€ş¬BÛ“ÈËÀî¢‘
-Iandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemNormal%arm64-v8a CtsSensorTestCases[instant](:Û“ÈË€óßBã“ÈË€ÿÚC™–
-Pandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemNormalUidIdle%arm64-v8a CtsSensorTestCases[instant](:ã“ÈËÀƒ˜DBñ“ÈËÀ»Ù°•’
-Kandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemVeryFast%arm64-v8a CtsSensorTestCases[instant](:ñ“ÈËÀ°Œ½Bñ“ÈËÀ¥¿Éœ™
-Randroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemVeryFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:ñ“ÈËÀ¥¿ÉBñ“ÈË€–µÕ™–
-Oandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferFast%arm64-v8a CtsSensorTestCases[instant](:ñ“ÈËÀšòÕBñ“ÈË€‹èá 
-Vandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:ñ“ÈËÀûİíBñ“ÈËÀğú›˜
-Qandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferNormal%arm64-v8a CtsSensorTestCases[instant](:ñ“ÈËÀğúBñ“ÈËÀåÃ†¢Ÿ
-Xandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferNormalUidIdle%arm64-v8a CtsSensorTestCases[instant](:ñ“ÈËÀåÃ†Bñ“ÈË€Ö¹’š
-Sandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferVeryFast%arm64-v8a CtsSensorTestCases[instant](:ñ“ÈËÀÚö’Bñ“ÈË€Ëì¤¡
-Zandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferVeryFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:ñ“ÈËÀÏ©ŸBñ“ÈË€ÀŸ«Œ‰
-Bandroid.hardware.cts.SensorDirectReportTest#testAtomicCounterAccel%arm64-v8a CtsSensorTestCases[instant](:ñ“ÈË€ÀŸ«B’”ÈËÀøå¾‹ˆ
-Aandroid.hardware.cts.SensorDirectReportTest#testAtomicCounterGyro%arm64-v8a CtsSensorTestCases[instant](:’”ÈË€ı¢¿B³”ÈËÀô¿Ù‰†
-@android.hardware.cts.SensorDirectReportTest#testAtomicCounterMag%arm64-v8a CtsSensorTestCases[instant](:³”ÈË€ùüÙB´”ÈËÀÕ‡	‹
-Fandroid.hardware.cts.SensorDirectReportTest#testCloseWithoutConfigStop%arm64-v8a CtsSensorTestCases[instant](:´”ÈË€ÚÄ	BÆ”ÈË€Î‹ˆ
-Candroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemFast%arm64-v8a CtsSensorTestCases[instant](:Æ”ÈË€ƒ)BÆ”ÈË€ø³5’
-Jandroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:Æ”ÈË€ø³5BÆ”ÈË€íæAŠ
-Eandroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemNormal%arm64-v8a CtsSensorTestCases[instant](:Æ”ÈË€íæABÎ”ÈËÀ“¹S•’
-Landroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemNormalUidIdle%arm64-v8a CtsSensorTestCases[instant](:Î”ÈËÀˆì_BÛ”ÈËÀ›˜‘
-Gandroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemVeryFast%arm64-v8a CtsSensorTestCases[instant](:Û”ÈË€ Ë˜BÛ”ÈËÀÁ¤˜•
-Nandroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemVeryFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:Û”ÈË€•ş¤BÛ”ÈËÀ…ô°•’
-Kandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferFast%arm64-v8a CtsSensorTestCases[instant](:Û”ÈËÀú¦½BÛ”ÈËÀú¦½œ™
-Randroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:Û”ÈËÀïÙÉBÛ”ÈË€Õ‚â—”
-Mandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferNormal%arm64-v8a CtsSensorTestCases[instant](:Û”ÈË€Õ‚âBÛ”ÈË€Êµî›
-Tandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferNormalUidIdle%arm64-v8a CtsSensorTestCases[instant](:Û”ÈË€ÊµîBÛ”ÈË€¿èú™–
-Oandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferVeryFast%arm64-v8a CtsSensorTestCases[instant](:Û”ÈË€¿èúBÛ”ÈË€´›‡ 
-Vandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferVeryFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:Û”ÈË€´›‡BÛ”ÈË€©Î“‘
-Gandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemFast%arm64-v8a CtsSensorTestCases[instant](:Û”ÈË€©Î“BÛ”ÈËÀ™ÄŸ˜•
-Nandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:Û”ÈË€ BÛ”ÈË€ÿì·“
-Iandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemNormal%arm64-v8a CtsSensorTestCases[instant](:Û”ÈËÀƒª¸BÛ”ÈË€ôŸÄš—
-Pandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemNormalUidIdle%arm64-v8a CtsSensorTestCases[instant](:Û”ÈËÀøÜÄBÛ”ÈË€éÒĞ•’
-Kandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemVeryFast%arm64-v8a CtsSensorTestCases[instant](:Û”ÈËÀíÑBÛ”ÈË€Ş…İœ™
-Randroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemVeryFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:Û”ÈËÀâÂİBÛ”ÈË€Ó¸é™–
-Oandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferFast%arm64-v8a CtsSensorTestCases[instant](:Û”ÈËÀ×õéBÛ”ÈË€Èëõ 
-Vandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:Û”ÈËÀÌ¨öBÛ”ÈËÀ­”›˜
-Qandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferNormal%arm64-v8a CtsSensorTestCases[instant](:Û”ÈË€²ÑBÛ”ÈËÀ¢Çš¢Ÿ
-Xandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferNormalUidIdle%arm64-v8a CtsSensorTestCases[instant](:Û”ÈË€§„›BÛ”ÈËÀ—ú¦š
-Sandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferVeryFast%arm64-v8a CtsSensorTestCases[instant](:Û”ÈË€œ·§BÛ”ÈËÀŒ­³¤¡
-Zandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferVeryFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:Û”ÈË€‘ê³BÛ”ÈËÀà¿Ÿœ
-Vandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyAccelGyroSingleChannel%arm64-v8a CtsSensorTestCases[instant](:Û”ÈË€†ÀBç”ÈËÀŞ
-š
-Uandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyAccelMagSingleChannel%arm64-v8a CtsSensorTestCases[instant](:ç”ÈËÀŞ
-Bç”ÈËÀÓ´™–
-Qandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyAccelMultiChannel%arm64-v8a CtsSensorTestCases[instant](:ç”ÈËÀÓ´Bï”ÈËÀ§€H—”
-Nandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyAccelMultiMode%arm64-v8a CtsSensorTestCases[instant](:ï”ÈË€¬½HB—•ÈË€Ö§¦£
-\android.hardware.cts.SensorDirectReportTest#testRateIndependencyAccelUncalAccelSingleChannel%arm64-v8a CtsSensorTestCases[instant](:—•ÈËÀÚäB¢•ÈË€Ğ®Æ›
-Tandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyGyroMagSingleChannel%arm64-v8a CtsSensorTestCases[instant](:¢•ÈËÀÔëÆB¢•ÈË€ÅáÒš—
-Pandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyGyroMultiChannel%arm64-v8a CtsSensorTestCases[instant](:¢•ÈËÀÉÓBª•ÈËÀàæğ—”
-Mandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyGyroMultiMode%arm64-v8a CtsSensorTestCases[instant](:ª•ÈË€å£ñBÒ•ÈË€ı™Å¤¡
-Zandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyGyroUncalGyroSingleChannel%arm64-v8a CtsSensorTestCases[instant](:Ò•ÈËÀö‰ÒBİ•ÈËÀÎûè™–
-Oandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyMagMultiChannel%arm64-v8a CtsSensorTestCases[instant](:İ•ÈËÀÃ®õBİ•ÈË€Èëõ–“
-Landroid.hardware.cts.SensorDirectReportTest#testRateIndependencyMagMultiMode%arm64-v8a CtsSensorTestCases[instant](:İ•ÈË€½‚Bİ•ÈË€²Ñ¢Ÿ
-Xandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyMagUncalMagSingleChannel%arm64-v8a CtsSensorTestCases[instant](:İ•ÈËÀ¶Bİ•ÈËÀ«Á›…‚
-;android.hardware.cts.SensorDirectReportTest#testReconfigure%arm64-v8a CtsSensorTestCases[instant](:İ•ÈËÀ ô§Bƒ–ÈËÀæñ¼‘
-Handroid.hardware.cts.SensorDirectReportTest#testRegisterMultipleChannels%arm64-v8a CtsSensorTestCases[instant](:ƒ–ÈË€ë®½B„–ÈËÀØŸœ
-Wandroid.hardware.cts.SensorDirectReportTest#testRegisterMultipleChannelsUsingSameMemory%arm64-v8a CtsSensorTestCases[instant](:„–ÈË€¢•B„–ÈËÀ’‹‹
-Fandroid.hardware.cts.SensorDirectReportTest#testSharedMemoryAllocation%arm64-v8a CtsSensorTestCases[instant](:„–ÈË€—ÈB„–ÈËÀ‡¾)†ƒ
->android.hardware.cts.SensorDirectReportTest#testTimestampAccel%arm64-v8a CtsSensorTestCases[instant](:„–ÈËÀ‡¾)B‰–ÈËÀ¹ôI…‚
-=android.hardware.cts.SensorDirectReportTest#testTimestampGyro%arm64-v8a CtsSensorTestCases[instant](:‰–ÈË€¾±JB–ÈË€Ìÿf„
-<android.hardware.cts.SensorDirectReportTest#testTimestampMag%arm64-v8a CtsSensorTestCases[instant](:–ÈËÀĞ¼gB–ÈË€Á²s›˜
-Randroid.hardware.cts.SensorIntegrationTests#testAccelerometerAccelerometerStopping%arm64-v8a CtsSensorTestCases[instant](:–ÈË€¶åB’–ÈËÀ¢µ¦˜•
-Nandroid.hardware.cts.SensorIntegrationTests#testAccelerometerGyroscopeStopping%arm64-v8a CtsSensorTestCases[instant](:’–ÈË€§ò¦B––ÈË€£ÌÁ²¯
-handroid.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesAccelerometerLimitedAxesStopping%arm64-v8a CtsSensorTestCases[instant](:––ÈËÀ§‰ÂBš–ÈË€¨ İ®«
-dandroid.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesGyroscopeLimitedAxesStopping%arm64-v8a CtsSensorTestCases[instant](:š–ÈËÀ¬İİB–ÈË€¸Áì§¤
-]android.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesMagneticFieldStopping%arm64-v8a CtsSensorTestCases[instant](:–ÈË€¸ÁìB¡–ÈË€¤ú÷¨¥
-^android.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:¡–ÈËÀ¨·øB¨–ÈËÀê„´±
-jandroid.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesUncalibratedReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:¨–ÈË€¢§…B¯–ÈË€²È”œ™
-Randroid.hardware.cts.SensorIntegrationTests#testAccelerometerMagneticFieldStopping%arm64-v8a CtsSensorTestCases[instant](:¯–ÈËÀ¶…•B²–ÈË€²È”š
-Sandroid.hardware.cts.SensorIntegrationTests#testAccelerometerReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:²–ÈËÀ¶…•B¹–ÈËÀ©å®¢Ÿ
-Xandroid.hardware.cts.SensorIntegrationTests#testGameRotationVectorReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:¹–ÈËÀ©å®BÀ–ÈËÀ°Œ½©¦
-_android.hardware.cts.SensorIntegrationTests#testGeomagneticRotationVectorReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:À–ÈËÀ°Œ½BÃ–ÈË€¬Ï¼—”
-Mandroid.hardware.cts.SensorIntegrationTests#testGravityReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:Ã–ÈËÀ°Œ½BÊ–ÈË€ªüÉ˜•
-Nandroid.hardware.cts.SensorIntegrationTests#testGyroscopeAccelerometerStopping%arm64-v8a CtsSensorTestCases[instant](:Ê–ÈË€Ÿ¯ÖBÎ–ÈËÀ³æ”‘
-Jandroid.hardware.cts.SensorIntegrationTests#testGyroscopeGyroscopeStopping%arm64-v8a CtsSensorTestCases[instant](:Î–ÈËÀ³æBÒ–ÈËÀ¯ç€®«
-dandroid.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesAccelerometerLimitedAxesStopping%arm64-v8a CtsSensorTestCases[instant](:Ò–ÈË€´¤BÖ–ÈËÀÈ‚‘ª§
-`android.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesGyroscopeLimitedAxesStopping%arm64-v8a CtsSensorTestCases[instant](:Ö–ÈËÀÈ‚‘BÚ–ÈËÀÍÖ¬£ 
-Yandroid.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesMagneticFieldStopping%arm64-v8a CtsSensorTestCases[instant](:Ú–ÈËÀÍÖ¬Bİ–ÈË€ÀŸ«¤¡
-Zandroid.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:İ–ÈËÀÄÜ«Bä–ÈË€ÇÆ¹°­
-fandroid.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesUncalibratedReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:ä–ÈËÀËƒºBë–ÈËÀÒªÈ˜•
-Nandroid.hardware.cts.SensorIntegrationTests#testGyroscopeMagneticFieldStopping%arm64-v8a CtsSensorTestCases[instant](:ë–ÈË€×çÈBî–ÈËÀ¾ãÓ˜•
-Oandroid.hardware.cts.SensorIntegrationTests#testGyroscopeReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:î–ÈË€Ã ÔBö–ÈË€¶Ü 
-Xandroid.hardware.cts.SensorIntegrationTests#testLinearAccelerationReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:ö–ÈË€¶ÜBı–ÈËÀ¸Æ¥¢
-]android.hardware.cts.SensorIntegrationTests#testMagneticFieldAccelerometerLimitedAxesStopping%arm64-v8a CtsSensorTestCases[instant](:ı–ÈË€½ƒB€—ÈËÀ¸Æš—
-Randroid.hardware.cts.SensorIntegrationTests#testMagneticFieldAccelerometerStopping%arm64-v8a CtsSensorTestCases[instant](:€—ÈË€½ƒBƒ—ÈËÀ¤ÿ¡
-Yandroid.hardware.cts.SensorIntegrationTests#testMagneticFieldGyroscopeLimitedAxesStopping%arm64-v8a CtsSensorTestCases[instant](:ƒ—ÈË€©¼B†—ÈË€ Â–“
-Nandroid.hardware.cts.SensorIntegrationTests#testMagneticFieldGyroscopeStopping%arm64-v8a CtsSensorTestCases[instant](:†—ÈËÀ¤ÿB‰—ÈËÀ›…š—
-Randroid.hardware.cts.SensorIntegrationTests#testMagneticFieldMagneticFieldStopping%arm64-v8a CtsSensorTestCases[instant](:‰—ÈËÀ›…BŒ—ÈËÀşÃ(›˜
-Sandroid.hardware.cts.SensorIntegrationTests#testMagneticFieldReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:Œ—ÈËÀşÃ(B—ÈË€ñŒ'™–
-Qandroid.hardware.cts.SensorIntegrationTests#testOrientationReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:—ÈËÀõÉ'B’—ÈËÀìÏ&–“
-Nandroid.hardware.cts.SensorIntegrationTests#testPressureReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:’—ÈËÀá‚3B•—ÈËÀØˆ2œ™
-Tandroid.hardware.cts.SensorIntegrationTests#testRotationVectorReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:•—ÈËÀØˆ2B˜—ÈËÀÏ1Š‡
-Bandroid.hardware.cts.SensorIntegrationTests#testSensorsMovingRates%arm64-v8a CtsSensorTestCases[instant](:˜—ÈË€ÔË1B›—ÈË€À„=‘
-Iandroid.hardware.cts.SensorIntegrationTests#testSensorsWithSeveralClients%arm64-v8a CtsSensorTestCases[instant](:›—ÈËÀÄÁ=B—ÈËÀÄÁ=§¤
-_android.hardware.cts.SensorIntegrationTests#testUncalibratedAccelerometerReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:—ÈËÀÄÁ=B¥—ÈË€³äV£ 
-[android.hardware.cts.SensorIntegrationTests#testUncalibratedGyroscopeReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:¥—ÈËÀ·¡WB¬—ÈË€±‘d§¤
-_android.hardware.cts.SensorIntegrationTests#testUncalibratedMagneticFieldReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:¬—ÈË€±‘dB¯—ÈËÀ£Úb„
-<android.hardware.cts.SensorManagerStaticTest#testGetAltitude%arm64-v8a CtsSensorTestCases[instant](:¯—ÈË€¨—cB¯—ÈËÀ¬Ôc‡„
-?android.hardware.cts.SensorManagerStaticTest#testGetAngleChange%arm64-v8a CtsSensorTestCases[instant](:¯—ÈË€ÊoB¯—ÈËÀ¡‡p‡„
-?android.hardware.cts.SensorManagerStaticTest#testGetInclination%arm64-v8a CtsSensorTestCases[instant](:¯—ÈËÀ¡‡pB¯—ÈË€’ı{‡„
-?android.hardware.cts.SensorManagerStaticTest#testGetOrientation%arm64-v8a CtsSensorTestCases[instant](:¯—ÈËÀ–º|B¯—ÈËÀ–º|
-Handroid.hardware.cts.SensorManagerStaticTest#testGetQuaternionFromVector%arm64-v8a CtsSensorTestCases[instant](:¯—ÈËÀ–º|B¯—ÈËÀ–º|Œ‰
-Bandroid.hardware.cts.SensorManagerStaticTest#testGetRotationMatrix%arm64-v8a CtsSensorTestCases[instant](:¯—ÈËÀ‹íˆB¯—ÈË€üâ”–“
-Landroid.hardware.cts.SensorManagerStaticTest#testGetRotationMatrixFromVector%arm64-v8a CtsSensorTestCases[instant](:¯—ÈËÀ€ •B¯—ÈËÀ€ •
-Fandroid.hardware.cts.SensorManagerStaticTest#testRemapCoordinateSystem%arm64-v8a CtsSensorTestCases[instant](:¯—ÈËÀ€ •B¯—ÈËÀõÒ¡yw
-0android.hardware.cts.SensorNativeTest#testNative%arm64-v8a CtsSensorTestCases[instant](:¯—ÈË€æÈ­B²—ÈË€³íĞ“
-Iandroid.hardware.cts.SensorParameterRangeTest#testAccelerometerFifoLength%arm64-v8a CtsSensorTestCases[instant](:²—ÈËÀ·ªÑB²—ÈË€¼çÑ‹
-Dandroid.hardware.cts.SensorParameterRangeTest#testPressureFifoLength%arm64-v8a CtsSensorTestCases[instant](:²—ÈË€¼çÑB²—ÈË€¼çÑ‰†
-?android.hardware.cts.SensorParameterRangeTest#testPressureRange%arm64-v8a CtsSensorTestCases[instant](:²—ÈË€±šŞB²—ÈË€±šŞŒ
-Eandroid.hardware.cts.SensorParameterRangeTest#testProximityFifoLength%arm64-v8a CtsSensorTestCases[instant](:²—ÈË€±šŞB²—ÈË€±šŞŠ‡
-@android.hardware.cts.SensorParameterRangeTest#testStaticSensorId%arm64-v8a CtsSensorTestCases[instant](:²—ÈËÀµ×ŞB²—ÈËÀµ×Ş’
-Handroid.hardware.cts.SensorParameterRangeTest#testStepDetectorFifoLength%arm64-v8a CtsSensorTestCases[instant](:²—ÈËÀµ×ŞB²—ÈËÀµ×Ş—”
-Mandroid.hardware.cts.SensorParameterRangeTest#testUncalMagnetometerFifoLength%arm64-v8a CtsSensorTestCases[instant](:²—ÈËÀµ×ŞB²—ÈË€º”ß™–
-Oandroid.hardware.cts.SensorSupportTest#testGameRotationVectorInputSensorSupport%arm64-v8a CtsSensorTestCases[instant](:²—ÈËÀªŠëB²—ÈËÀªŠë 
-Vandroid.hardware.cts.SensorSupportTest#testGeomagneticRotationVectorInputSensorSupport%arm64-v8a CtsSensorTestCases[instant](:²—ÈË€¯ÇëB²—ÈË€¯Çë‹
-Dandroid.hardware.cts.SensorSupportTest#testGravityInputSensorSupport%arm64-v8a CtsSensorTestCases[instant](:²—ÈË€¯ÇëB²—ÈË€¯Çë™–
-Oandroid.hardware.cts.SensorSupportTest#testLinearAccelerationInputSensorSupport%arm64-v8a CtsSensorTestCases[instant](:²—ÈË€¯ÇëB²—ÈË€¯Çë•’
-Kandroid.hardware.cts.SensorSupportTest#testRotationVectorInputSensorSupport%arm64-v8a CtsSensorTestCases[instant](:²—ÈË€¤ú÷B²—ÈË€¤ú÷’
-Handroid.hardware.cts.SensorSupportTest#testStepCounterInputSensorSupport%arm64-v8a CtsSensorTestCases[instant](:²—ÈË€¤ú÷B²—ÈËÀ¨·ø“
-Iandroid.hardware.cts.SensorSupportTest#testStepDetectorInputSensorSupport%arm64-v8a CtsSensorTestCases[instant](:²—ÈËÀ¨·øB²—ÈËÀ¨·øŠ‡
-@android.hardware.cts.SensorSupportTest#testSupportsAccelerometer%arm64-v8a CtsSensorTestCases[instant](:²—ÈËÀ¨·øB²—ÈËÀ¨·ø–“
-Landroid.hardware.cts.SensorSupportTest#testSupportsAccelerometerUncalibrated%arm64-v8a CtsSensorTestCases[instant](:²—ÈËÀ¨·øB²—ÈË€àŒ
-Eandroid.hardware.cts.SensorSupportTest#testSupportsGameRotationVector%arm64-v8a CtsSensorTestCases[instant](:²—ÈË€àB²—ÈËÀ’‘Š
-Candroid.hardware.cts.SensorSupportTest#testSupportsGeoMagneticField%arm64-v8a CtsSensorTestCases[instant](:²—ÈËÀ’‘B²—ÈËÀ’‘™–
-Oandroid.hardware.cts.SensorSupportTest#testSupportsGravityAndLinearAccelIfHasAG%arm64-v8a CtsSensorTestCases[instant](:²—ÈËÀ’‘B²—ÈËÀ’‘†ƒ
-<android.hardware.cts.SensorSupportTest#testSupportsGyroscope%arm64-v8a CtsSensorTestCases[instant](:²—ÈËÀ’‘B²—ÈË€—Ú‘’
-Handroid.hardware.cts.SensorSupportTest#testSupportsGyroscopeUncalibrated%arm64-v8a CtsSensorTestCases[instant](:²—ÈËÀ‡ĞB²—ÈËÀ‡Ğ–“
-Landroid.hardware.cts.SensorSupportTest#testSupportsMagneticFieldUncalibrated%arm64-v8a CtsSensorTestCases[instant](:²—ÈË€ŒB²—ÈË€Œ…‚
-;android.hardware.cts.SensorSupportTest#testSupportsPressure%arm64-v8a CtsSensorTestCases[instant](:²—ÈË€ŒB²—ÈË€Œ“
-Iandroid.hardware.cts.SensorSupportTest#testSupportsRotationVectorIfHasAGM%arm64-v8a CtsSensorTestCases[instant](:²—ÈË€ŒB²—ÈË€Œ‹
-Dandroid.hardware.cts.SensorSupportTest#testSupportsSignificantMotion%arm64-v8a CtsSensorTestCases[instant](:²—ÈËÀÊB²—ÈËÀÊˆ…
->android.hardware.cts.SensorSupportTest#testSupportsStepCounter%arm64-v8a CtsSensorTestCases[instant](:²—ÈËÀÊB²—ÈËÀÊ‰†
-?android.hardware.cts.SensorSupportTest#testSupportsStepDetector%arm64-v8a CtsSensorTestCases[instant](:²—ÈËÀÊB²—ÈËÀÊ‰†
-?android.hardware.cts.SensorSupportTest#testSupportsTiltDetector%arm64-v8a CtsSensorTestCases[instant](:²—ÈËÀ…ıªB²—ÈËÀ…ıª£ 
-Yandroid.hardware.cts.SensorSupportTest#testUncalibratedGeomagneticFieldInputSensorSupport%arm64-v8a CtsSensorTestCases[instant](:²—ÈËÀ…ıªB²—ÈË€Šº«œ™
-Randroid.hardware.cts.SensorSupportTest#testUncalibratedGyroscopeInputSensorSupport%arm64-v8a CtsSensorTestCases[instant](:²—ÈË€Šº«B²—ÈË€Šº«yw
-1android.hardware.cts.SensorTest#testBatchAndFlush%arm64-v8a CtsSensorTestCases[instant](:²—ÈË€Šº«BÔ—ÈË€œœ9€~
-8android.hardware.cts.SensorTest#testBatchAndFlushUidIdle%arm64-v8a CtsSensorTestCases[instant](:Ô—ÈËÀÅQBô—ÈË€˜‘ÂŒ‰
-Bandroid.hardware.cts.SensorTest#testBatchAndFlushUseDefaultHandler%arm64-v8a CtsSensorTestCases[instant](:ô—ÈË€˜‘ÂBú—ÈËÀı°à†ƒ
-<android.hardware.cts.SensorTest#testBatchAndFlushWithHandler%arm64-v8a CtsSensorTestCases[instant](:ú—ÈËÀı°àB€˜ÈË€÷—ó‹
-Dandroid.hardware.cts.SensorTest#testBatchAndFlushWithMultipleSensors%arm64-v8a CtsSensorTestCases[instant](:€˜ÈËÀûÔóB†˜ÈËÀšòÕŒ
-Eandroid.hardware.cts.SensorTest#testCancelTriggerWithNonTriggerSensor%arm64-v8a CtsSensorTestCases[instant](:†˜ÈË€Ÿ¯ÖB†˜ÈË€Ÿ¯ÖŒ‰
-Bandroid.hardware.cts.SensorTest#testGetDefaultSensorWithWakeUpFlag%arm64-v8a CtsSensorTestCases[instant](:†˜ÈËÀ£ìÖB†˜ÈËÀ£ìÖ„
-:android.hardware.cts.SensorTest#testLegacySensorOperations%arm64-v8a CtsSensorTestCases[instant](:†˜ÈËÀ˜ŸãB†˜ÈËÀ˜Ÿã‰†
-?android.hardware.cts.SensorTest#testRegisterTwiceWithSameSensor%arm64-v8a CtsSensorTestCases[instant](:†˜ÈËÀÒïB†˜ÈË€’ğ‡„
-=android.hardware.cts.SensorTest#testRegisterWithTriggerSensor%arm64-v8a CtsSensorTestCases[instant](:†˜ÈË€’ğB†˜ÈËÀ–Ìğ
-Fandroid.hardware.cts.SensorTest#testRequestTriggerWithNonTriggerSensor%arm64-v8a CtsSensorTestCases[instant](:†˜ÈËÀ–ÌğB†˜ÈËÀ–Ìğ‹
-Dandroid.hardware.cts.SensorTest#testSanitizedContinuousEventsUidIdle%arm64-v8a CtsSensorTestCases[instant](:†˜ÈËÀ‹ÿüBÔšÈË€³ÿÄŒ‰
-Bandroid.hardware.cts.SensorTest#testSensorOperations_accelerometer%arm64-v8a CtsSensorTestCases[instant](:ÔšÈË€¨²ÑBÔšÈËÀ¬ïÑ”‘
-Mandroid.hardware.cts.SensorTest#testSensorOperations_accelerometerLimitedAxes%arm64-v8a CtsSensorTestCases[instant](:
-ÕšÈË€‰zBÕšÈË€ş¬¡
-Yandroid.hardware.cts.SensorTest#testSensorOperations_accelerometerLimitedAxesUncalibrated%arm64-v8a CtsSensorTestCases[instant](:ÕšÈËÀ‚êBÕšÈËÀ‚ê†ƒ
->android.hardware.cts.SensorTest#testSensorOperations_gyroscope%arm64-v8a CtsSensorTestCases[instant](:ÕšÈË€óßBÕšÈËÀ÷œ‘
-Iandroid.hardware.cts.SensorTest#testSensorOperations_gyroscopeLimitedAxes%arm64-v8a CtsSensorTestCases[instant](:ÕšÈËÀ÷œBÕšÈËÀìÏ&š
-Uandroid.hardware.cts.SensorTest#testSensorOperations_gyroscopeLimitedAxesUncalibrated%arm64-v8a CtsSensorTestCases[instant](:ÕšÈËÀìÏ&BÕšÈËÀá‚3„
-<android.hardware.cts.SensorTest#testSensorOperations_heading%arm64-v8a CtsSensorTestCases[instant](:ÕšÈËÀá‚3BÕšÈËÀÖµ?‡„
-?android.hardware.cts.SensorTest#testSensorOperations_hingeAngle%arm64-v8a CtsSensorTestCases[instant](:ÕšÈËÀÖµ?BÕšÈËÀÖµ?Š‡
-Bandroid.hardware.cts.SensorTest#testSensorOperations_magneticField%arm64-v8a CtsSensorTestCases[instant](:ÕšÈËÀÖµ?BÕšÈË€Ûò?ˆ…
-@android.hardware.cts.SensorTest#testSensorOperations_orientation%arm64-v8a CtsSensorTestCases[instant](:ÕšÈË€Ûò?BÕšÈË€Ûò?…‚
-=android.hardware.cts.SensorTest#testSensorOperations_pressure%arm64-v8a CtsSensorTestCases[instant](:ÕšÈËÀËèKBÕšÈË€Ğ¥Lˆ…
-@android.hardware.cts.SensorTest#testSensorOperations_stepCounter%arm64-v8a CtsSensorTestCases[instant](:ÕšÈË€Ğ¥LBÕšÈË€Ğ¥L‰†
-Aandroid.hardware.cts.SensorTest#testSensorOperations_stepDetector%arm64-v8a CtsSensorTestCases[instant](:ÕšÈË€Ğ¥LBÕšÈË€Ğ¥Lˆ…
-@android.hardware.cts.SensorTest#testSensorOperations_temperature%arm64-v8a CtsSensorTestCases[instant](:ÕšÈËÀÔâLBÕšÈËÀÔâL|z
-5android.hardware.cts.SensorTest#testSensorStringTypes%arm64-v8a CtsSensorTestCases[instant](:ÕšÈË€ÅØXBÕšÈËÀÉ•Y{y
-4android.hardware.cts.SensorTest#testSensorTimeStamps%arm64-v8a CtsSensorTestCases[instant](:ÕšÈËÀÉ•YBÈËÀ¦Ò}
-7android.hardware.cts.SensorTest#testValuesForAllSensors%arm64-v8a CtsSensorTestCases[instant](:ÈËÀ›…BÈË€™¤Šxv
-/android.hardware.cts.SensorTest#testWakeUpFlags%arm64-v8a CtsSensorTestCases[instant](:ÈË€™¤ŠBÈËÀáŠŒ‰
-Bandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_100hz%arm64-v8a CtsSensorTestCases[instant](:ÈËÀáŠB—ÈË€©Å™‹ˆ
-Aandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_10hz%arm64-v8a CtsSensorTestCases[instant](:—ÈËÀ­‚šBŸÈËÀœ¼Î‹ˆ
-Aandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_15hz%arm64-v8a CtsSensorTestCases[instant](:ŸÈË€¡ùÎB§ÈË€×ÕÔŠ‡
-@android.hardware.cts.SingleSensorTests#testAccelUncalibrated_1hz%arm64-v8a CtsSensorTestCases[instant](:§ÈËÀÛ’ÕB¯ÈËÀı§æŒ‰
-Bandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_200hz%arm64-v8a CtsSensorTestCases[instant](:¯ÈË€‚åæB·ÈË€¤ú÷‹ˆ
-Aandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_25hz%arm64-v8a CtsSensorTestCases[instant](:·ÈË€¤ú÷B¿ÈËÀÌŸü‹ˆ
-Aandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_50hz%arm64-v8a CtsSensorTestCases[instant](:¿ÈË€ÑÜüBÇÈË€è¤šŠ‡
-@android.hardware.cts.SingleSensorTests#testAccelUncalibrated_5hz%arm64-v8a CtsSensorTestCases[instant](:ÇÈËÀìášBÏÈË€´¤‘
-Gandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_automotive%arm64-v8a CtsSensorTestCases[instant](:ÏÈË€´¤B×ÈËÀãğ“‹
-Dandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_fastest%arm64-v8a CtsSensorTestCases[instant](:×ÈË€è­”BßÈË€“½¦Ÿœ
-Uandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_100hz%arm64-v8a CtsSensorTestCases[instant](:ßÈËÀ—ú¦BçÈË€µÒ·›
-Tandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_10hz%arm64-v8a CtsSensorTestCases[instant](:çÈËÀ¹¸BïÈËÀïë½›
-Tandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_15hz%arm64-v8a CtsSensorTestCases[instant](:ïÈË€ô¨¾B÷ÈËÀ¥ÈÃœ™
-Sandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_1hz%arm64-v8a CtsSensorTestCases[instant](:÷ÈËÀšûÏB€ŸÈË€³äVš
-Uandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_200hz%arm64-v8a CtsSensorTestCases[instant](:€ŸÈËÀ·¡WBˆŸÈË€Şóhœ™
-Tandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_25hz%arm64-v8a CtsSensorTestCases[instant](:ˆŸÈËÀâ°iBŸÈË€”Ğnœ™
-Tandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_50hz%arm64-v8a CtsSensorTestCases[instant](:ŸÈËÀ˜oB˜ŸÈË€Ó¦uš
-Sandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_5hz%arm64-v8a CtsSensorTestCases[instant](:˜ŸÈË€ÈÙB ŸÈËÀ‚ó‡¤¡
-Zandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_automotive%arm64-v8a CtsSensorTestCases[instant](: ŸÈË€‡°ˆB¨ŸÈËÀÁÉ¡
-Wandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_fastest%arm64-v8a CtsSensorTestCases[instant](:¨ŸÈËÀÁÉB°ŸÈË€ñ•¡“
-Iandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_100hz%arm64-v8a CtsSensorTestCases[instant](:°ŸÈËÀõÒ¡B¸ŸÈËÀ—è²’
-Handroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_10hz%arm64-v8a CtsSensorTestCases[instant](:¸ŸÈË€œ¥³BÀŸÈË€Ò¹’
-Handroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_15hz%arm64-v8a CtsSensorTestCases[instant](:ÀŸÈËÀÖ¾¹BÈŸÈË€ˆŞ¾‘
-Gandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_1hz%arm64-v8a CtsSensorTestCases[instant](:ÈŸÈË€ıËBĞŸÈËÀ»Ù°“
-Iandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_200hz%arm64-v8a CtsSensorTestCases[instant](:ĞŸÈË€À–±BØŸÈË€£Õ»’
-Handroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_25hz%arm64-v8a CtsSensorTestCases[instant](:ØŸÈËÀ§’¼BàŸÈË€Õ‹Ü’
-Handroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_50hz%arm64-v8a CtsSensorTestCases[instant](:àŸÈËÀÙÈÜBèŸÈËÀª“å‘
-Gandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_5hz%arm64-v8a CtsSensorTestCases[instant](:èŸÈË€¯ĞåBğŸÈËÀö’Ì—”
-Nandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_automotive%arm64-v8a CtsSensorTestCases[instant](:ğŸÈË€ûÏÌBùŸÈËÀ·“
-Kandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_fastest%arm64-v8a CtsSensorTestCases[instant](:ùŸÈË€’ôB ÈËÀÁÀ†ƒ
->android.hardware.cts.SingleSensorTests#testAccelerometer_100hz%arm64-v8a CtsSensorTestCases[instant](: ÈË€ÆıB‰ ÈËÀ€—…‚
-=android.hardware.cts.SingleSensorTests#testAccelerometer_10hz%arm64-v8a CtsSensorTestCases[instant](:‰ ÈËÀ€—B‘ ÈËÀÅQ…‚
-=android.hardware.cts.SingleSensorTests#testAccelerometer_15hz%arm64-v8a CtsSensorTestCases[instant](:‘ ÈËÀö÷]B™ ÈËÀ¬Ôc…‚
-<android.hardware.cts.SingleSensorTests#testAccelerometer_1hz%arm64-v8a CtsSensorTestCases[instant](:™ ÈË€±‘dB¡ ÈËÀïÙÉˆ…
->android.hardware.cts.SingleSensorTests#testAccelerometer_200hz%arm64-v8a CtsSensorTestCases[instant](:¡ ÈË€ô–ÊB© ÈË€Ÿ¦Ü‡„
-=android.hardware.cts.SingleSensorTests#testAccelerometer_25hz%arm64-v8a CtsSensorTestCases[instant](:© ÈËÀ£ãÜB± ÈËÀÕ™ı‡„
-=android.hardware.cts.SingleSensorTests#testAccelerometer_50hz%arm64-v8a CtsSensorTestCases[instant](:± ÈË€ÚÖıB¹ ÈËÀ¤‘“†ƒ
-<android.hardware.cts.SingleSensorTests#testAccelerometer_5hz%arm64-v8a CtsSensorTestCases[instant](:¹ ÈË€©Î“BÁ ÈË€õÍúŠ
-Candroid.hardware.cts.SingleSensorTests#testAccelerometer_automotive%arm64-v8a CtsSensorTestCases[instant](:Á ÈËÀùŠûBÉ ÈËÀü‹¤Š‡
-@android.hardware.cts.SingleSensorTests#testAccelerometer_fastest%arm64-v8a CtsSensorTestCases[instant](:É ÈË€É¤BÑ ÈËÀ¡µŠ
-Candroid.hardware.cts.SingleSensorTests#testGameRotationVector_100hz%arm64-v8a CtsSensorTestCases[instant](:Ñ ÈË€£ŞµBÙ ÈË€Ùº»Œ‰
-Bandroid.hardware.cts.SingleSensorTests#testGameRotationVector_10hz%arm64-v8a CtsSensorTestCases[instant](:Ù ÈËÀİ÷»Bá ÈË€ÄÎŒ‰
-Bandroid.hardware.cts.SingleSensorTests#testGameRotationVector_15hz%arm64-v8a CtsSensorTestCases[instant](:á ÈËÀ‘ÏBé ÈË€Ã ÔŠ‡
-Aandroid.hardware.cts.SingleSensorTests#testGameRotationVector_1hz%arm64-v8a CtsSensorTestCases[instant](:é ÈËÀÇİÔBò ÈËÀÌ‹ˆ
-Candroid.hardware.cts.SingleSensorTests#testGameRotationVector_200hz%arm64-v8a CtsSensorTestCases[instant](:ò ÈËÀÌBú ÈËÀî¢Š‡
-Bandroid.hardware.cts.SingleSensorTests#testGameRotationVector_25hz%arm64-v8a CtsSensorTestCases[instant](:ú ÈË€óßB‚¡ÈË€ ÂŠ‡
-Bandroid.hardware.cts.SingleSensorTests#testGameRotationVector_50hz%arm64-v8a CtsSensorTestCases[instant](:‚¡ÈË€•õ*BŠ¡ÈËÀÆ”0‰†
-Aandroid.hardware.cts.SingleSensorTests#testGameRotationVector_5hz%arm64-v8a CtsSensorTestCases[instant](:Š¡ÈË€ËÑ0B’¡ÈË€íæAŠ
-Eandroid.hardware.cts.SingleSensorTests#testGameRotationVector_fastest%arm64-v8a CtsSensorTestCases[instant](:’¡ÈË€íæABš¡ÈË€üR”‘
-Landroid.hardware.cts.SingleSensorTests#testGeomagneticRotationVector_fastest%arm64-v8a CtsSensorTestCases[instant](:š¡ÈËÀ“¹SB¡ÈËÀŠ¿R}
-8android.hardware.cts.SingleSensorTests#testGravity_100hz%arm64-v8a CtsSensorTestCases[instant](:¡ÈË€üRB¥¡ÈËÀ¬Ôc~|
-7android.hardware.cts.SingleSensorTests#testGravity_10hz%arm64-v8a CtsSensorTestCases[instant](:¥¡ÈËÀ¬ÔcB­¡ÈË€Ê¬t}
-7android.hardware.cts.SingleSensorTests#testGravity_15hz%arm64-v8a CtsSensorTestCases[instant](:­¡ÈËÀÎétBµ¡ÈË€ìÁ…}
-6android.hardware.cts.SingleSensorTests#testGravity_1hz%arm64-v8a CtsSensorTestCases[instant](:µ¡ÈËÀğş…B½¡ÈËÀ’”—
-8android.hardware.cts.SingleSensorTests#testGravity_200hz%arm64-v8a CtsSensorTestCases[instant](:½¡ÈË€—Ñ—BÅ¡ÈËÀ´©¨€~
-7android.hardware.cts.SingleSensorTests#testGravity_25hz%arm64-v8a CtsSensorTestCases[instant](:Å¡ÈË€¹æ¨BÍ¡ÈËÀÍÄ¸€~
-7android.hardware.cts.SingleSensorTests#testGravity_50hz%arm64-v8a CtsSensorTestCases[instant](:Í¡ÈËÀÍÄ¸BÕ¡ÈË€ëœÉ}
-6android.hardware.cts.SingleSensorTests#testGravity_5hz%arm64-v8a CtsSensorTestCases[instant](:Õ¡ÈËÀïÙÉBİ¡ÈË€²Ú„
-:android.hardware.cts.SingleSensorTests#testGravity_fastest%arm64-v8a CtsSensorTestCases[instant](:İ¡ÈË€²ÚBå¡ÈË€¯Çë›˜
-Qandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_100hz%arm64-v8a CtsSensorTestCases[instant](:å¡ÈË€¤ú÷Bí¡ÈË€ÑÜüš—
-Pandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_10hz%arm64-v8a CtsSensorTestCases[instant](:í¡ÈË€Æ‰Bõ¡ÈËÀ€©š—
-Pandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_15hz%arm64-v8a CtsSensorTestCases[instant](:õ¡ÈËÀ€©Bı¡ÈËÀ¶…•™–
-Oandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_1hz%arm64-v8a CtsSensorTestCases[instant](:ı¡ÈË€»Â•B…¢ÈËÀùŠû›˜
-Qandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_200hz%arm64-v8a CtsSensorTestCases[instant](:…¢ÈËÀî½‡B¢ÈËÀÓ˜š—
-Pandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_25hz%arm64-v8a CtsSensorTestCases[instant](:¢ÈËÀÓ˜B•¢ÈË€šä´š—
-Pandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_50hz%arm64-v8a CtsSensorTestCases[instant](:•¢ÈË€šä´B¢ÈËÀÔıº˜•
-Oandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_5hz%arm64-v8a CtsSensorTestCases[instant](:¢ÈË€Ùº»B¦¢ÈË€ÿÚC›˜
-Sandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_fastest%arm64-v8a CtsSensorTestCases[instant](:¦¢ÈËÀƒ˜DB®¢ÈË€ªêUŠ
-Eandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_100hz%arm64-v8a CtsSensorTestCases[instant](:®¢ÈË€ªêUB¶¢ÈË€ÌÿfŒ‰
-Dandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_10hz%arm64-v8a CtsSensorTestCases[instant](:¶¢ÈËÀĞ¼gB¾¢ÈËÀé×wŒ‰
-Dandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_15hz%arm64-v8a CtsSensorTestCases[instant](:¾¢ÈË€î”xBÆ¢ÈË€›÷|Œ‰
-Candroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_1hz%arm64-v8a CtsSensorTestCases[instant](:Æ¢ÈËÀŸ´}BÎ¢ÈËÀ¸ÏŒ
-Eandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_200hz%arm64-v8a CtsSensorTestCases[instant](:Î¢ÈË€½ŒBÖ¢ÈË€óè“‹
-Dandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_25hz%arm64-v8a CtsSensorTestCases[instant](:Ö¢ÈË€è› BŞ¢ÈË€ÿã½‹
-Dandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_50hz%arm64-v8a CtsSensorTestCases[instant](:Ş¢ÈËÀƒ¡¾Bæ¢ÈË€¡ùÎŠ
-Candroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_5hz%arm64-v8a CtsSensorTestCases[instant](:æ¢ÈËÀ¥¶ÏBî¢ÈËÀßÁ´‘
-Gandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_fastest%arm64-v8a CtsSensorTestCases[instant](:î¢ÈË€äş´Bö¢ÈËÀ×Å
-Fandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_100hz%arm64-v8a CtsSensorTestCases[instant](:ö¢ÈË€†”ÆBş¢ÈËÀ·³ËŒ
-Eandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_10hz%arm64-v8a CtsSensorTestCases[instant](:ş¢ÈËÀ·³ËB†£ÈË€Ş…İŒ
-Eandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_15hz%arm64-v8a CtsSensorTestCases[instant](:†£ÈË€Ş…İB£ÈËÀÓÏ„Š
-Dandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_1hz%arm64-v8a CtsSensorTestCases[instant](:£ÈË€ØŒ…B—£ÈË€áë‹
-Fandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_200hz%arm64-v8a CtsSensorTestCases[instant](:—£ÈËÀå¨BŸ£ÈË€ƒ)Š
-Eandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_25hz%arm64-v8a CtsSensorTestCases[instant](:Ÿ£ÈË€ƒ)B§£ÈËÀƒ˜DŠ
-Eandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_50hz%arm64-v8a CtsSensorTestCases[instant](:§£ÈË€ˆÕDB¯£ÈË€ªêUŠ
-Dandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_5hz%arm64-v8a CtsSensorTestCases[instant](:¯£ÈËÀ®§VB·£ÈË€£ÌÁ’
-Handroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_fastest%arm64-v8a CtsSensorTestCases[instant](:·£ÈËÀ§‰ÂB¿£ÈË€×ÕÔ„
-:android.hardware.cts.SingleSensorTests#testGyroscope_100hz%arm64-v8a CtsSensorTestCases[instant](:¿£ÈËÀÛ’ÕBÇ£ÈËÀ¬İİƒ€
-9android.hardware.cts.SingleSensorTests#testGyroscope_10hz%arm64-v8a CtsSensorTestCases[instant](:Ç£ÈË€±šŞBÏ£ÈËÀ¿ÿ•ƒ€
-9android.hardware.cts.SingleSensorTests#testGyroscope_15hz%arm64-v8a CtsSensorTestCases[instant](:Ï£ÈË€Ä¼–B×£ÈË€Ğ·À
-8android.hardware.cts.SingleSensorTests#testGyroscope_1hz%arm64-v8a CtsSensorTestCases[instant](:×£ÈË€ÅêÌBß£ÈË€‘ê³„
-:android.hardware.cts.SingleSensorTests#testGyroscope_200hz%arm64-v8a CtsSensorTestCases[instant](:ß£ÈËÀ•§´Bç£ÈËÀ®ÂÄƒ€
-9android.hardware.cts.SingleSensorTests#testGyroscope_25hz%arm64-v8a CtsSensorTestCases[instant](:ç£ÈË€³ÿÄBï£ÈË€Õ”Ö
-9android.hardware.cts.SingleSensorTests#testGyroscope_50hz%arm64-v8a CtsSensorTestCases[instant](:ï£ÈË€Õ”ÖBø£ÈË€õ²}
-8android.hardware.cts.SingleSensorTests#testGyroscope_5hz%arm64-v8a CtsSensorTestCases[instant](:ø£ÈËÀùïB€¤ÈË€Ê¬t…‚
-<android.hardware.cts.SingleSensorTests#testGyroscope_fastest%arm64-v8a CtsSensorTestCases[instant](:€¤ÈËÀÎétBˆ¤ÈËÀ‹íˆ}
-6android.hardware.cts.SingleSensorTests#testHeading_1hz%arm64-v8a CtsSensorTestCases[instant](:ˆ¤ÈË€ª‰B‹¤ÈË€ª‰‡„
-=android.hardware.cts.SingleSensorTests#testHeading_automotive%arm64-v8a CtsSensorTestCases[instant](:‹¤ÈË€ª‰B¤ÈËÀ÷¥”Š
-Candroid.hardware.cts.SingleSensorTests#testLinearAcceleration_100hz%arm64-v8a CtsSensorTestCases[instant](:¤ÈË€üâ”B–¤ÈËÀ™»¥Œ‰
-Bandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_10hz%arm64-v8a CtsSensorTestCases[instant](:–¤ÈË€ø¥B¤ÈËÀ²ÖµŒ‰
-Bandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_15hz%arm64-v8a CtsSensorTestCases[instant](:¤ÈË€·“¶B¦¤ÈËÀÂ÷Ä‹ˆ
-Aandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_1hz%arm64-v8a CtsSensorTestCases[instant](:¦¤ÈË€Ç´ÅB®¤ÈËÀïÙÉŠ
-Candroid.hardware.cts.SingleSensorTests#testLinearAcceleration_200hz%arm64-v8a CtsSensorTestCases[instant](:®¤ÈËÀäŒÖB¶¤ÈËÀˆõÙŒ‰
-Bandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_25hz%arm64-v8a CtsSensorTestCases[instant](:¶¤ÈËÀı§æB¾¤ÈËÀÉõŒ‰
-Bandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_50hz%arm64-v8a CtsSensorTestCases[instant](:¾¤ÈË€’†öBÆ¤ÈË€à‹ˆ
-Aandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_5hz%arm64-v8a CtsSensorTestCases[instant](:Æ¤ÈËÀ’‘BÎ¤ÈËÀÚí˜”‘
-Jandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_100hz%arm64-v8a CtsSensorTestCases[instant](:Î¤ÈË€ßª™BÑ¤ÈËÀÑó—“
-Iandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_10hz%arm64-v8a CtsSensorTestCases[instant](:Ñ¤ÈËÀÆ¦¤BÔ¤ÈË€¹ï¢“
-Iandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_15hz%arm64-v8a CtsSensorTestCases[instant](:Ô¤ÈËÀ½¬£B×¤ÈËÀÆ¦¤’
-Handroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_1hz%arm64-v8a CtsSensorTestCases[instant](:×¤ÈË€Ëã¤BÚ¤ÈË€Âé£”‘
-Jandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_200hz%arm64-v8a CtsSensorTestCases[instant](:Ú¤ÈËÀÆ¦¤Bİ¤ÈË€¥¨®“
-Iandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_25hz%arm64-v8a CtsSensorTestCases[instant](:İ¤ÈËÀ©å®Bà¤ÈËÀ ë­“
-Iandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_50hz%arm64-v8a CtsSensorTestCases[instant](:à¤ÈË€¥¨®Bã¤ÈËÀ—ñ¬’
-Handroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_5hz%arm64-v8a CtsSensorTestCases[instant](:ã¤ÈËÀÄÓ±Bæ¤ÈË€·œ°–“
-Landroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_fastest%arm64-v8a CtsSensorTestCases[instant](:æ¤ÈËÀ»Ù°Bé¤ÈË€·œ°ˆ…
->android.hardware.cts.SingleSensorTests#testMagneticField_100hz%arm64-v8a CtsSensorTestCases[instant](:é¤ÈË€¬Ï¼Bì¤ÈË€šÛº‡„
-=android.hardware.cts.SingleSensorTests#testMagneticField_10hz%arm64-v8a CtsSensorTestCases[instant](:ì¤ÈËÀ˜»Bï¤ÈËÀ•º‡„
-=android.hardware.cts.SingleSensorTests#testMagneticField_15hz%arm64-v8a CtsSensorTestCases[instant](:ï¤ÈË€šÛºBò¤ÈË€†”Æ†ƒ
-<android.hardware.cts.SingleSensorTests#testMagneticField_1hz%arm64-v8a CtsSensorTestCases[instant](:ò¤ÈË€†”ÆBõ¤ÈËÀ×Åˆ…
->android.hardware.cts.SingleSensorTests#testMagneticField_200hz%arm64-v8a CtsSensorTestCases[instant](:õ¤ÈË€†”ÆBø¤ÈËÀøÜÄ‡„
-=android.hardware.cts.SingleSensorTests#testMagneticField_25hz%arm64-v8a CtsSensorTestCases[instant](:ø¤ÈËÀíÑBû¤ÈË€×ŞÎ‡„
-=android.hardware.cts.SingleSensorTests#testMagneticField_50hz%arm64-v8a CtsSensorTestCases[instant](:û¤ÈËÀÛ›ÏBş¤ÈË€ÎäÍ†ƒ
-<android.hardware.cts.SingleSensorTests#testMagneticField_5hz%arm64-v8a CtsSensorTestCases[instant](:ş¤ÈË€ÎäÍB¥ÈË€±£ØŠ‡
-@android.hardware.cts.SingleSensorTests#testMagneticField_fastest%arm64-v8a CtsSensorTestCases[instant](:¥ÈËÀµàØB„¥ÈËÀ£ìÖ†ƒ
-<android.hardware.cts.SingleSensorTests#testOrientation_100hz%arm64-v8a CtsSensorTestCases[instant](:„¥ÈËÀ£ìÖB‡¥ÈË€–µÕ…‚
-;android.hardware.cts.SingleSensorTests#testOrientation_10hz%arm64-v8a CtsSensorTestCases[instant](:‡¥ÈË€‹èáBŠ¥ÈË€ùóß…‚
-;android.hardware.cts.SingleSensorTests#testOrientation_15hz%arm64-v8a CtsSensorTestCases[instant](:Š¥ÈËÀı°àB¥ÈËÀë¼Ş„
-:android.hardware.cts.SingleSensorTests#testOrientation_1hz%arm64-v8a CtsSensorTestCases[instant](:¥ÈË€ğùŞB¥ÈËÀÎûè†ƒ
-<android.hardware.cts.SingleSensorTests#testOrientation_200hz%arm64-v8a CtsSensorTestCases[instant](:¥ÈË€€›îB“¥ÈËÀééë…‚
-;android.hardware.cts.SingleSensorTests#testOrientation_25hz%arm64-v8a CtsSensorTestCases[instant](:“¥ÈË€î¦ìB–¥ÈËÀÅè…‚
-;android.hardware.cts.SingleSensorTests#testOrientation_50hz%arm64-v8a CtsSensorTestCases[instant](:–¥ÈËÀÅèB™¥ÈËÀ„Øî„
-:android.hardware.cts.SingleSensorTests#testOrientation_5hz%arm64-v8a CtsSensorTestCases[instant](:™¥ÈË€‰•ïBœ¥ÈËÀÃ®õˆ…
->android.hardware.cts.SingleSensorTests#testOrientation_fastest%arm64-v8a CtsSensorTestCases[instant](:œ¥ÈË€ÈëõBŸ¥ÈË€’ğƒ€
-9android.hardware.cts.SingleSensorTests#testPressure_100hz%arm64-v8a CtsSensorTestCases[instant](:Ÿ¥ÈË€‡ÂüB¢¥ÈË€Èëõ
-8android.hardware.cts.SingleSensorTests#testPressure_10hz%arm64-v8a CtsSensorTestCases[instant](:¢¥ÈË€ÈëõB¥¥ÈË€õÍú
-8android.hardware.cts.SingleSensorTests#testPressure_15hz%arm64-v8a CtsSensorTestCases[instant](:¥¥ÈËÀùŠûB¨¥ÈËÀ¯ç€€~
-7android.hardware.cts.SingleSensorTests#testPressure_1hz%arm64-v8a CtsSensorTestCases[instant](:¨¥ÈËÀ¯ç€B«¥ÈË€ê€‡ƒ€
-9android.hardware.cts.SingleSensorTests#testPressure_200hz%arm64-v8a CtsSensorTestCases[instant](:«¥ÈËÀî½‡B®¥ÈË€´¤
-8android.hardware.cts.SingleSensorTests#testPressure_25hz%arm64-v8a CtsSensorTestCases[instant](:®¥ÈËÀ¸áB±¥ÈËÀî½‡
-8android.hardware.cts.SingleSensorTests#testPressure_50hz%arm64-v8a CtsSensorTestCases[instant](:±¥ÈËÀî½‡B´¥ÈËÀ¤š€~
-7android.hardware.cts.SingleSensorTests#testPressure_5hz%arm64-v8a CtsSensorTestCases[instant](:´¥ÈË€©×B·¥ÈË€è­”…‚
-;android.hardware.cts.SingleSensorTests#testPressure_fastest%arm64-v8a CtsSensorTestCases[instant](:·¥ÈËÀìê”Bº¥ÈËÀ¤š‰†
-?android.hardware.cts.SingleSensorTests#testRotationVector_100hz%arm64-v8a CtsSensorTestCases[instant](:º¥ÈËÀ™Í™B½¥ÈËÀÑü‘ˆ…
->android.hardware.cts.SingleSensorTests#testRotationVector_10hz%arm64-v8a CtsSensorTestCases[instant](:½¥ÈËÀÑü‘BÀ¥ÈËÀşŞ–ˆ…
->android.hardware.cts.SingleSensorTests#testRotationVector_15hz%arm64-v8a CtsSensorTestCases[instant](:À¥ÈË€ƒœ—BÃ¥ÈËÀ«Á›‡„
-=android.hardware.cts.SingleSensorTests#testRotationVector_1hz%arm64-v8a CtsSensorTestCases[instant](:Ã¥ÈË€°ş›BÆ¥ÈË€İà ‰†
-?android.hardware.cts.SingleSensorTests#testRotationVector_200hz%arm64-v8a CtsSensorTestCases[instant](:Æ¥ÈËÀá¡BÉ¥ÈË€É¤ˆ…
->android.hardware.cts.SingleSensorTests#testRotationVector_25hz%arm64-v8a CtsSensorTestCases[instant](:É¥ÈËÀ…†¥BÌ¥ÈËÀê—¢ˆ…
->android.hardware.cts.SingleSensorTests#testRotationVector_50hz%arm64-v8a CtsSensorTestCases[instant](:Ì¥ÈË€Û®BÏ¥ÈËÀ—ú¦‡„
-=android.hardware.cts.SingleSensorTests#testRotationVector_5hz%arm64-v8a CtsSensorTestCases[instant](:Ï¥ÈË€œ·§BÒ¥ÈËÀÍÖ¬‹ˆ
-Aandroid.hardware.cts.SingleSensorTests#testRotationVector_fastest%arm64-v8a CtsSensorTestCases[instant](:Ò¥ÈËÀÍÖ¬BÕ¥ÈËÀƒ³²…‚
-;android.hardware.cts.SingleSensorTests#testSensorProperties%arm64-v8a CtsSensorTestCases[instant](:Õ¥ÈËÀƒ³²BÕ¥ÈËÀƒ³²‹ˆ
-Aandroid.hardware.cts.helpers.SensorCtsHelperTest#testGetFrequency%arm64-v8a CtsSensorTestCases[instant](:Õ¥ÈË€ˆğ²BÕ¥ÈË€ˆğ²ˆ…
->android.hardware.cts.helpers.SensorCtsHelperTest#testGetPeriod%arm64-v8a CtsSensorTestCases[instant](:Õ¥ÈË€ˆğ²BÕ¥ÈË€ˆğ²
-8android.hardware.cts.helpers.SensorStatsTest#testFlatten%arm64-v8a CtsSensorTestCases[instant](:Õ¥ÈËÀøå¾BÕ¥ÈË€ı¢¿¤¡
-Zandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testDelaySensorOperation%arm64-v8a CtsSensorTestCases[instant](:Õ¥ÈË€ı¢¿BÖ¥ÈË€ş¾£ 
-Yandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testFakeSensorOperation%arm64-v8a CtsSensorTestCases[instant](:Ö¥ÈËÀ‚üBÖ¥ÈËÀÄÓ±¦£
-]android.hardware.cts.helpers.sensoroperations.SensorOperationTest#testParallelSensorOperation%arm64-v8a CtsSensorTestCases[instant](:Ö¥ÈË€É²B×¥ÈËÀíı\«¨
-bandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testParallelSensorOperation_fail%arm64-v8a CtsSensorTestCases[instant](:×¥ÈËÀíı\B×¥ÈËÀ¤ˆ™¯¬
-eandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testParallelSensorOperation_timeout%arm64-v8a CtsSensorTestCases[instant](:×¥ÈËÀ™»¥BØ¥ÈË€œ¥³¨¥
-^android.hardware.cts.helpers.sensoroperations.SensorOperationTest#testRepeatingSensorOperation%arm64-v8a CtsSensorTestCases[instant](:Ø¥ÈË€œ¥³BÙ¥ÈË€·“¶­ª
-candroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testRepeatingSensorOperation_fail%arm64-v8a CtsSensorTestCases[instant](:Ù¥ÈË€·“¶BÙ¥ÈË€·“¶©¦
-_android.hardware.cts.helpers.sensoroperations.SensorOperationTest#testSequentialSensorOperation%arm64-v8a CtsSensorTestCases[instant](:Ù¥ÈË€·“¶BÚ¥ÈËÀÖ¾¹®«
-dandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testSequentialSensorOperation_fail%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈËÀÖ¾¹BÚ¥ÈËÀÖ¾¹Ÿœ
-Uandroid.hardware.cts.helpers.sensorverification.EventBasicVerificationTest#testVerify%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈËÀËñÅBÚ¥ÈËÀËñÅ¥¢
-[android.hardware.cts.helpers.sensorverification.EventGapVerificationTest#testVerify_correct%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈËÀËñÅBÚ¥ÈËÀËñÅ¤¡
-Zandroid.hardware.cts.helpers.sensorverification.EventGapVerificationTest#testVerify_jitter%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈËÀËñÅBÚ¥ÈËÀËñÅ¬©
-bandroid.hardware.cts.helpers.sensorverification.EventGapVerificationTest#testVerify_missing_events%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈËÀËñÅBÚ¥ÈË€Ğ®Æ§¤
-]android.hardware.cts.helpers.sensorverification.EventGapVerificationTest#testVerify_no_events%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€Ğ®ÆBÚ¥ÈË€Ğ®Æ®«
-dandroid.hardware.cts.helpers.sensorverification.EventOrderingVerificationTest#testMultipleOutOfOrder%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€Ğ®ÆBÚ¥ÈËÀÀ¤Ò¤¡
-Zandroid.hardware.cts.helpers.sensorverification.EventOrderingVerificationTest#testNoEvents%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈËÀÀ¤ÒBÚ¥ÈË€ÅáÒ¯¬
-eandroid.hardware.cts.helpers.sensorverification.EventOrderingVerificationTest#testSequentialTimestamp%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€ÅáÒBÚ¥ÈË€ÅáÒ¬©
-bandroid.hardware.cts.helpers.sensorverification.EventOrderingVerificationTest#testSingleOutofOrder%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€ÅáÒBÚ¥ÈË€ÅáÒ¦£
-\android.hardware.cts.helpers.sensorverification.FrequencyVerificationTest#testVerifification%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€ÅáÒBÚ¥ÈË€ÅáÒ¡
-Wandroid.hardware.cts.helpers.sensorverification.InitialValueVerificationTest#testVerify%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€ÅáÒBÚ¥ÈË€ÅáÒ£ 
-Yandroid.hardware.cts.helpers.sensorverification.JitterVerificationTest#testCalculateDelta%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€º”ßBÚ¥ÈË€º”ß›˜
-Qandroid.hardware.cts.helpers.sensorverification.JitterVerificationTest#testVerify%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€º”ßBÚ¥ÈË€º”ß›
-Tandroid.hardware.cts.helpers.sensorverification.MagnitudeVerificationTest#testVerify%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€º”ßBÚ¥ÈË€º”ß£ 
-Yandroid.hardware.cts.helpers.sensorverification.MeanLargerThanVerificationTest#testVerify%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€º”ßBÚ¥ÈË€º”ß™–
-Oandroid.hardware.cts.helpers.sensorverification.MeanVerificationTest#testVerify%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€º”ßBÚ¥ÈË€º”ß¨¥
-^android.hardware.cts.helpers.sensorverification.OffsetVerificationTest#testMultipleEventVerify%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€º”ßBÚ¥ÈË€¯Çë¦£
-\android.hardware.cts.helpers.sensorverification.OffsetVerificationTest#testSingleEventVerify%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€¯ÇëBÚ¥ÈË€¯Çë¦£
-\android.hardware.cts.helpers.sensorverification.StandardDeviationVerificationTest#testVerify%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€¯ÇëBÚ¥ÈË€¯Çë®«
-dandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_fail%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€¯ÇëBÚ¥ÈË€¯Çëµ²
-kandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_jitter_fail%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€¯ÇëBÚ¥ÈË€¯Çëµ²
-kandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_jitter_pass%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€¯ÇëBÚ¥ÈËÀŸ½÷½º
-sandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_missing_events_fail%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€¤ú÷BÚ¥ÈË€¤ú÷½º
-sandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_missing_events_pass%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€¤ú÷BÚ¥ÈË€¤ú÷¸µ
-nandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_no_events_fail%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€¤ú÷BÚ¥ÈË€¤ú÷®«
-dandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_pass%arm64-v8a CtsSensorTestCases[instant](:Ú¥ÈË€¤ú÷BÚ¥ÈË€¤ú÷ ¬(:ÈËÀ±¨BÚ¥ÈË€Û„´R 
+à“
+$2d142aea-d847-43ba-bf96-45f703a07275‘““
+%arm64-v8a CtsSensorTestCases[instant]$2d142aea-d847-43ba-bf96-45f703a07275±ø­ø
+%arm64-v8a CtsSensorTestCases[instant]%arm64-v8a CtsSensorTestCases[instant]Œ
+Fandroid.hardware.cts.SensorAdditionalInfoTest#testSensorAdditionalInfo%arm64-v8a CtsSensorTestCases[instant](:š´¨Ø€üÙB ´¨ØÀ¾ãÓŒ
+Gandroid.hardware.cts.SensorBatchingFifoTest#testAccelerometerFifoLength%arm64-v8a CtsSensorTestCases[instant](:¡´¨ØÀ€—B¡´¨Ø€…Ô”‘
+Landroid.hardware.cts.SensorBatchingFifoTest#testGameRotationVectorFifoLength%arm64-v8a CtsSensorTestCases[instant](:¡´¨Ø€…ÔB¡´¨Ø€…ÔŠ‡
+Bandroid.hardware.cts.SensorBatchingFifoTest#testPressureFifoLength%arm64-v8a CtsSensorTestCases[instant](:¡´¨Ø€…ÔB¡´¨ØÀ‰‘“
+Kandroid.hardware.cts.SensorBatchingFifoTest#testUncalMagnetometerFifoLength%arm64-v8a CtsSensorTestCases[instant](:¡´¨ØÀ‰‘B¡´¨ØÀ‰‘†ƒ
+>android.hardware.cts.SensorBatchingTests#testAccelUncalibrated%arm64-v8a CtsSensorTestCases[instant](:¡´¨ØÀ‰‘B±´¨Ø€ı‡Q”‘
+Landroid.hardware.cts.SensorBatchingTests#testAccelUncalibrated_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:±´¨ØÀÅQBÁ´¨Ø€º‹e’
+Iandroid.hardware.cts.SensorBatchingTests#testAccelUncalibrated_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:Á´¨ØÀ¾ÈeBÉ´¨ØÀÉÓ–“
+Landroid.hardware.cts.SensorBatchingTests#testAccelUncalibrated_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:É´¨Ø€ÎÛÓBÑ´¨Ø€õÍú›˜
+Qandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibrated%arm64-v8a CtsSensorTestCases[instant](:Ñ´¨Ø€ê€‡Bá´¨Ø€æÚ¡©¦
+_android.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibrated_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:á´¨ØÀê—¢Bñ´¨ØÀÂ‰¹¦£
+\android.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibrated_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:ñ´¨Ø€ÇÆ¹Bù´¨ØÀÒªÈ«¨
+bandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibrated_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:ù´¨ØÀÿŒÍBŠµ¨ØÀØ§¤
+_android.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibrated_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:Šµ¨Ø€¢•B’µ¨ØÀ´ .›˜
+Sandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxes_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:’µ¨Ø€¹İ.B¢µ¨ØÀÖµ?˜•
+Pandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxes_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:¢µ¨ØÀËèKBªµ¨ØÀÇÂf›
+Vandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxes_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:ªµ¨ØÀÇÂfBºµ¨Ø€¶åœ™
+Sandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxes_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:ºµ¨Ø€¶åBÂµ¨Ø€Ï€¡
+Wandroid.hardware.cts.SensorBatchingTests#testAccelerometerUncalibrated_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:Âµ¨ØÀÓ½BÒµ¨ØÀ½£©’
+Handroid.hardware.cts.SensorBatchingTests#testAccelerometer_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:Òµ¨ØÀ½£©Bâµ¨Ø€íï»Œ
+Eandroid.hardware.cts.SensorBatchingTests#testAccelerometer_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:âµ¨ØÀñ¬¼Bêµ¨ØÀ÷«•’
+Kandroid.hardware.cts.SensorBatchingTests#testAccelerometer_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:êµ¨Ø€“´¬Búµ¨ØÀÀ­Ì‘
+Handroid.hardware.cts.SensorBatchingTests#testAccelerometer_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:úµ¨Ø€ÅêÌBƒ¶¨ØÀÚÛ$•’
+Mandroid.hardware.cts.SensorBatchingTests#testGameRotationVector_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:ƒ¶¨Ø€ß˜%B“¶¨ØÀ™²+’
+Jandroid.hardware.cts.SensorBatchingTests#testGameRotationVector_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:“¶¨Ø€ï+B›¶¨ØÀ»Ç<˜•
+Pandroid.hardware.cts.SensorBatchingTests#testGameRotationVector_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:›¶¨Ø€À„=B«¶¨Ø€„¯_•’
+Mandroid.hardware.cts.SensorBatchingTests#testGameRotationVector_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:«¶¨Ø€ùákB³¶¨ØÀ–º|œ™
+Tandroid.hardware.cts.SensorBatchingTests#testGeomagneticRotationVector_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:³¶¨Ø€›÷|B³¶¨Ø€›÷|™–
+Qandroid.hardware.cts.SensorBatchingTests#testGeomagneticRotationVector_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:³¶¨Ø€›÷|B³¶¨Ø€›÷|Ÿœ
+Wandroid.hardware.cts.SensorBatchingTests#testGeomagneticRotationVector_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:³¶¨ØÀŸ´}B³¶¨ØÀŸ´}›
+Tandroid.hardware.cts.SensorBatchingTests#testGeomagneticRotationVector_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:³¶¨Ø€ª‰B³¶¨ØÀ”ç‰Œ‰
+Bandroid.hardware.cts.SensorBatchingTests#testGravity_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:³¶¨ØÀ”ç‰BÃ¶¨ØÀ­‚š‰†
+?android.hardware.cts.SensorBatchingTests#testGravity_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:Ã¶¨Ø€²¿šBË¶¨Ø€«¡†Œ
+Eandroid.hardware.cts.SensorBatchingTests#testGravity_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:Ë¶¨ØÀ¯Ş†BÛ¶¨Ø€İ×¦‹ˆ
+Bandroid.hardware.cts.SensorBatchingTests#testGravity_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:Û¶¨Ø€İ×¦Bä¶¨Ø€›î£ 
+[android.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxesUncalibrated_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:ä¶¨ØÀŸ«Bô¶¨ØÀØ 
+Xandroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxesUncalibrated_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:ô¶¨Ø€¢•Bü¶¨Ø€•õ*¦£
+^android.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxesUncalibrated_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:ü¶¨ØÀ™²+BŒ·¨Ø€¬½H£ 
+[android.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxesUncalibrated_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:Œ·¨ØÀ°úHB”·¨ØÀÉ•Y—”
+Oandroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxes_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:”·¨ØÀÉ•YB¤·¨Ø€÷y•’
+Landroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxes_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:¤·¨ØÀûËyB¬·¨Ø€‡°ˆœ™
+Randroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxes_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:¬·¨ØÀ‹íˆB¼·¨ØÀ´©¨™–
+Oandroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxes_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:¼·¨Ø€¹æ¨BÄ·¨Ø€Ûû¹š—
+Pandroid.hardware.cts.SensorBatchingTests#testGyroscopeUncalibrated_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:Ä·¨ØÀß¸ºBÔ·¨Ø€³íĞ—”
+Mandroid.hardware.cts.SensorBatchingTests#testGyroscopeUncalibrated_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:Ô·¨ØÀ·ªÑBÜ·¨ØÀÂ€¿š
+Sandroid.hardware.cts.SensorBatchingTests#testGyroscopeUncalibrated_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:Ü·¨Ø€Ç½¿Bì·¨Ø€Ş…İ™–
+Pandroid.hardware.cts.SensorBatchingTests#testGyroscopeUncalibrated_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:ì·¨Ø€Ó¸éBõ·¨Ø€æ¿3Œ‰
+Dandroid.hardware.cts.SensorBatchingTests#testGyroscope_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:õ·¨Ø€æ¿3B…¸¨Ø€Ûò?Š‡
+Aandroid.hardware.cts.SensorBatchingTests#testGyroscope_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:…¸¨ØÀß¯@B¸¨Ø€·°‘
+Gandroid.hardware.cts.SensorBatchingTests#testGyroscope_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:¸¨ØÀ…ô°B¸¨ØÀí†×‹
+Dandroid.hardware.cts.SensorBatchingTests#testGyroscope_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:¸¨ØÀí†×B¥¸¨Ø€½‚—”
+Mandroid.hardware.cts.SensorBatchingTests#testLinearAcceleration_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:¥¸¨ØÀÁÛ‚Bµ¸¨ØÀÈ‚‘“
+Jandroid.hardware.cts.SensorBatchingTests#testLinearAcceleration_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:µ¸¨Ø€Í¿‘B¾¸¨ØÀ´ .˜•
+Pandroid.hardware.cts.SensorBatchingTests#testLinearAcceleration_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:¾¸¨ØÀ´ .BÎ¸¨Ø€¬½H–“
+Mandroid.hardware.cts.SensorBatchingTests#testLinearAcceleration_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:Î¸¨ØÀ°úHBÖ¸¨ØÀº«ú›
+Tandroid.hardware.cts.SensorBatchingTests#testMagneticFieldUncalibrated_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨Ø€¿èúBÖ¸¨Ø€¿èú›˜
+Qandroid.hardware.cts.SensorBatchingTests#testMagneticFieldUncalibrated_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨Ø€¿èúBÖ¸¨Ø€¿èú¡
+Wandroid.hardware.cts.SensorBatchingTests#testMagneticFieldUncalibrated_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨ØÀÃ¥ûBÖ¸¨ØÀÃ¥û›
+Tandroid.hardware.cts.SensorBatchingTests#testMagneticFieldUncalibrated_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨ØÀÃ¥ûBÖ¸¨ØÀÃ¥û’
+Handroid.hardware.cts.SensorBatchingTests#testMagneticField_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨ØÀÃ¥ûBÖ¸¨Ø€ÈâûŒ
+Eandroid.hardware.cts.SensorBatchingTests#testMagneticField_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨ØÀ¸Ø‡BÖ¸¨ØÀ¸Ø‡•’
+Kandroid.hardware.cts.SensorBatchingTests#testMagneticField_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨ØÀ¸Ø‡BÖ¸¨ØÀ¸Ø‡’
+Handroid.hardware.cts.SensorBatchingTests#testMagneticField_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨ØÀ¸Ø‡BÖ¸¨ØÀ¸Ø‡
+Fandroid.hardware.cts.SensorBatchingTests#testOrientation_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨ØÀ¸Ø‡BÖ¸¨ØÀ¸Ø‡Š
+Candroid.hardware.cts.SensorBatchingTests#testOrientation_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨ØÀ¸Ø‡BÖ¸¨ØÀ¸Ø‡“
+Iandroid.hardware.cts.SensorBatchingTests#testOrientation_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨ØÀ¸Ø‡BÖ¸¨ØÀ­‹”
+Fandroid.hardware.cts.SensorBatchingTests#testOrientation_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨ØÀ­‹”BÖ¸¨Ø€²È”Š
+Candroid.hardware.cts.SensorBatchingTests#testPressure_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨Ø€²È”BÖ¸¨Ø€²È”Š‡
+@android.hardware.cts.SensorBatchingTests#testPressure_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨Ø€²È”BÖ¸¨Ø€²È”
+Fandroid.hardware.cts.SensorBatchingTests#testPressure_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨ØÀ¶…•BÖ¸¨ØÀ¶…•Š
+Candroid.hardware.cts.SensorBatchingTests#testPressure_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨ØÀ¶…•BÖ¸¨ØÀ¶…•“
+Iandroid.hardware.cts.SensorBatchingTests#testRotationVector_50hz_batching%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨ØÀ¶…•BÖ¸¨ØÀ¶…•
+Fandroid.hardware.cts.SensorBatchingTests#testRotationVector_50hz_flush%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨ØÀ«¸¡BÖ¸¨ØÀ«¸¡–“
+Landroid.hardware.cts.SensorBatchingTests#testRotationVector_fastest_batching%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨ØÀ«¸¡BÖ¸¨Ø€°õ¡“
+Iandroid.hardware.cts.SensorBatchingTests#testRotationVector_fastest_flush%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨Ø€°õ¡BÖ¸¨Ø€°õ¡‘
+Gandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemFast%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨Ø€°õ¡BÖ¸¨ØÀ•º˜•
+Nandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨Ø€†”ÆBÖ¸¨Ø€ûÆÒ“
+Iandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemNormal%arm64-v8a CtsSensorTestCases[instant](:Ö¸¨Ø€ûÆÒBŞ¸¨ØÀ¦íÿš—
+Pandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemNormalUidIdle%arm64-v8a CtsSensorTestCases[instant](:Ş¸¨Ø€«ª€Bì¸¨Ø€º¦Ó”‘
+Kandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemVeryFast%arm64-v8a CtsSensorTestCases[instant](:ì¸¨ØÀ¾ãÓBí¸¨Ø€›îš—
+Randroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemVeryFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:í¸¨Ø€¡Bí¸¨ØÀ€——”
+Oandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferFast%arm64-v8a CtsSensorTestCases[instant](:í¸¨Ø€…ÔBí¸¨ØÀõÉ'›
+Vandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:í¸¨Ø€ú†(Bí¸¨ØÀêü3™–
+Qandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferNormal%arm64-v8a CtsSensorTestCases[instant](:í¸¨Ø€ï¹4Bí¸¨ØÀß¯@ 
+Xandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferNormalUidIdle%arm64-v8a CtsSensorTestCases[instant](:í¸¨Ø€äì@Bí¸¨ØÀÔâL›˜
+Sandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferVeryFast%arm64-v8a CtsSensorTestCases[instant](:í¸¨ØÀÔâLBí¸¨ØÀÉ•Y¢Ÿ
+Zandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferVeryFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:í¸¨ØÀÉ•YBí¸¨Ø€¯¾q‹ˆ
+Bandroid.hardware.cts.SensorDirectReportTest#testAtomicCounterAccel%arm64-v8a CtsSensorTestCases[instant](:í¸¨Ø€¯¾qB¹¨ØÀ¦Û‹‹ˆ
+Aandroid.hardware.cts.SensorDirectReportTest#testAtomicCounterGyro%arm64-v8a CtsSensorTestCases[instant](:¹¨ØÀ¦Û‹B¯¹¨ØÀÑêŠ‡
+@android.hardware.cts.SensorDirectReportTest#testAtomicCounterMag%arm64-v8a CtsSensorTestCases[instant](:¯¹¨ØÀÑêB¯¹¨ØÀÆª
+Fandroid.hardware.cts.SensorDirectReportTest#testCloseWithoutConfigStop%arm64-v8a CtsSensorTestCases[instant](:¯¹¨ØÀÆªBÁ¹¨Ø€ÿã½Š
+Candroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemFast%arm64-v8a CtsSensorTestCases[instant](:Á¹¨Ø€ÿã½BÁ¹¨Ø€ô–Ê”‘
+Jandroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:Á¹¨Ø€ô–ÊBÁ¹¨ØÀÙ¿âŒ
+Eandroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemNormal%arm64-v8a CtsSensorTestCases[instant](:Á¹¨Ø€ŞüâBÉ¹¨Ø€¿èú–“
+Landroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemNormalUidIdle%arm64-v8a CtsSensorTestCases[instant](:É¹¨Ø€¿èúBÖ¹¨Ø€¬Ï¼‘
+Gandroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemVeryFast%arm64-v8a CtsSensorTestCases[instant](:Ö¹¨ØÀ°Œ½BÖ¹¨Ø€¡‚É˜•
+Nandroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemVeryFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:Ö¹¨ØÀ¥¿ÉBÖ¹¨Ø€–µÕ•’
+Kandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferFast%arm64-v8a CtsSensorTestCases[instant](:Ö¹¨ØÀšòÕBÖ¹¨Ø€‹èáœ™
+Randroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:Ö¹¨Ø€€›îBÖ¹¨ØÀğú—”
+Mandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferNormal%arm64-v8a CtsSensorTestCases[instant](:Ö¹¨Ø€õÍúBÖ¹¨ØÀåÃ†›
+Tandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferNormalUidIdle%arm64-v8a CtsSensorTestCases[instant](:Ö¹¨ØÀÚö’BÖ¹¨ØÀÚö’™–
+Oandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferVeryFast%arm64-v8a CtsSensorTestCases[instant](:Ö¹¨Ø€ß³“BÖ¹¨ØÀÏ©Ÿ 
+Vandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferVeryFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:Ö¹¨Ø€ÔæŸBÖ¹¨ØÀÄÜ«‘
+Gandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemFast%arm64-v8a CtsSensorTestCases[instant](:Ö¹¨ØÀ¹¸BÖ¹¨ØÀ¹¸˜•
+Nandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:Ö¹¨ØÀ®ÂÄBÖ¹¨Ø€Ÿ¸ĞŠ
+Iandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemNormal%arm64-v8a CtsSensorTestCases[instant](:Ö¹¨ØÀ£õĞB×¹¨Ø˜•
+Pandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemNormalUidIdle%arm64-v8a CtsSensorTestCases[instant](:×¹¨Ø€õ²B×¹¨Ø€êå“
+Kandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemVeryFast%arm64-v8a CtsSensorTestCases[instant](:×¹¨Ø€êåB×¹¨ØÀÚÛ$š—
+Randroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemVeryFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:×¹¨Ø€ß˜%B×¹¨Ø€ß˜%—”
+Oandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferFast%arm64-v8a CtsSensorTestCases[instant](:×¹¨Ø€ÔË1B×¹¨Ø€ÔË1›
+Vandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:×¹¨Ø€Éş=B×¹¨ØÀ¹ôI™–
+Qandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferNormal%arm64-v8a CtsSensorTestCases[instant](:×¹¨Ø€¾±JB×¹¨ØÀ®§V 
+Xandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferNormalUidIdle%arm64-v8a CtsSensorTestCases[instant](:×¹¨ØÀ£ÚbB×¹¨Ø€¨—c›˜
+Sandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferVeryFast%arm64-v8a CtsSensorTestCases[instant](:×¹¨ØÀ˜oB×¹¨Ø€Êo¢Ÿ
+Zandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferVeryFastUidIdle%arm64-v8a CtsSensorTestCases[instant](:×¹¨ØÀÀ{B×¹¨Ø€’ı{ 
+Vandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyAccelGyroSingleChannel%arm64-v8a CtsSensorTestCases[instant](:×¹¨ØÀ‚ó‡Bâ¹¨Ø€Âà©Ÿœ
+Uandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyAccelMagSingleChannel%arm64-v8a CtsSensorTestCases[instant](:â¹¨ØÀÆªBâ¹¨Ø€·“¶›˜
+Qandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyAccelMultiChannel%arm64-v8a CtsSensorTestCases[instant](:â¹¨ØÀ»Ğ¶Bê¹¨ØÀŠÈÌ˜•
+Nandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyAccelMultiMode%arm64-v8a CtsSensorTestCases[instant](:ê¹¨Ø€…ÍB’º¨ØÀÏ ¥¦£
+\android.hardware.cts.SensorDirectReportTest#testRateIndependencyAccelUncalAccelSingleChannel%arm64-v8a CtsSensorTestCases[instant](:’º¨Ø€Ôİ¥Bº¨ØÀœÅÈ›
+Tandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyGyroMagSingleChannel%arm64-v8a CtsSensorTestCases[instant](:º¨ØÀ‘øÔBº¨ØÀ†«áš—
+Pandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyGyroMultiChannel%arm64-v8a CtsSensorTestCases[instant](:º¨Ø€‹èáB¥º¨ØÀùŠû—”
+Mandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyGyroMultiMode%arm64-v8a CtsSensorTestCases[instant](:¥º¨Ø€şÇûBÍº¨Ø€–¾Ï£ 
+Zandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyGyroUncalGyroSingleChannel%arm64-v8a CtsSensorTestCases[instant](:Íº¨ØÀšûÏBÙº¨ØÀ¸Æ—”
+Oandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyMagMultiChannel%arm64-v8a CtsSensorTestCases[instant](:Ùº¨ØÀå¨BÙº¨Ø€Ö$”‘
+Landroid.hardware.cts.SensorDirectReportTest#testRateIndependencyMagMultiMode%arm64-v8a CtsSensorTestCases[instant](:Ùº¨ØÀÚÛ$BÙº¨Ø€ËÑ0 
+Xandroid.hardware.cts.SensorDirectReportTest#testRateIndependencyMagUncalMagSingleChannel%arm64-v8a CtsSensorTestCases[instant](:Ùº¨ØÀÏ1BÙº¨Ø€µ·Iƒ€
+;android.hardware.cts.SensorDirectReportTest#testReconfigure%arm64-v8a CtsSensorTestCases[instant](:Ùº¨Ø€µ·IBÿº¨ØÀ¬Ôc‘
+Handroid.hardware.cts.SensorDirectReportTest#testRegisterMultipleChannels%arm64-v8a CtsSensorTestCases[instant](:ÿº¨Ø€±‘dBÿº¨Ø€üâ”¡
+Wandroid.hardware.cts.SensorDirectReportTest#testRegisterMultipleChannelsUsingSameMemory%arm64-v8a CtsSensorTestCases[instant](:ÿº¨Ø€üâ”Bÿº¨Ø€ñ•¡
+Fandroid.hardware.cts.SensorDirectReportTest#testSharedMemoryAllocation%arm64-v8a CtsSensorTestCases[instant](:ÿº¨Ø€ñ•¡Bÿº¨Ø€æÈ­ˆ…
+>android.hardware.cts.SensorDirectReportTest#testTimestampAccel%arm64-v8a CtsSensorTestCases[instant](:ÿº¨Ø€æÈ­B„»¨ØÀøÓÊ‡„
+=android.hardware.cts.SensorDirectReportTest#testTimestampGyro%arm64-v8a CtsSensorTestCases[instant](:„»¨Ø€ıËB‰»¨Ø€²Ú†ƒ
+<android.hardware.cts.SensorDirectReportTest#testTimestampMag%arm64-v8a CtsSensorTestCases[instant](:‰»¨Ø€²ÚB‰»¨Ø€‚åæœ™
+Randroid.hardware.cts.SensorIntegrationTests#testAccelerometerAccelerometerStopping%arm64-v8a CtsSensorTestCases[instant](:‰»¨Ø€‚åæB»¨Ø€Ï‰Š˜•
+Nandroid.hardware.cts.SensorIntegrationTests#testAccelerometerGyroscopeStopping%arm64-v8a CtsSensorTestCases[instant](:»¨ØÀÓÆŠB‘»¨ØÀ´²¢²¯
+handroid.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesAccelerometerLimitedAxesStopping%arm64-v8a CtsSensorTestCases[instant](:‘»¨Ø€¹ï¢B•»¨Ø€‘á¹®«
+dandroid.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesGyroscopeLimitedAxesStopping%arm64-v8a CtsSensorTestCases[instant](:•»¨ØÀ•ºB™»¨ØÀÛ›Ï§¤
+]android.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesMagneticFieldStopping%arm64-v8a CtsSensorTestCases[instant](:™»¨Ø€àØÏBœ»¨Ø€¼ğË¨¥
+^android.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:œ»¨Ø€±£ØB£»¨Ø€‚îà´±
+jandroid.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesUncalibratedReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:£»¨ØÀ†«áBª»¨ØÀûİíœ™
+Randroid.hardware.cts.SensorIntegrationTests#testAccelerometerMagneticFieldStopping%arm64-v8a CtsSensorTestCases[instant](:ª»¨Ø€€›îB­»¨ØÀÕ¢÷š
+Sandroid.hardware.cts.SensorIntegrationTests#testAccelerometerReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:­»¨Ø€Úß÷B´»¨Ø€¢°ÿ¢Ÿ
+Xandroid.hardware.cts.SensorIntegrationTests#testGameRotationVectorReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:´»¨Ø€—ã‹B»»¨Ø€Ö¹’©¦
+_android.hardware.cts.SensorIntegrationTests#testGeomagneticRotationVectorReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:»»¨Ø€Ö¹’B¾»¨Ø€Šš—”
+Mandroid.hardware.cts.SensorIntegrationTests#testGravityReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:¾»¨Ø€ŠšBÅ»¨Ø€ïÔ¢˜•
+Nandroid.hardware.cts.SensorIntegrationTests#testGyroscopeAccelerometerStopping%arm64-v8a CtsSensorTestCases[instant](:Å»¨ØÀó‘£BÉ»¨Ø€â´¼”‘
+Jandroid.hardware.cts.SensorIntegrationTests#testGyroscopeGyroscopeStopping%arm64-v8a CtsSensorTestCases[instant](:É»¨ØÀæñ¼BÍ»¨Ø€Õ”Ö­ª
+dandroid.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesAccelerometerLimitedAxesStopping%arm64-v8a CtsSensorTestCases[instant](:Í»¨Ø€Õ”ÖBÒ»¨Ø€¢•¨¥
+`android.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesGyroscopeLimitedAxesStopping%arm64-v8a CtsSensorTestCases[instant](:Ò»¨ØÀ¦ÒBÖ»¨ØÀşÃ(¡
+Yandroid.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesMagneticFieldStopping%arm64-v8a CtsSensorTestCases[instant](:Ö»¨Ø€°ã-BÙ»¨ØÀ‡¾)¢Ÿ
+Zandroid.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:Ù»¨Ø€Œû)Bà»¨Ø€ï¹4®«
+fandroid.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesUncalibratedReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:à»¨Ø€äì@Bç»¨Ø€ÙŸM–“
+Nandroid.hardware.cts.SensorIntegrationTests#testGyroscopeMagneticFieldStopping%arm64-v8a CtsSensorTestCases[instant](:ç»¨ØÀİÜMBê»¨Ø€Ç«K—”
+Oandroid.hardware.cts.SensorIntegrationTests#testGyroscopeReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:ê»¨Ø€Ç«KBñ»¨ØÀˆì_ 
+Xandroid.hardware.cts.SensorIntegrationTests#testLinearAccelerationReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:ñ»¨ØÀˆì_Bø»¨Ø€¦Äp¥¢
+]android.hardware.cts.SensorIntegrationTests#testMagneticFieldAccelerometerLimitedAxesStopping%arm64-v8a CtsSensorTestCases[instant](:ø»¨ØÀªqBû»¨ØÀ†™mš—
+Randroid.hardware.cts.SensorIntegrationTests#testMagneticFieldAccelerometerStopping%arm64-v8a CtsSensorTestCases[instant](:û»¨Ø€‹ÖmBş»¨ØÀÎét¡
+Yandroid.hardware.cts.SensorIntegrationTests#testMagneticFieldGyroscopeLimitedAxesStopping%arm64-v8a CtsSensorTestCases[instant](:ş»¨Ø€Ó¦uB¼¨ØÀ¡‡p–“
+Nandroid.hardware.cts.SensorIntegrationTests#testMagneticFieldGyroscopeStopping%arm64-v8a CtsSensorTestCases[instant](:¼¨ØÀ–º|B„¼¨Ø€î”xš—
+Randroid.hardware.cts.SensorIntegrationTests#testMagneticFieldMagneticFieldStopping%arm64-v8a CtsSensorTestCases[instant](:„¼¨ØÀòÑxB‡¼¨ØÀ×ãuœ™
+Sandroid.hardware.cts.SensorIntegrationTests#testMagneticFieldReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:‡¼¨ØÀÌ–‚BŠ¼¨ØÀ±¨š—
+Qandroid.hardware.cts.SensorIntegrationTests#testOrientationReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:Š¼¨Ø€¶åB¼¨ØÀùø†˜•
+Nandroid.hardware.cts.SensorIntegrationTests#testPressureReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:¼¨Ø€şµ‡B¼¨ØÀÕƒ›
+Tandroid.hardware.cts.SensorIntegrationTests#testRotationVectorReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:¼¨ØÀÕƒB“¼¨ØÀ”ç‰Œ‰
+Bandroid.hardware.cts.SensorIntegrationTests#testSensorsMovingRates%arm64-v8a CtsSensorTestCases[instant](:“¼¨Ø€™¤ŠB–¼¨ØÀÜ·‘“
+Iandroid.hardware.cts.SensorIntegrationTests#testSensorsWithSeveralClients%arm64-v8a CtsSensorTestCases[instant](:–¼¨ØÀÜ·‘B™¼¨ØÀÊÃ©¦
+_android.hardware.cts.SensorIntegrationTests#testUncalibratedAccelerometerReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:™¼¨Ø€»¹›B ¼¨Ø€•ş¤¥¢
+[android.hardware.cts.SensorIntegrationTests#testUncalibratedGyroscopeReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](: ¼¨Ø€•ş¤B§¼¨ØÀÖ¾¹©¦
+_android.hardware.cts.SensorIntegrationTests#testUncalibratedMagneticFieldReconfigureWhileActive%arm64-v8a CtsSensorTestCases[instant](:§¼¨Ø€Ûû¹Bª¼¨Ø€À·†ƒ
+<android.hardware.cts.SensorManagerStaticTest#testGetAltitude%arm64-v8a CtsSensorTestCases[instant](:ª¼¨ØÀÄÊ·Bª¼¨ØÀÄÊ·‰†
+?android.hardware.cts.SensorManagerStaticTest#testGetAngleChange%arm64-v8a CtsSensorTestCases[instant](:ª¼¨ØÀ¹ıÃBª¼¨ØÀ¹ıÃ‰†
+?android.hardware.cts.SensorManagerStaticTest#testGetInclination%arm64-v8a CtsSensorTestCases[instant](:ª¼¨Ø€¾ºÄBª¼¨Ø€¾ºÄ‰†
+?android.hardware.cts.SensorManagerStaticTest#testGetOrientation%arm64-v8a CtsSensorTestCases[instant](:ª¼¨Ø€¾ºÄBª¼¨ØÀ®°Ğ’
+Handroid.hardware.cts.SensorManagerStaticTest#testGetQuaternionFromVector%arm64-v8a CtsSensorTestCases[instant](:ª¼¨Ø€³íĞBª¼¨Ø€³íĞŒ‰
+Bandroid.hardware.cts.SensorManagerStaticTest#testGetRotationMatrix%arm64-v8a CtsSensorTestCases[instant](:ª¼¨Ø€³íĞBª¼¨Ø€”Ùè–“
+Landroid.hardware.cts.SensorManagerStaticTest#testGetRotationMatrixFromVector%arm64-v8a CtsSensorTestCases[instant](:ª¼¨ØÀ˜–éBª¼¨ØÀ˜–é
+Fandroid.hardware.cts.SensorManagerStaticTest#testRemapCoordinateSystem%arm64-v8a CtsSensorTestCases[instant](:ª¼¨ØÀ˜–éBª¼¨ØÀÉõyw
+0android.hardware.cts.SensorNativeTest#testNative%arm64-v8a CtsSensorTestCases[instant](:ª¼¨Ø€ş¾B°¼¨ØÀê¨“
+Iandroid.hardware.cts.SensorParameterRangeTest#testAccelerometerFifoLength%arm64-v8a CtsSensorTestCases[instant](:°¼¨Ø€ïË¨B°¼¨Ø€ïË¨‹
+Dandroid.hardware.cts.SensorParameterRangeTest#testPressureFifoLength%arm64-v8a CtsSensorTestCases[instant](:°¼¨ØÀóˆ©B°¼¨ØÀóˆ©‰†
+?android.hardware.cts.SensorParameterRangeTest#testPressureRange%arm64-v8a CtsSensorTestCases[instant](:°¼¨ØÀóˆ©B°¼¨ØÀóˆ©Œ
+Eandroid.hardware.cts.SensorParameterRangeTest#testProximityFifoLength%arm64-v8a CtsSensorTestCases[instant](:°¼¨ØÀóˆ©B°¼¨Ø€øÅ©Š‡
+@android.hardware.cts.SensorParameterRangeTest#testStaticSensorId%arm64-v8a CtsSensorTestCases[instant](:°¼¨Ø€øÅ©B°¼¨ØÀè»µ’
+Handroid.hardware.cts.SensorParameterRangeTest#testStepDetectorFifoLength%arm64-v8a CtsSensorTestCases[instant](:°¼¨Ø€íøµB°¼¨Ø€íøµ—”
+Mandroid.hardware.cts.SensorParameterRangeTest#testUncalMagnetometerFifoLength%arm64-v8a CtsSensorTestCases[instant](:°¼¨Ø€íøµB°¼¨Ø€íøµ™–
+Oandroid.hardware.cts.SensorSupportTest#testGameRotationVectorInputSensorSupport%arm64-v8a CtsSensorTestCases[instant](:°¼¨ØÀñµ¶B°¼¨ØÀñµ¶ 
+Vandroid.hardware.cts.SensorSupportTest#testGeomagneticRotationVectorInputSensorSupport%arm64-v8a CtsSensorTestCases[instant](:°¼¨ØÀñµ¶B°¼¨ØÀñµ¶‹
+Dandroid.hardware.cts.SensorSupportTest#testGravityInputSensorSupport%arm64-v8a CtsSensorTestCases[instant](:°¼¨ØÀñµ¶B°¼¨ØÀæèÂ™–
+Oandroid.hardware.cts.SensorSupportTest#testLinearAccelerationInputSensorSupport%arm64-v8a CtsSensorTestCases[instant](:°¼¨ØÀæèÂB°¼¨ØÀæèÂ•’
+Kandroid.hardware.cts.SensorSupportTest#testRotationVectorInputSensorSupport%arm64-v8a CtsSensorTestCases[instant](:°¼¨ØÀæèÂB°¼¨Ø€ë¥Ã’
+Handroid.hardware.cts.SensorSupportTest#testStepCounterInputSensorSupport%arm64-v8a CtsSensorTestCases[instant](:°¼¨Ø€ë¥ÃB°¼¨Ø€ë¥Ã“
+Iandroid.hardware.cts.SensorSupportTest#testStepDetectorInputSensorSupport%arm64-v8a CtsSensorTestCases[instant](:°¼¨Ø€ë¥ÃB°¼¨Ø€ë¥ÃŠ‡
+@android.hardware.cts.SensorSupportTest#testSupportsAccelerometer%arm64-v8a CtsSensorTestCases[instant](:°¼¨Ø€ë¥ÃB°¼¨Ø€ë¥Ã–“
+Landroid.hardware.cts.SensorSupportTest#testSupportsAccelerometerUncalibrated%arm64-v8a CtsSensorTestCases[instant](:°¼¨Ø€àØÏB°¼¨Ø€Õ‹ÜŒ
+Eandroid.hardware.cts.SensorSupportTest#testSupportsGameRotationVector%arm64-v8a CtsSensorTestCases[instant](:°¼¨Ø€Õ‹ÜB°¼¨Ø€Õ‹ÜŠ
+Candroid.hardware.cts.SensorSupportTest#testSupportsGeoMagneticField%arm64-v8a CtsSensorTestCases[instant](:°¼¨Ø€Õ‹ÜB°¼¨ØÀÙÈÜ™–
+Oandroid.hardware.cts.SensorSupportTest#testSupportsGravityAndLinearAccelIfHasAG%arm64-v8a CtsSensorTestCases[instant](:°¼¨ØÀÙÈÜB°¼¨ØÀÙÈÜ†ƒ
+<android.hardware.cts.SensorSupportTest#testSupportsGyroscope%arm64-v8a CtsSensorTestCases[instant](:°¼¨ØÀÙÈÜB°¼¨ØÀÙÈÜ’
+Handroid.hardware.cts.SensorSupportTest#testSupportsGyroscopeUncalibrated%arm64-v8a CtsSensorTestCases[instant](:°¼¨ØÀÎûèB°¼¨ØÀÎûè–“
+Landroid.hardware.cts.SensorSupportTest#testSupportsMagneticFieldUncalibrated%arm64-v8a CtsSensorTestCases[instant](:°¼¨ØÀÎûèB°¼¨ØÀÎûè…‚
+;android.hardware.cts.SensorSupportTest#testSupportsPressure%arm64-v8a CtsSensorTestCases[instant](:°¼¨Ø€Ó¸éB°¼¨Ø€Ó¸é“
+Iandroid.hardware.cts.SensorSupportTest#testSupportsRotationVectorIfHasAGM%arm64-v8a CtsSensorTestCases[instant](:°¼¨Ø€Ó¸éB°¼¨Ø€Ó¸é‹
+Dandroid.hardware.cts.SensorSupportTest#testSupportsSignificantMotion%arm64-v8a CtsSensorTestCases[instant](:°¼¨Ø€Ó¸éB°¼¨Ø€Ó¸éˆ…
+>android.hardware.cts.SensorSupportTest#testSupportsStepCounter%arm64-v8a CtsSensorTestCases[instant](:°¼¨Ø€Ó¸éB°¼¨ØÀ×õé‰†
+?android.hardware.cts.SensorSupportTest#testSupportsStepDetector%arm64-v8a CtsSensorTestCases[instant](:°¼¨ØÀ×õéB°¼¨ØÀ×õé‰†
+?android.hardware.cts.SensorSupportTest#testSupportsTiltDetector%arm64-v8a CtsSensorTestCases[instant](:°¼¨Ø€ÈëõB°¼¨Ø€Èëõ£ 
+Yandroid.hardware.cts.SensorSupportTest#testUncalibratedGeomagneticFieldInputSensorSupport%arm64-v8a CtsSensorTestCases[instant](:°¼¨ØÀÌ¨öB°¼¨ØÀÌ¨öœ™
+Randroid.hardware.cts.SensorSupportTest#testUncalibratedGyroscopeInputSensorSupport%arm64-v8a CtsSensorTestCases[instant](:°¼¨ØÀÌ¨öB°¼¨ØÀÌ¨özx
+1android.hardware.cts.SensorTest#testBatchAndFlush%arm64-v8a CtsSensorTestCases[instant](:°¼¨ØÀÌ¨öBÒ¼¨Ø€ÈÙ€~
+8android.hardware.cts.SensorTest#testBatchAndFlushUidIdle%arm64-v8a CtsSensorTestCases[instant](:Ò¼¨Ø€ÈÙBó¼¨ØÀ©Ó:‹ˆ
+Bandroid.hardware.cts.SensorTest#testBatchAndFlushUseDefaultHandler%arm64-v8a CtsSensorTestCases[instant](:ó¼¨ØÀ©Ó:Bø¼¨ØÀ»âª†ƒ
+<android.hardware.cts.SensorTest#testBatchAndFlushWithHandler%arm64-v8a CtsSensorTestCases[instant](:ø¼¨Ø€ÀŸ«Bş¼¨Ø€ÔæŸŠ
+Dandroid.hardware.cts.SensorTest#testBatchAndFlushWithMultipleSensors%arm64-v8a CtsSensorTestCases[instant](:ş¼¨Ø€É™¬B…½¨Ø€²¶ Š
+Eandroid.hardware.cts.SensorTest#testCancelTriggerWithNonTriggerSensor%arm64-v8a CtsSensorTestCases[instant](:…½¨Ø€§é,B…½¨Ø€§é,Š‡
+Bandroid.hardware.cts.SensorTest#testGetDefaultSensorWithWakeUpFlag%arm64-v8a CtsSensorTestCases[instant](:…½¨ØÀ«¦-B…½¨ØÀ«¦-
+:android.hardware.cts.SensorTest#testLegacySensorOperations%arm64-v8a CtsSensorTestCases[instant](:…½¨ØÀ«¦-B…½¨Ø€œœ9‡„
+?android.hardware.cts.SensorTest#testRegisterTwiceWithSameSensor%arm64-v8a CtsSensorTestCases[instant](:…½¨ØÀ Ù9B…½¨ØÀ Ù9…‚
+=android.hardware.cts.SensorTest#testRegisterWithTriggerSensor%arm64-v8a CtsSensorTestCases[instant](:…½¨ØÀ Ù9B…½¨ØÀ•ŒF‹
+Fandroid.hardware.cts.SensorTest#testRequestTriggerWithNonTriggerSensor%arm64-v8a CtsSensorTestCases[instant](:…½¨ØÀ•ŒFB…½¨ØÀ•ŒFŒ‰
+Dandroid.hardware.cts.SensorTest#testSanitizedContinuousEventsUidIdle%arm64-v8a CtsSensorTestCases[instant](:…½¨Ø€šÉFBÓ¿¨ØÀ¼õrŠ‡
+Bandroid.hardware.cts.SensorTest#testSensorOperations_accelerometer%arm64-v8a CtsSensorTestCases[instant](:Ó¿¨Ø€Á²sBÓ¿¨ØÀ±¨–“
+Mandroid.hardware.cts.SensorTest#testSensorOperations_accelerometerLimitedAxes%arm64-v8a CtsSensorTestCases[instant](:Ó¿¨Ø€¶åBÓ¿¨Ø€«˜Œ£ 
+Yandroid.hardware.cts.SensorTest#testSensorOperations_accelerometerLimitedAxesUncalibrated%arm64-v8a CtsSensorTestCases[instant](:Ó¿¨Ø€«˜ŒBÓ¿¨Ø€ Ë˜ˆ…
+>android.hardware.cts.SensorTest#testSensorOperations_gyroscope%arm64-v8a CtsSensorTestCases[instant](:Ó¿¨Ø€ Ë˜BÓ¿¨Ø€•ş¤“
+Iandroid.hardware.cts.SensorTest#testSensorOperations_gyroscopeLimitedAxes%arm64-v8a CtsSensorTestCases[instant](:Ó¿¨Ø€•ş¤BÓ¿¨ØÀ…ô°Ÿœ
+Uandroid.hardware.cts.SensorTest#testSensorOperations_gyroscopeLimitedAxesUncalibrated%arm64-v8a CtsSensorTestCases[instant](:Ó¿¨Ø€Š±±BÓ¿¨ØÀú¦½†ƒ
+<android.hardware.cts.SensorTest#testSensorOperations_heading%arm64-v8a CtsSensorTestCases[instant](:Ó¿¨Ø€ÿã½BÓ¿¨Ø€ÿã½‰†
+?android.hardware.cts.SensorTest#testSensorOperations_hingeAngle%arm64-v8a CtsSensorTestCases[instant](:Ó¿¨Ø€ÿã½BÓ¿¨Ø€ÿã½Œ‰
+Bandroid.hardware.cts.SensorTest#testSensorOperations_magneticField%arm64-v8a CtsSensorTestCases[instant](:Ó¿¨ØÀƒ¡¾BÓ¿¨Ø€ô–ÊŠ‡
+@android.hardware.cts.SensorTest#testSensorOperations_orientation%arm64-v8a CtsSensorTestCases[instant](:Ó¿¨Ø€ô–ÊBÓ¿¨ØÀøÓÊ‡„
+=android.hardware.cts.SensorTest#testSensorOperations_pressure%arm64-v8a CtsSensorTestCases[instant](:Ó¿¨ØÀøÓÊBÓ¿¨ØÀøÓÊŠ‡
+@android.hardware.cts.SensorTest#testSensorOperations_stepCounter%arm64-v8a CtsSensorTestCases[instant](:Ó¿¨ØÀøÓÊBÓ¿¨ØÀøÓÊ‹ˆ
+Aandroid.hardware.cts.SensorTest#testSensorOperations_stepDetector%arm64-v8a CtsSensorTestCases[instant](:Ó¿¨ØÀí†×BÓ¿¨ØÀí†×Š‡
+@android.hardware.cts.SensorTest#testSensorOperations_temperature%arm64-v8a CtsSensorTestCases[instant](:Ó¿¨Ø€òÃ×BÓ¿¨Ø€òÃ×~|
+5android.hardware.cts.SensorTest#testSensorStringTypes%arm64-v8a CtsSensorTestCases[instant](:Ó¿¨Ø€òÃ×BÓ¿¨Ø€òÃ×}{
+4android.hardware.cts.SensorTest#testSensorTimeStamps%arm64-v8a CtsSensorTestCases[instant](:Ó¿¨Ø€òÃ×BÃ¨ØÀÜ·‘€~
+7android.hardware.cts.SensorTest#testValuesForAllSensors%arm64-v8a CtsSensorTestCases[instant](:Ã¨Ø€áô‘BÃ¨ØÀŞ“şxv
+/android.hardware.cts.SensorTest#testWakeUpFlags%arm64-v8a CtsSensorTestCases[instant](:Ã¨ØÀŞ“şBÃ¨Ø€ãĞşŒ‰
+Bandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_100hz%arm64-v8a CtsSensorTestCases[instant](:Ã¨Ø€ãĞşB•Ã¨Ø€Øƒ‹‹ˆ
+Aandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_10hz%arm64-v8a CtsSensorTestCases[instant](:•Ã¨ØÀÜÀ‹BÃ¨Ø€Ä¼–‹ˆ
+Aandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_15hz%arm64-v8a CtsSensorTestCases[instant](:Ã¨ØÀÈù–B¥Ã¨Ø€µÉ½Š‡
+@android.hardware.cts.SingleSensorTests#testAccelUncalibrated_1hz%arm64-v8a CtsSensorTestCases[instant](:¥Ã¨ØÀ¹†¾B­Ã¨Ø€ÀŸ«Œ‰
+Bandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_200hz%arm64-v8a CtsSensorTestCases[instant](:­Ã¨ØÀÄÜ«BµÃ¨ØÀÂ‰¹‹ˆ
+Aandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_25hz%arm64-v8a CtsSensorTestCases[instant](:µÃ¨Ø€ÇÆ¹B½Ã¨Ø€º¦ÓŠ‡
+Aandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_50hz%arm64-v8a CtsSensorTestCases[instant](:½Ã¨Ø€º¦ÓBÆÃ¨ØÀ–±ˆ…
+@android.hardware.cts.SingleSensorTests#testAccelUncalibrated_5hz%arm64-v8a CtsSensorTestCases[instant](:ÆÃ¨Ø€›îBÎÃ¨Ø€‹ÖmŒ
+Gandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_automotive%arm64-v8a CtsSensorTestCases[instant](:ÎÃ¨ØÀ“nBÖÃ¨ØÀ„ÆzŠ
+Dandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_fastest%arm64-v8a CtsSensorTestCases[instant](:ÖÃ¨Ø€‰ƒ{BŞÃ¨ØÀç„…Ÿœ
+Uandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_100hz%arm64-v8a CtsSensorTestCases[instant](:ŞÃ¨Ø€ìÁ…BæÃ¨Ø€Øú›
+Tandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_10hz%arm64-v8a CtsSensorTestCases[instant](:æÃ¨Ø€Í­BîÃ¨ØÀ®°Ğ›
+Tandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_15hz%arm64-v8a CtsSensorTestCases[instant](:îÃ¨ØÀ®°ĞBöÃ¨Ø€¨ İš
+Sandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_1hz%arm64-v8a CtsSensorTestCases[instant](:öÃ¨ØÀ¬İİBşÃ¨ØÀªŠëŸœ
+Uandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_200hz%arm64-v8a CtsSensorTestCases[instant](:şÃ¨Ø€¯ÇëB†Ä¨ØÀ–Ãö›
+Tandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_25hz%arm64-v8a CtsSensorTestCases[instant](:†Ä¨ØÀ–ÃöBÄ¨ØÀ€©›
+Tandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_50hz%arm64-v8a CtsSensorTestCases[instant](:Ä¨ØÀõÛ›B–Ä¨ØÀ÷«š
+Sandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_5hz%arm64-v8a CtsSensorTestCases[instant](:–Ä¨Ø€“´¬BÄ¨ØÀÚö’¤¡
+Zandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_automotive%arm64-v8a CtsSensorTestCases[instant](:Ä¨Ø€ß³“B¦Ä¨ØÀÆ¯¡
+Wandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_fastest%arm64-v8a CtsSensorTestCases[instant](:¦Ä¨Ø€ËìB®Ä¨ØÀ•§´“
+Iandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_100hz%arm64-v8a CtsSensorTestCases[instant](:®Ä¨Ø€šä´B¶Ä¨Ø€˜‘Â’
+Handroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_10hz%arm64-v8a CtsSensorTestCases[instant](:¶Ä¨ØÀœÎÂB¾Ä¨ØÀˆ‡Î’
+Handroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_15hz%arm64-v8a CtsSensorTestCases[instant](:¾Ä¨Ø€ÄÎBÆÄ¨Ø€„ÊÍ
+Gandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_1hz%arm64-v8a CtsSensorTestCases[instant](:ÆÄ¨Ø€ùüÙBÏÄ¨ØÀ±Ÿ‘
+Iandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_200hz%arm64-v8a CtsSensorTestCases[instant](:ÏÄ¨Ø€¶ÜB×Ä¨Ø€õ²
+Handroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_25hz%arm64-v8a CtsSensorTestCases[instant](:×Ä¨Ø€õ²BßÄ¨ØÀå¨
+Handroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_50hz%arm64-v8a CtsSensorTestCases[instant](:ßÄ¨Ø€êåBçÄ¨ØÀÚÛ$Œ
+Gandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_5hz%arm64-v8a CtsSensorTestCases[instant](:çÄ¨Ø€ß˜%BïÄ¨Ø€§é,–“
+Nandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_automotive%arm64-v8a CtsSensorTestCases[instant](:ïÄ¨ØÀ«¦-B÷Ä¨Ø€œœ9“
+Kandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_fastest%arm64-v8a CtsSensorTestCases[instant](:÷Ä¨ØÀ Ù9BÿÄ¨Ø€ÙŸM†ƒ
+>android.hardware.cts.SingleSensorTests#testAccelerometer_100hz%arm64-v8a CtsSensorTestCases[instant](:ÿÄ¨ØÀİÜMB‡Å¨ØÀÀ›X†ƒ
+=android.hardware.cts.SingleSensorTests#testAccelerometer_10hz%arm64-v8a CtsSensorTestCases[instant](:‡Å¨Ø€ÅØXBÅ¨ØÀÓ½‡„
+=android.hardware.cts.SingleSensorTests#testAccelerometer_15hz%arm64-v8a CtsSensorTestCases[instant](:Å¨ØÀÓ½B—Å¨ØÀƒ¡¾†ƒ
+<android.hardware.cts.SingleSensorTests#testAccelerometer_1hz%arm64-v8a CtsSensorTestCases[instant](:—Å¨Ø€ˆŞ¾BŸÅ¨Ø€¥¨®ˆ…
+>android.hardware.cts.SingleSensorTests#testAccelerometer_200hz%arm64-v8a CtsSensorTestCases[instant](:ŸÅ¨Ø€¥¨®B§Å¨Ø€µÉ½‡„
+=android.hardware.cts.SingleSensorTests#testAccelerometer_25hz%arm64-v8a CtsSensorTestCases[instant](:§Å¨ØÀ¹†¾B¯Å¨ØÀÇÔÚ‡„
+=android.hardware.cts.SingleSensorTests#testAccelerometer_50hz%arm64-v8a CtsSensorTestCases[instant](:¯Å¨Ø€Ì‘ÛB·Å¨ØÀë¼Ş†ƒ
+<android.hardware.cts.SingleSensorTests#testAccelerometer_5hz%arm64-v8a CtsSensorTestCases[instant](:·Å¨ØÀë¼ŞB¿Å¨ØÀö’ÌŠ
+Candroid.hardware.cts.SingleSensorTests#testAccelerometer_automotive%arm64-v8a CtsSensorTestCases[instant](:¿Å¨Ø€ûÏÌBÇÅ¨ØÀ†´Û‰†
+@android.hardware.cts.SingleSensorTests#testAccelerometer_fastest%arm64-v8a CtsSensorTestCases[instant](:ÇÅ¨Ø€‹ñÛBĞÅ¨ØÀî¢‹ˆ
+Candroid.hardware.cts.SingleSensorTests#testGameRotationVector_100hz%arm64-v8a CtsSensorTestCases[instant](:ĞÅ¨ØÀî¢BØÅ¨Ø€Œû)Š‡
+Bandroid.hardware.cts.SingleSensorTests#testGameRotationVector_10hz%arm64-v8a CtsSensorTestCases[instant](:ØÅ¨ØÀüğ5BàÅ¨Ø€öàBŠ‡
+Bandroid.hardware.cts.SingleSensorTests#testGameRotationVector_15hz%arm64-v8a CtsSensorTestCases[instant](:àÅ¨ØÀúCBèÅ¨Ø€Ç«K‰†
+Aandroid.hardware.cts.SingleSensorTests#testGameRotationVector_1hz%arm64-v8a CtsSensorTestCases[instant](:èÅ¨Ø€¼ŞWBğÅ¨ØÀÛ‰[‹ˆ
+Candroid.hardware.cts.SingleSensorTests#testGameRotationVector_200hz%arm64-v8a CtsSensorTestCases[instant](:ğÅ¨Ø€àÆ[BøÅ¨Ø€ùák‹ˆ
+Bandroid.hardware.cts.SingleSensorTests#testGameRotationVector_25hz%arm64-v8a CtsSensorTestCases[instant](:øÅ¨Ø€î”xB€Æ¨Ø€ÑÓ‚Œ‰
+Bandroid.hardware.cts.SingleSensorTests#testGameRotationVector_50hz%arm64-v8a CtsSensorTestCases[instant](:€Æ¨ØÀÕƒBˆÆ¨Ø€õ»†‹ˆ
+Aandroid.hardware.cts.SingleSensorTests#testGameRotationVector_5hz%arm64-v8a CtsSensorTestCases[instant](:ˆÆ¨Ø€êî’BÆ¨Ø€Ö§Œ
+Eandroid.hardware.cts.SingleSensorTests#testGameRotationVector_fastest%arm64-v8a CtsSensorTestCases[instant](:Æ¨ØÀÚäB˜Æ¨Ø€ËÚª–“
+Landroid.hardware.cts.SingleSensorTests#testGeomagneticRotationVector_fastest%arm64-v8a CtsSensorTestCases[instant](:˜Æ¨ØÀÏ—«B›Æ¨Ø€°ì§
+8android.hardware.cts.SingleSensorTests#testGravity_100hz%arm64-v8a CtsSensorTestCases[instant](:›Æ¨Ø€¥Ÿ´B£Æ¨Ø€£ÌÁ€~
+7android.hardware.cts.SingleSensorTests#testGravity_10hz%arm64-v8a CtsSensorTestCases[instant](:£Æ¨Ø€£ÌÁB«Æ¨ØÀ¹ıÃ€~
+7android.hardware.cts.SingleSensorTests#testGravity_15hz%arm64-v8a CtsSensorTestCases[instant](:«Æ¨Ø€¾ºÄB³Æ¨ØÀœ¼Î}
+6android.hardware.cts.SingleSensorTests#testGravity_1hz%arm64-v8a CtsSensorTestCases[instant](:³Æ¨Ø€¡ùÎB»Æ¨ØÀšéÛ
+8android.hardware.cts.SingleSensorTests#testGravity_200hz%arm64-v8a CtsSensorTestCases[instant](:»Æ¨Ø€Ÿ¦ÜBÃÆ¨ØÀ¡ê€~
+7android.hardware.cts.SingleSensorTests#testGravity_25hz%arm64-v8a CtsSensorTestCases[instant](:ÃÆ¨Ø€¦ÍêBËÆ¨ØÀ‰£€~
+7android.hardware.cts.SingleSensorTests#testGravity_50hz%arm64-v8a CtsSensorTestCases[instant](:ËÆ¨Ø€àBÓÆ¨Ø€Œ}
+6android.hardware.cts.SingleSensorTests#testGravity_5hz%arm64-v8a CtsSensorTestCases[instant](:ÓÆ¨ØÀÊBÛÆ¨Ø€“´¬„
+:android.hardware.cts.SingleSensorTests#testGravity_fastest%arm64-v8a CtsSensorTestCases[instant](:ÛÆ¨ØÀ—ñ¬BãÆ¨ØÀ•º›˜
+Qandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_100hz%arm64-v8a CtsSensorTestCases[instant](:ãÆ¨ØÀ•ºBëÆ¨ØÀŠÑÆš—
+Pandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_10hz%arm64-v8a CtsSensorTestCases[instant](:ëÆ¨Ø€ÇBóÆ¨ØÀ‘øÔš—
+Pandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_15hz%arm64-v8a CtsSensorTestCases[instant](:óÆ¨ØÀ‘øÔBûÆ¨Ø€‚îà™–
+Oandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_1hz%arm64-v8a CtsSensorTestCases[instant](:ûÆ¨ØÀ†«áBƒÇ¨Ø€—Á›˜
+Qandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_200hz%arm64-v8a CtsSensorTestCases[instant](:ƒÇ¨ØÀÿŒÍB‹Ç¨Ø€‚÷Ú™–
+Pandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_25hz%arm64-v8a CtsSensorTestCases[instant](:‹Ç¨ØÀ†´ÛB”Ç¨ØÀ÷œ˜•
+Pandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_50hz%arm64-v8a CtsSensorTestCases[instant](:”Ç¨ØÀ÷œBœÇ¨ØÀêü3˜•
+Oandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_5hz%arm64-v8a CtsSensorTestCases[instant](:œÇ¨Ø€ï¹4B¤Ç¨ØÀÚäš
+Sandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_fastest%arm64-v8a CtsSensorTestCases[instant](:¤Ç¨Ø€ß¡ŸB¬Ç¨Ø€İÎ¬Œ
+Eandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_100hz%arm64-v8a CtsSensorTestCases[instant](:¬Ç¨Ø€İÎ¬B´Ç¨Ø€‘Ø¿‹
+Dandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_10hz%arm64-v8a CtsSensorTestCases[instant](:´Ç¨Ø€‘Ø¿B¼Ç¨Ø€Ü©ğ‹
+Dandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_15hz%arm64-v8a CtsSensorTestCases[instant](:¼Ç¨Ø€‰ŒõBÄÇ¨ØÀ‚üŠ
+Candroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_1hz%arm64-v8a CtsSensorTestCases[instant](:ÄÇ¨ØÀ‚üBÌÇ¨Ø€Øƒ‹Œ
+Eandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_200hz%arm64-v8a CtsSensorTestCases[instant](:ÌÇ¨Ø€Øƒ‹BÔÇ¨Ø€Âé£‹
+Dandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_25hz%arm64-v8a CtsSensorTestCases[instant](:ÔÇ¨Ø€Âé£BÜÇ¨Ø€£Õ»‹
+Dandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_50hz%arm64-v8a CtsSensorTestCases[instant](:ÜÇ¨ØÀ§’¼BäÇ¨ØÀö‰ÒŠ
+Candroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_5hz%arm64-v8a CtsSensorTestCases[instant](:äÇ¨Ø€ûÆÒBìÇ¨Ø€¾Ì¸‘
+Gandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_fastest%arm64-v8a CtsSensorTestCases[instant](:ìÇ¨ØÀÂ‰¹BôÇ¨ØÀ¬ïÑ‹
+Fandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_100hz%arm64-v8a CtsSensorTestCases[instant](:ôÇ¨ØÀ¬ïÑB
+ıÇ¨Ø€‰zŒ‰
+Eandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_10hz%arm64-v8a CtsSensorTestCases[instant](:
+ıÇ¨Ø€‰zB…È¨ØÀóö4Š
+Eandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_15hz%arm64-v8a CtsSensorTestCases[instant](:…È¨ØÀóö4BÈ¨ØÀ§€HŒ‰
+Dandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_1hz%arm64-v8a CtsSensorTestCases[instant](:È¨Ø€¬½HB•È¨Ø€ÙŸM‹
+Fandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_200hz%arm64-v8a CtsSensorTestCases[instant](:•È¨ØÀİÜMBÈ¨ØÀµÎdŠ
+Eandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_25hz%arm64-v8a CtsSensorTestCases[instant](:È¨ØÀµÎdB¥È¨ØÀŸ´}‹
+Eandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_50hz%arm64-v8a CtsSensorTestCases[instant](:¥È¨ØÀŸ´}B­È¨Ø€«˜Œ‹
+Dandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_5hz%arm64-v8a CtsSensorTestCases[instant](:­È¨ØÀ¯ÕŒBµÈ¨Ø€îò’
+Handroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_fastest%arm64-v8a CtsSensorTestCases[instant](:µÈ¨ØÀòÚòB½È¨Ø€™­„„
+:android.hardware.cts.SingleSensorTests#testGyroscope_100hz%arm64-v8a CtsSensorTestCases[instant](:½È¨ØÀê„BÅÈ¨ØÀìášƒ€
+9android.hardware.cts.SingleSensorTests#testGyroscope_10hz%arm64-v8a CtsSensorTestCases[instant](:ÅÈ¨Ø€ñ›BÍÈ¨ØÀÀ­Ìƒ€
+9android.hardware.cts.SingleSensorTests#testGyroscope_15hz%arm64-v8a CtsSensorTestCases[instant](:ÍÈ¨Ø€±£ØBÕÈ¨Ø€õÍú€~
+8android.hardware.cts.SingleSensorTests#testGyroscope_1hz%arm64-v8a CtsSensorTestCases[instant](:ÕÈ¨Ø€õÍúBŞÈ¨ØÀº™
+:android.hardware.cts.SingleSensorTests#testGyroscope_200hz%arm64-v8a CtsSensorTestCases[instant](:ŞÈ¨Ø€¿ÖBæÈ¨ØÀ›…€~
+9android.hardware.cts.SingleSensorTests#testGyroscope_25hz%arm64-v8a CtsSensorTestCases[instant](:æÈ¨Ø€ ÂBîÈ¨ØÀØˆ2€~
+9android.hardware.cts.SingleSensorTests#testGyroscope_50hz%arm64-v8a CtsSensorTestCases[instant](:îÈ¨ØÀÍ»>BöÈ¨Ø€Òø>€~
+8android.hardware.cts.SingleSensorTests#testGyroscope_5hz%arm64-v8a CtsSensorTestCases[instant](:öÈ¨ØÀÖµ?BşÈ¨ØÀ½£©†ƒ
+<android.hardware.cts.SingleSensorTests#testGyroscope_fastest%arm64-v8a CtsSensorTestCases[instant](:şÈ¨Ø€Âà©B†É¨Ø€“«²}
+6android.hardware.cts.SingleSensorTests#testHeading_1hz%arm64-v8a CtsSensorTestCases[instant](:†É¨ØÀ—è²B‰É¨Ø€äõº‡„
+=android.hardware.cts.SingleSensorTests#testHeading_automotive%arm64-v8a CtsSensorTestCases[instant](:‰É¨ØÀè²»BŒÉ¨Ø€É‡¸Š
+Candroid.hardware.cts.SingleSensorTests#testLinearAcceleration_100hz%arm64-v8a CtsSensorTestCases[instant](:ŒÉ¨Ø€É‡¸B”É¨ØÀøÓÊŒ‰
+Bandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_10hz%arm64-v8a CtsSensorTestCases[instant](:”É¨Ø€ıËBœÉ¨ØÀÿúØŒ‰
+Bandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_15hz%arm64-v8a CtsSensorTestCases[instant](:œÉ¨Ø€„¸ÙB¤É¨Ø€ãĞş‹ˆ
+Aandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_1hz%arm64-v8a CtsSensorTestCases[instant](:¤É¨ØÀçÿB¬É¨Ø€Æ‰Š
+Candroid.hardware.cts.SingleSensorTests#testLinearAcceleration_200hz%arm64-v8a CtsSensorTestCases[instant](:¬É¨ØÀÊÌ‰B´É¨Ø€Ä¼–Œ‰
+Bandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_25hz%arm64-v8a CtsSensorTestCases[instant](:´É¨Ø€¹ï¢B¼É¨ØÀŒ¤¹Œ‰
+Bandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_50hz%arm64-v8a CtsSensorTestCases[instant](:¼É¨Ø€‘á¹BÄÉ¨Ø€„ÁÓ‹ˆ
+Aandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_5hz%arm64-v8a CtsSensorTestCases[instant](:ÄÉ¨ØÀˆşÓBÌÉ¨Ø€˜‘Â”‘
+Jandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_100hz%arm64-v8a CtsSensorTestCases[instant](:ÌÉ¨ØÀœÎÂBÏÉ¨ØÀ“ÔÁ“
+Iandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_10hz%arm64-v8a CtsSensorTestCases[instant](:ÏÉ¨ØÀ“ÔÁBÒÉ¨Ø€ı¢¿“
+Iandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_15hz%arm64-v8a CtsSensorTestCases[instant](:ÒÉ¨Ø€ı¢¿BÕÉ¨ØÀ®ÂÄ’
+Handroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_1hz%arm64-v8a CtsSensorTestCases[instant](:ÕÉ¨Ø€³ÿÄBØÉ¨Ø€àáÉ”‘
+Jandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_200hz%arm64-v8a CtsSensorTestCases[instant](:ØÉ¨ØÀäÊBÛÉ¨Ø€Ÿ¸Ğ“
+Iandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_25hz%arm64-v8a CtsSensorTestCases[instant](:ÛÉ¨Ø€Ÿ¸ĞBŞÉ¨Ø€ûÏÌ“
+Iandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_50hz%arm64-v8a CtsSensorTestCases[instant](:ŞÉ¨Ø€ûÏÌBáÉ¨Ø€Õ”Ö’
+Handroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_5hz%arm64-v8a CtsSensorTestCases[instant](:áÉ¨Ø€Õ”ÖBäÉ¨Ø€¨²Ñ”‘
+Landroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_fastest%arm64-v8a CtsSensorTestCases[instant](:
+åÉ¨ØÀ„=BçÉ¨Ø€ğ‚Ù‡„
+>android.hardware.cts.SingleSensorTests#testMagneticField_100hz%arm64-v8a CtsSensorTestCases[instant](:çÉ¨ØÀô¿ÙBëÉ¨ØÀŸ«…‚
+=android.hardware.cts.SingleSensorTests#testMagneticField_10hz%arm64-v8a CtsSensorTestCases[instant](:ëÉ¨ØÀŸ«BîÉ¨Ø€ÑÊ…‚
+=android.hardware.cts.SingleSensorTests#testMagneticField_15hz%arm64-v8a CtsSensorTestCases[instant](:îÉ¨ØÀÕ‡	BñÉ¨Ø€¤è„
+<android.hardware.cts.SingleSensorTests#testMagneticField_1hz%arm64-v8a CtsSensorTestCases[instant](:ñÉ¨Ø€™›BôÉ¨ØÀğõ†ƒ
+>android.hardware.cts.SingleSensorTests#testMagneticField_200hz%arm64-v8a CtsSensorTestCases[instant](:ôÉ¨Ø€õ²B÷É¨Ø€ã¾
+…‚
+=android.hardware.cts.SingleSensorTests#testMagneticField_25hz%arm64-v8a CtsSensorTestCases[instant](:÷É¨ØÀçû
+BúÉ¨ØÀ¯Ì…‚
+=android.hardware.cts.SingleSensorTests#testMagneticField_50hz%arm64-v8a CtsSensorTestCases[instant](:úÉ¨Ø€´‰BıÉ¨Ø€¡„
+<android.hardware.cts.SingleSensorTests#testMagneticField_5hz%arm64-v8a CtsSensorTestCases[instant](:ıÉ¨Ø€…ÔB€Ê¨ØÀÜ®ˆ…
+@android.hardware.cts.SingleSensorTests#testMagneticField_fastest%arm64-v8a CtsSensorTestCases[instant](:€Ê¨ØÀÜ®BƒÊ¨Ø€Øñ„
+<android.hardware.cts.SingleSensorTests#testOrientation_100hz%arm64-v8a CtsSensorTestCases[instant](:ƒÊ¨Ø€ØñB†Ê¨ØÀÈç"ƒ€
+;android.hardware.cts.SingleSensorTests#testOrientation_10hz%arm64-v8a CtsSensorTestCases[instant](:†Ê¨Ø€Í¤#B‰Ê¨ØÀ¶ó ƒ€
+;android.hardware.cts.SingleSensorTests#testOrientation_15hz%arm64-v8a CtsSensorTestCases[instant](:‰Ê¨Ø€»°!BŒÊ¨Ø€©¼
+:android.hardware.cts.SingleSensorTests#testOrientation_1hz%arm64-v8a CtsSensorTestCases[instant](:ŒÊ¨Ø€ï+BÊ¨Ø€Œû)„
+<android.hardware.cts.SingleSensorTests#testOrientation_200hz%arm64-v8a CtsSensorTestCases[instant](:Ê¨Ø€Œû)B’Ê¨ØÀõÉ'ƒ€
+;android.hardware.cts.SingleSensorTests#testOrientation_25hz%arm64-v8a CtsSensorTestCases[instant](:’Ê¨Ø€ú†(B•Ê¨ØÀÏ1ƒ€
+;android.hardware.cts.SingleSensorTests#testOrientation_50hz%arm64-v8a CtsSensorTestCases[instant](:•Ê¨ØÀÏ1B˜Ê¨ØÀ´ .
+:android.hardware.cts.SingleSensorTests#testOrientation_5hz%arm64-v8a CtsSensorTestCases[instant](:˜Ê¨Ø€¹İ.B›Ê¨Ø€“¢8†ƒ
+>android.hardware.cts.SingleSensorTests#testOrientation_fastest%arm64-v8a CtsSensorTestCases[instant](:›Ê¨ØÀ—ß8BÊ¨ØÀüğ5€~
+9android.hardware.cts.SingleSensorTests#testPressure_100hz%arm64-v8a CtsSensorTestCases[instant](:Ê¨Ø€®6B¡Ê¨ØÀß¯@}
+8android.hardware.cts.SingleSensorTests#testPressure_10hz%arm64-v8a CtsSensorTestCases[instant](:¡Ê¨ØÀß¯@B¤Ê¨Ø€À„=}
+8android.hardware.cts.SingleSensorTests#testPressure_15hz%arm64-v8a CtsSensorTestCases[instant](:¤Ê¨Ø€À„=B§Ê¨Ø€£ÃG~|
+7android.hardware.cts.SingleSensorTests#testPressure_1hz%arm64-v8a CtsSensorTestCases[instant](:§Ê¨Ø€£ÃGBªÊ¨ØÀŒ’E€~
+9android.hardware.cts.SingleSensorTests#testPressure_200hz%arm64-v8a CtsSensorTestCases[instant](:ªÊ¨Ø€‘ÏEB­Ê¨Ø€â™N}
+8android.hardware.cts.SingleSensorTests#testPressure_25hz%arm64-v8a CtsSensorTestCases[instant](:­Ê¨Ø€üRB°Ê¨ØÀïĞO}
+8android.hardware.cts.SingleSensorTests#testPressure_50hz%arm64-v8a CtsSensorTestCases[instant](:°Ê¨Ø€ôPB³Ê¨Ø€ÙŸM~|
+7android.hardware.cts.SingleSensorTests#testPressure_5hz%arm64-v8a CtsSensorTestCases[instant](:³Ê¨Ø€ÎÒYB¶Ê¨ØÀ®§Vƒ€
+;android.hardware.cts.SingleSensorTests#testPressure_fastest%arm64-v8a CtsSensorTestCases[instant](:¶Ê¨ØÀ®§VB¹Ê¨ØÀ“¹S‡„
+?android.hardware.cts.SingleSensorTests#testRotationVector_100hz%arm64-v8a CtsSensorTestCases[instant](:¹Ê¨Ø€„¯_B¼Ê¨Ø€éÀ\†ƒ
+>android.hardware.cts.SingleSensorTests#testRotationVector_10hz%arm64-v8a CtsSensorTestCases[instant](:¼Ê¨Ø€éÀ\B¿Ê¨Ø€Ÿb†ƒ
+>android.hardware.cts.SingleSensorTests#testRotationVector_15hz%arm64-v8a CtsSensorTestCases[instant](:¿Ê¨Ø€ŸbBÂÊ¨Ø€„¯_…‚
+=android.hardware.cts.SingleSensorTests#testRotationVector_1hz%arm64-v8a CtsSensorTestCases[instant](:ÂÊ¨Ø€„¯_BÅÊ¨ØÀâ°i‡„
+?android.hardware.cts.SingleSensorTests#testRotationVector_200hz%arm64-v8a CtsSensorTestCases[instant](:ÅÊ¨ØÀâ°iBÈÊ¨Ø€Õùg†ƒ
+>android.hardware.cts.SingleSensorTests#testRotationVector_25hz%arm64-v8a CtsSensorTestCases[instant](:ÈÊ¨ØÀÙ¶hBËÊ¨Ø€Ìÿf†ƒ
+>android.hardware.cts.SingleSensorTests#testRotationVector_50hz%arm64-v8a CtsSensorTestCases[instant](:ËÊ¨Ø€Á²sBÎÊ¨ØÀ¡‡p…‚
+=android.hardware.cts.SingleSensorTests#testRotationVector_5hz%arm64-v8a CtsSensorTestCases[instant](:ÎÊ¨ØÀ¡‡pBÑÊ¨ØÀ“n‰†
+Aandroid.hardware.cts.SingleSensorTests#testRotationVector_fastest%arm64-v8a CtsSensorTestCases[instant](:ÑÊ¨ØÀ„ÆzBÔÊ¨ØÀé×wƒ€
+;android.hardware.cts.SingleSensorTests#testSensorProperties%arm64-v8a CtsSensorTestCases[instant](:ÔÊ¨Ø€î”xBÔÊ¨Ø€î”x‰†
+Aandroid.hardware.cts.helpers.SensorCtsHelperTest#testGetFrequency%arm64-v8a CtsSensorTestCases[instant](:ÔÊ¨Ø€î”xBÔÊ¨Ø€î”x†ƒ
+>android.hardware.cts.helpers.SensorCtsHelperTest#testGetPeriod%arm64-v8a CtsSensorTestCases[instant](:ÔÊ¨Ø€î”xBÔÊ¨ØÀòÑx
+8android.hardware.cts.helpers.SensorStatsTest#testFlatten%arm64-v8a CtsSensorTestCases[instant](:ÔÊ¨Ø€ãÇ„BÔÊ¨Ø€ãÇ„¤¡
+Zandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testDelaySensorOperation%arm64-v8a CtsSensorTestCases[instant](:ÔÊ¨Ø€ãÇ„BÔÊ¨ØÀ…†¥£ 
+Yandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testFakeSensorOperation%arm64-v8a CtsSensorTestCases[instant](:ÔÊ¨ØÀ…†¥BÔÊ¨ØÀĞ×Õ§¤
+]android.hardware.cts.helpers.sensoroperations.SensorOperationTest#testParallelSensorOperation%arm64-v8a CtsSensorTestCases[instant](:ÔÊ¨ØÀĞ×ÕBÕÊ¨Ø€‰Œõ¬©
+bandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testParallelSensorOperation_fail%arm64-v8a CtsSensorTestCases[instant](:ÕÊ¨Ø€‰ŒõBÕÊ¨Ø€µÉ½¯¬
+eandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testParallelSensorOperation_timeout%arm64-v8a CtsSensorTestCases[instant](:ÕÊ¨Ø€µÉ½BÖÊ¨Ø€ÅêÌ¨¥
+^android.hardware.cts.helpers.sensoroperations.SensorOperationTest#testRepeatingSensorOperation%arm64-v8a CtsSensorTestCases[instant](:ÖÊ¨ØÀÉ§ÍB×Ê¨ØÀä•Ğ­ª
+candroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testRepeatingSensorOperation_fail%arm64-v8a CtsSensorTestCases[instant](:×Ê¨ØÀä•ĞB×Ê¨ØÀä•Ğ©¦
+_android.hardware.cts.helpers.sensoroperations.SensorOperationTest#testSequentialSensorOperation%arm64-v8a CtsSensorTestCases[instant](:×Ê¨ØÀä•ĞBØÊ¨Ø€„ÁÓ®«
+dandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testSequentialSensorOperation_fail%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨ØÀˆşÓBØÊ¨Ø€ùóßŸœ
+Uandroid.hardware.cts.helpers.sensorverification.EventBasicVerificationTest#testVerify%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨ØÀı°àBØÊ¨ØÀı°à¥¢
+[android.hardware.cts.helpers.sensorverification.EventGapVerificationTest#testVerify_correct%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨ØÀı°àBØÊ¨ØÀı°à¤¡
+Zandroid.hardware.cts.helpers.sensorverification.EventGapVerificationTest#testVerify_jitter%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨ØÀı°àBØÊ¨ØÀı°à¬©
+bandroid.hardware.cts.helpers.sensorverification.EventGapVerificationTest#testVerify_missing_events%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨ØÀı°àBØÊ¨Ø€‚îà§¤
+]android.hardware.cts.helpers.sensorverification.EventGapVerificationTest#testVerify_no_events%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨Ø€‚îàBØÊ¨Ø€‚îà®«
+dandroid.hardware.cts.helpers.sensorverification.EventOrderingVerificationTest#testMultipleOutOfOrder%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨ØÀòãìBØÊ¨Ø€÷ í¤¡
+Zandroid.hardware.cts.helpers.sensorverification.EventOrderingVerificationTest#testNoEvents%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨Ø€÷ íBØÊ¨Ø€÷ í¯¬
+eandroid.hardware.cts.helpers.sensorverification.EventOrderingVerificationTest#testSequentialTimestamp%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨Ø€÷ íBØÊ¨Ø€÷ í¬©
+bandroid.hardware.cts.helpers.sensorverification.EventOrderingVerificationTest#testSingleOutofOrder%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨Ø€÷ íBØÊ¨Ø€÷ í¦£
+\android.hardware.cts.helpers.sensorverification.FrequencyVerificationTest#testVerifification%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨ØÀûİíBØÊ¨ØÀûİí¡
+Wandroid.hardware.cts.helpers.sensorverification.InitialValueVerificationTest#testVerify%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨ØÀûİíBØÊ¨Ø€ìÓù£ 
+Yandroid.hardware.cts.helpers.sensorverification.JitterVerificationTest#testCalculateDelta%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨ØÀğúBØÊ¨ØÀğú›˜
+Qandroid.hardware.cts.helpers.sensorverification.JitterVerificationTest#testVerify%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨ØÀğúBØÊ¨ØÀğú›
+Tandroid.hardware.cts.helpers.sensorverification.MagnitudeVerificationTest#testVerify%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨ØÀğúBØÊ¨ØÀğú£ 
+Yandroid.hardware.cts.helpers.sensorverification.MeanLargerThanVerificationTest#testVerify%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨ØÀğúBØÊ¨ØÀğú™–
+Oandroid.hardware.cts.helpers.sensorverification.MeanVerificationTest#testVerify%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨Ø€õÍúBØÊ¨Ø€õÍú¨¥
+^android.hardware.cts.helpers.sensorverification.OffsetVerificationTest#testMultipleEventVerify%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨ØÀåÃ†BØÊ¨ØÀåÃ†¦£
+\android.hardware.cts.helpers.sensorverification.OffsetVerificationTest#testSingleEventVerify%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨Ø€ê€‡BØÊ¨Ø€ê€‡¦£
+\android.hardware.cts.helpers.sensorverification.StandardDeviationVerificationTest#testVerify%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨Ø€ê€‡BØÊ¨Ø€ê€‡®«
+dandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_fail%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨Ø€ê€‡BØÊ¨Ø€ê€‡µ²
+kandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_jitter_fail%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨Ø€ê€‡BØÊ¨Ø€ê€‡µ²
+kandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_jitter_pass%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨ØÀî½‡BØÊ¨ØÀî½‡½º
+sandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_missing_events_fail%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨Ø€ß³“BØÊ¨Ø€ß³“½º
+sandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_missing_events_pass%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨ØÀãğ“BØÊ¨ØÀãğ“¸µ
+nandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_no_events_fail%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨ØÀãğ“BØÊ¨ØÀãğ“®«
+dandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_pass%arm64-v8a CtsSensorTestCases[instant](:ØÊ¨ØÀãğ“BØÊ¨ØÀãğ“ ¬(:š´¨ØÀ÷œBØÊ¨Ø€ª…ÄR 
 	PREP_TIME
-‰millisecondsR"
+‘millisecondsR"
 	TEST_TIME
-ÛÇ¯millisecondsR"
+­Û¯millisecondsR"
 run-isolated
 
 FULLY_ISOLATEDR
@@ -445,12 +446,12 @@ dandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificatio
 
 ¬intR$
 TEARDOWN_TIME
-¢milliseconds(:³ºÈËÀ¿ÿ•B³ºÈËÀÑó—Zï
-,type.googleapis.com/tradefed.invoker.Context¾ì
-DEFAULT_DEVICEÙ
+”milliseconds(:Şß¨Ø€À„=BŞß¨ØÀÖµ?Zì
+,type.googleapis.com/tradefed.invoker.Context»é
+DEFAULT_DEVICEÖ
 	eng.coder"
 SUITE_BUILD	eng.coder"
-START_TIME_MS1769080557730"Y
+START_TIME_MS1795823977807"Y
 system_img_infoFRaspberry/bosch_hal_aidl/rpi4:15/BP1A.250505.005/3:userdebug/test-keys"1
 *192.168.0.12:5555-battery-initial -> setup100"#
 cts:build_manufacturer	Raspberry"
@@ -461,7 +462,7 @@ dandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificatio
 cts:build_tags	test-keys""
 cts:build_version_incremental3"
 cts:build_brand	Raspberry"¶
-ROOT_DIR©/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/MEMS-Android-HAL-CTS_development/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts"_
+ROOT_DIR©/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL-CTS_PR-81/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts"_
 cts:build_fingerprintFRaspberry/bosch_hal_aidl/rpi4:15/BP1A.250505.005/3:userdebug/test-keys"
 SUITE_VERSION15_r1"
 
@@ -476,12 +477,12 @@ SUITE_PLANcts".
 cts:build_bootimage_fingerprint "°
 DYNAMIC_CONFIG_OVERRIDE_URLhttps://androidpartner.googleapis.com/v1/dynamicconfig/suites/CTS/modules/{module}/version/{version}?key=AIzaSyAbwX5JRlmsLeygY2WWihpIJPXFLueOQ3U"!
 
-RESULT_DIR2026.01.22_11.15.57"
+RESULT_DIR2026.11.27_23.59.37"
 cts:build_version_sdk35"$
 cts:build_serial1000000023072340".
  cts:build_version_security_patch
 2025-05-05"
-device_kernel_infoiLinux localhost 6.6.116-v8-g06e9d6ca8fe9-dirty #1 SMP PREEMPT Wed Dec 17 09:53:32 UTC 2025 aarch64 Toybox"
+device_kernel_infoiLinux localhost 6.6.116-v8-g06e9d6ca8fe9-dirty #1 SMP PREEMPT Wed Nov 25 15:43:22 UTC 2026 aarch64 Toybox"
 cts:build_abi	arm64-v8a"
 cts:build_abis_64	arm64-v8a"
 
@@ -494,462 +495,467 @@ SUITE_NAMECTS"f
 cts:build_version_release15"
 cts:build_abi2 *Ò
 testsdirÅ
-0¿/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/MEMS-Android-HAL-CTS_development/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/testcases*b
-cts15060585565930305354.dynamic?
-DYNAMIC_CONFIG_FILE:cts$/tmp/cts15060585565930305354.dynamic*C
-device_info_dir0
-v1*/tmp/device-info-files150858840506889846122*com.android.tradefed.build.DeviceBuildInfo
+0¿/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL-CTS_PR-81/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/testcases*`
+cts5771495726874825655.dynamic>
+DYNAMIC_CONFIG_FILE:cts#/tmp/cts5771495726874825655.dynamic*B
+device_info_dir/
+v1)/tmp/device-info-files76271167300605255972*com.android.tradefed.build.DeviceBuildInfo
 
 module-abi	arm64-v8a!
 module-nameCtsSensorTestCases
 module-paraminstant2
 	module-id%arm64-v8a CtsSensorTestCases[instant]!
 module-isolatedFULLY_ISOLATED"
-MODULE_START_TIME1769080720079 
-MODULE_END_TIME1769083612999"Ú
+MODULE_START_TIME1795824139325 
+MODULE_END_TIME1795827034910"Ú
 cts
 	componentlocationl
 	parameterinstant_app	multi_abisecondary_user#secondary_user_on_secondary_displayrun_on_sdk_sandbox
 active-parameterinstantæ
-module-dir-pathÒ/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/MEMS-Android-HAL-CTS_development/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/testcases/CtsSensorTestCases
+module-dir-pathÒ/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL-CTS_PR-81/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/testcases/CtsSensorTestCases
 prioritize-host-configfalse 2CtsSensorTestCases:
-	arm64-v8a64àçÜç
-arm64-v8a CtsSensorTestCases$4d05b320-d7a5-4a40-898c-dcb8b1fce2c7æÍâÍ
+	arm64-v8a64¸æ´æ
+arm64-v8a CtsSensorTestCases$2d142aea-d847-43ba-bf96-45f703a07275ÃÌ¿Ì
 arm64-v8a CtsSensorTestCasesarm64-v8a CtsSensorTestCases‡„
-Fandroid.hardware.cts.SensorAdditionalInfoTest#testSensorAdditionalInfoarm64-v8a CtsSensorTestCases(:ë¥ÈË€‚÷ÚBò¥ÈË€õÍúˆ…
-Gandroid.hardware.cts.SensorBatchingFifoTest#testAccelerometerFifoLengtharm64-v8a CtsSensorTestCases(:ò¥ÈË€ê€‡Bô¥ÈË€‰•ïŠ
-Landroid.hardware.cts.SensorBatchingFifoTest#testGameRotationVectorFifoLengtharm64-v8a CtsSensorTestCases(:ô¥ÈË€‰•ïBô¥ÈË€‰•ïƒ€
-Bandroid.hardware.cts.SensorBatchingFifoTest#testPressureFifoLengtharm64-v8a CtsSensorTestCases(:ô¥ÈË€‰•ïBô¥ÈË€‰•ïŒ‰
-Kandroid.hardware.cts.SensorBatchingFifoTest#testUncalMagnetometerFifoLengtharm64-v8a CtsSensorTestCases(:ô¥ÈË€‰•ïBô¥ÈË€‰•ï}{
->android.hardware.cts.SensorBatchingTests#testAccelUncalibratedarm64-v8a CtsSensorTestCases(:ô¥ÈË€‰•ïBƒ¦ÈËÀ¦ÒŒ‰
-Landroid.hardware.cts.SensorBatchingTests#testAccelUncalibrated_50hz_batchingarm64-v8a CtsSensorTestCases(:…¦ÈËÀ‰£B“¦ÈËÀ»Ç<‰†
-Iandroid.hardware.cts.SensorBatchingTests#testAccelUncalibrated_50hz_flusharm64-v8a CtsSensorTestCases(:“¦ÈË€À„=B›¦ÈËÀ§‰ÂŠ
-Landroid.hardware.cts.SensorBatchingTests#testAccelUncalibrated_fastest_flusharm64-v8a CtsSensorTestCases(:›¦ÈË€¬ÆÂB£¦ÈË€ÀŸ«‘
-Qandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibratedarm64-v8a CtsSensorTestCases(:£¦ÈË€ÀŸ«B´¦ÈË€ˆÕD›
-_android.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibrated_50hz_batchingarm64-v8a CtsSensorTestCases(:´¦ÈË€ˆÕDBÄ¦ÈËÀ³ûqœ™
-\android.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibrated_50hz_flusharm64-v8a CtsSensorTestCases(:Ä¦ÈË€¸¸rBÌ¦ÈËÀ´©¨£ 
-bandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibrated_fastest_batchingarm64-v8a CtsSensorTestCases(:Ì¦ÈËÀ´©¨BÜ¦ÈËÀóˆ© 
-_android.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibrated_fastest_flusharm64-v8a CtsSensorTestCases(:Ü¦ÈËÀóˆ©Bä¦ÈË€³öÊ”‘
-Sandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxes_50hz_batchingarm64-v8a CtsSensorTestCases(:ä¦ÈËÀ·³ËBô¦ÈËÀåÃ†‘
-Pandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxes_50hz_flusharm64-v8a CtsSensorTestCases(:ô¦ÈË€ê€‡Bü¦ÈËÀñ¾°–“
-Vandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxes_fastest_batchingarm64-v8a CtsSensorTestCases(:ü¦ÈË€ÿõ±B§ÈË€Ğ¥L’
-Sandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxes_fastest_flusharm64-v8a CtsSensorTestCases(:§ÈË€Ğ¥LB•§ÈËÀâ°i–“
-Wandroid.hardware.cts.SensorBatchingTests#testAccelerometerUncalibrated_fastest_batchingarm64-v8a CtsSensorTestCases(:•§ÈË€çíiB¥§ÈËÀ±¨ˆ…
-Handroid.hardware.cts.SensorBatchingTests#testAccelerometer_50hz_batchingarm64-v8a CtsSensorTestCases(:¥§ÈË€¶åBµ§ÈËÀØ‘¬†ƒ
-Eandroid.hardware.cts.SensorBatchingTests#testAccelerometer_50hz_flusharm64-v8a CtsSensorTestCases(:µ§ÈË€İÎ¬B½§ÈË€ú˜œŒ‰
-Kandroid.hardware.cts.SensorBatchingTests#testAccelerometer_fastest_batchingarm64-v8a CtsSensorTestCases(:½§ÈËÀşÕœBÍ§ÈË€î¦ì‰†
-Handroid.hardware.cts.SensorBatchingTests#testAccelerometer_fastest_flusharm64-v8a CtsSensorTestCases(:Í§ÈËÀòãìBÖ§ÈË€ãÇ„‹
-Mandroid.hardware.cts.SensorBatchingTests#testGameRotationVector_50hz_batchingarm64-v8a CtsSensorTestCases(:Ö§ÈËÀç„…Bæ§ÈË€ÔÔ«‹ˆ
-Jandroid.hardware.cts.SensorBatchingTests#testGameRotationVector_50hz_flusharm64-v8a CtsSensorTestCases(:æ§ÈËÀØ‘¬Bî§ÈË€£ÌÁ‘
-Pandroid.hardware.cts.SensorBatchingTests#testGameRotationVector_fastest_batchingarm64-v8a CtsSensorTestCases(:î§ÈË€£ÌÁBş§ÈË€Èâû‹
-Mandroid.hardware.cts.SensorBatchingTests#testGameRotationVector_fastest_flusharm64-v8a CtsSensorTestCases(:ş§ÈË€ÈâûB†¨ÈËÀÈù–•’
-Tandroid.hardware.cts.SensorBatchingTests#testGeomagneticRotationVector_50hz_batchingarm64-v8a CtsSensorTestCases(:†¨ÈËÀÈù–B†¨ÈË€Í¶—’
-Qandroid.hardware.cts.SensorBatchingTests#testGeomagneticRotationVector_50hz_flusharm64-v8a CtsSensorTestCases(:†¨ÈË€Í¶—B†¨ÈË€Í¶—˜•
-Wandroid.hardware.cts.SensorBatchingTests#testGeomagneticRotationVector_fastest_batchingarm64-v8a CtsSensorTestCases(:†¨ÈË€Í¶—B†¨ÈË€Í¶—•’
-Tandroid.hardware.cts.SensorBatchingTests#testGeomagneticRotationVector_fastest_flusharm64-v8a CtsSensorTestCases(:†¨ÈË€Í¶—B†¨ÈË€Í¶—ƒ€
-Bandroid.hardware.cts.SensorBatchingTests#testGravity_50hz_batchingarm64-v8a CtsSensorTestCases(:†¨ÈË€Âé£B–¨ÈË€À–±}
-?android.hardware.cts.SensorBatchingTests#testGravity_50hz_flusharm64-v8a CtsSensorTestCases(:–¨ÈË€À–±B¨ÈËÀó‘£…‚
-Eandroid.hardware.cts.SensorBatchingTests#testGravity_fastest_batchingarm64-v8a CtsSensorTestCases(:¨ÈË€øÎ£B¯¨ÈË€Î
-Bandroid.hardware.cts.SensorBatchingTests#testGravity_fastest_flusharm64-v8a CtsSensorTestCases(:¯¨ÈËÀ’‹B·¨ÈË€©Î“œ™
-[android.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxesUncalibrated_50hz_batchingarm64-v8a CtsSensorTestCases(:·¨ÈË€ BÇ¨ÈËÀİîÁ™–
-Xandroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxesUncalibrated_50hz_flusharm64-v8a CtsSensorTestCases(:Ç¨ÈËÀİîÁBÏ¨ÈËÀë¼ŞŸœ
-^android.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxesUncalibrated_fastest_batchingarm64-v8a CtsSensorTestCases(:Ï¨ÈËÀë¼ŞBß¨ÈËÀÁÛ‚›˜
-[android.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxesUncalibrated_fastest_flusharm64-v8a CtsSensorTestCases(:ß¨ÈËÀÁÛ‚Bè¨ÈË€êå‹
-Oandroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxes_50hz_batchingarm64-v8a CtsSensorTestCases(:è¨ÈËÀî¢Bø¨ÈË€–£aŒ‰
-Landroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxes_50hz_flusharm64-v8a CtsSensorTestCases(:ø¨ÈË€–£aB€©ÈË€ñ•¡“
-Randroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxes_fastest_batchingarm64-v8a CtsSensorTestCases(:€©ÈËÀõÒ¡B©ÈËÀ‘ïÚ
-Oandroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxes_fastest_flusharm64-v8a CtsSensorTestCases(:©ÈËÀ‘ïÚB˜©ÈË€¦Íê‘
-Pandroid.hardware.cts.SensorBatchingTests#testGyroscopeUncalibrated_50hz_batchingarm64-v8a CtsSensorTestCases(:˜©ÈË€¦ÍêB¨©ÈËÀÈù–‹
-Mandroid.hardware.cts.SensorBatchingTests#testGyroscopeUncalibrated_50hz_flusharm64-v8a CtsSensorTestCases(:¨©ÈË€Í¶—B°©ÈË€óú‡”‘
-Sandroid.hardware.cts.SensorBatchingTests#testGyroscopeUncalibrated_fastest_batchingarm64-v8a CtsSensorTestCases(:°©ÈËÀ÷·ˆBÀ©ÈË€šä´‘
-Pandroid.hardware.cts.SensorBatchingTests#testGyroscopeUncalibrated_fastest_flusharm64-v8a CtsSensorTestCases(:À©ÈËÀ¡µBÉ©ÈË€Øú…‚
-Dandroid.hardware.cts.SensorBatchingTests#testGyroscope_50hz_batchingarm64-v8a CtsSensorTestCases(:É©ÈË€ØúBÙ©ÈË€šÒÀ
-Aandroid.hardware.cts.SensorBatchingTests#testGyroscope_50hz_flusharm64-v8a CtsSensorTestCases(:Ù©ÈËÀÁBá©ÈË€³öÊˆ…
-Gandroid.hardware.cts.SensorBatchingTests#testGyroscope_fastest_batchingarm64-v8a CtsSensorTestCases(:á©ÈË€³öÊBñ©ÈËÀÙÑÖ„
-Dandroid.hardware.cts.SensorBatchingTests#testGyroscope_fastest_flusharm64-v8a CtsSensorTestCases(:ò©ÈËÀº™Bú©ÈËÀö€Ø‹
-Mandroid.hardware.cts.SensorBatchingTests#testLinearAcceleration_50hz_batchingarm64-v8a CtsSensorTestCases(:ú©ÈËÀö€ØBŠªÈË€ş¾‹ˆ
-Jandroid.hardware.cts.SensorBatchingTests#testLinearAcceleration_50hz_flusharm64-v8a CtsSensorTestCases(:ŠªÈË€ş¾B’ªÈËÀ’¦‹‘
-Pandroid.hardware.cts.SensorBatchingTests#testLinearAcceleration_fastest_batchingarm64-v8a CtsSensorTestCases(:’ªÈË€—ã‹B¢ªÈË€³ÿÄ‹
-Mandroid.hardware.cts.SensorBatchingTests#testLinearAcceleration_fastest_flusharm64-v8a CtsSensorTestCases(:¢ªÈËÀ·¼ÅB«ªÈËÀ¬İİ•’
-Tandroid.hardware.cts.SensorBatchingTests#testMagneticFieldUncalibrated_50hz_batchingarm64-v8a CtsSensorTestCases(:«ªÈËÀ¡êB«ªÈËÀ¡ê’
-Qandroid.hardware.cts.SensorBatchingTests#testMagneticFieldUncalibrated_50hz_flusharm64-v8a CtsSensorTestCases(:«ªÈËÀ¡êB«ªÈË€¦Íê˜•
-Wandroid.hardware.cts.SensorBatchingTests#testMagneticFieldUncalibrated_fastest_batchingarm64-v8a CtsSensorTestCases(:«ªÈË€¦ÍêB«ªÈË€¦Íê•’
-Tandroid.hardware.cts.SensorBatchingTests#testMagneticFieldUncalibrated_fastest_flusharm64-v8a CtsSensorTestCases(:«ªÈË€¦ÍêB«ªÈË€¦Íê‰†
-Handroid.hardware.cts.SensorBatchingTests#testMagneticField_50hz_batchingarm64-v8a CtsSensorTestCases(:«ªÈË€¦ÍêB«ªÈË€¦Íê†ƒ
-Eandroid.hardware.cts.SensorBatchingTests#testMagneticField_50hz_flusharm64-v8a CtsSensorTestCases(:«ªÈË€¦ÍêB«ªÈË€¦ÍêŒ‰
-Kandroid.hardware.cts.SensorBatchingTests#testMagneticField_fastest_batchingarm64-v8a CtsSensorTestCases(:«ªÈË€›€÷B«ªÈË€›€÷‰†
-Handroid.hardware.cts.SensorBatchingTests#testMagneticField_fastest_flusharm64-v8a CtsSensorTestCases(:«ªÈË€›€÷B«ªÈË€›€÷‡„
-Fandroid.hardware.cts.SensorBatchingTests#testOrientation_50hz_batchingarm64-v8a CtsSensorTestCases(:«ªÈËÀŸ½÷B«ªÈËÀŸ½÷„
-Candroid.hardware.cts.SensorBatchingTests#testOrientation_50hz_flusharm64-v8a CtsSensorTestCases(:«ªÈËÀŸ½÷B«ªÈËÀŸ½÷Š‡
-Iandroid.hardware.cts.SensorBatchingTests#testOrientation_fastest_batchingarm64-v8a CtsSensorTestCases(:«ªÈËÀŸ½÷B«ªÈËÀŸ½÷‡„
-Fandroid.hardware.cts.SensorBatchingTests#testOrientation_fastest_flusharm64-v8a CtsSensorTestCases(:«ªÈËÀŸ½÷B«ªÈËÀŸ½÷„
-Candroid.hardware.cts.SensorBatchingTests#testPressure_50hz_batchingarm64-v8a CtsSensorTestCases(:«ªÈËÀ”ğƒB«ªÈËÀ”ğƒ€~
-@android.hardware.cts.SensorBatchingTests#testPressure_50hz_flusharm64-v8a CtsSensorTestCases(:«ªÈËÀ”ğƒB«ªÈË€™­„‡„
-Fandroid.hardware.cts.SensorBatchingTests#testPressure_fastest_batchingarm64-v8a CtsSensorTestCases(:«ªÈË€™­„B«ªÈË€™­„„
-Candroid.hardware.cts.SensorBatchingTests#testPressure_fastest_flusharm64-v8a CtsSensorTestCases(:«ªÈË€™­„B«ªÈË€™­„Š‡
-Iandroid.hardware.cts.SensorBatchingTests#testRotationVector_50hz_batchingarm64-v8a CtsSensorTestCases(:«ªÈË€™­„B«ªÈË€™­„‡„
-Fandroid.hardware.cts.SensorBatchingTests#testRotationVector_50hz_flusharm64-v8a CtsSensorTestCases(:«ªÈË€™­„B«ªÈËÀê„Š
-Landroid.hardware.cts.SensorBatchingTests#testRotationVector_fastest_batchingarm64-v8a CtsSensorTestCases(:«ªÈËÀê„B«ªÈËÀê„Š‡
-Iandroid.hardware.cts.SensorBatchingTests#testRotationVector_fastest_flusharm64-v8a CtsSensorTestCases(:«ªÈË€àB«ªÈËÀ’‘ˆ…
-Gandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemFastarm64-v8a CtsSensorTestCases(:«ªÈËÀ’‘B«ªÈËÀóˆ©Œ
-Nandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemFastUidIdlearm64-v8a CtsSensorTestCases(:«ªÈË€øÅ©B«ªÈËÀè»µŠ‡
-Iandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemNormalarm64-v8a CtsSensorTestCases(:«ªÈËÀİîÁB³ªÈË€„ÁÓ‘
-Pandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemNormalUidIdlearm64-v8a CtsSensorTestCases(:³ªÈËÀˆşÓBÀªÈË€„ÊÍŒ‰
-Kandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemVeryFastarm64-v8a CtsSensorTestCases(:ÀªÈËÀˆ‡ÎBÀªÈË€ùüÙ’
-Randroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemVeryFastUidIdlearm64-v8a CtsSensorTestCases(:ÀªÈË€ùüÙBÁªÈË€ÚÄ	‹
-Oandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferFastarm64-v8a CtsSensorTestCases(:ÁªÈË€ÚÄ	BÁªÈËÀÊº•’
-Vandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferFastUidIdlearm64-v8a CtsSensorTestCases(:ÁªÈËÀ¿í!BÁªÈË€°ã-
-Qandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferNormalarm64-v8a CtsSensorTestCases(:ÁªÈËÀ´ .BÁªÈË€¥–:—”
-Xandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferNormalUidIdlearm64-v8a CtsSensorTestCases(:ÁªÈË€¥–:BÁªÈË€šÉF’
-Sandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferVeryFastarm64-v8a CtsSensorTestCases(:ÁªÈË€šÉFBÁªÈËÀŠ¿R™–
-Zandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferVeryFastUidIdlearm64-v8a CtsSensorTestCases(:ÁªÈË€üRBÁªÈËÀÿñ^
-Candroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemFastarm64-v8a CtsSensorTestCases(:ÁªÈË€ğçjBÁªÈËÀàİvŠ‡
-Jandroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemFastUidIdlearm64-v8a CtsSensorTestCases(:ÁªÈË€åšwBÁªÈËÀÕƒ†ƒ
-Eandroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemNormalarm64-v8a CtsSensorTestCases(:ÁªÈËÀÕƒBÉªÈËÀî«“Š
-Landroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemNormalUidIdlearm64-v8a CtsSensorTestCases(:ÉªÈËÀî«“BÖªÈËÀšéÛˆ…
-Gandroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemVeryFastarm64-v8a CtsSensorTestCases(:ÖªÈË€Ÿ¦ÜBÖªÈËÀœèŒ
-Nandroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemVeryFastUidIdlearm64-v8a CtsSensorTestCases(:ÖªÈË€”ÙèBÖªÈËÀ„ÏôŒ‰
-Kandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferFastarm64-v8a CtsSensorTestCases(:ÖªÈË€‰ŒõBÖªÈËÀù“
-Randroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferFastUidIdlearm64-v8a CtsSensorTestCases(:ÖªÈËÀùBÖªÈË€ßª™‹
-Mandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferNormalarm64-v8a CtsSensorTestCases(:ÖªÈË€ßª™BÖªÈËÀÏ ¥•’
-Tandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferNormalUidIdlearm64-v8a CtsSensorTestCases(:ÖªÈË€Ôİ¥BÖªÈËÀÄÓ±
-Oandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferVeryFastarm64-v8a CtsSensorTestCases(:ÖªÈËÀÄÓ±BÖªÈËÀ¹†¾—”
-Vandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferVeryFastUidIdlearm64-v8a CtsSensorTestCases(:ÖªÈËÀ¹†¾BÖªÈË€ªüÉˆ…
-Gandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemFastarm64-v8a CtsSensorTestCases(:ÖªÈË€ªüÉBÖªÈË€Ÿ¯ÖŒ
-Nandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemFastUidIdlearm64-v8a CtsSensorTestCases(:ÖªÈË€Ÿ¯ÖBÖªÈËÀ¥âŠ‡
-Iandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemNormalarm64-v8a CtsSensorTestCases(:ÖªÈËÀ„ØîBÖªÈË€õÍú‘
-Pandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemNormalUidIdlearm64-v8a CtsSensorTestCases(:ÖªÈËÀùŠûBÖªÈË€ê€‡Œ‰
-Kandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemVeryFastarm64-v8a CtsSensorTestCases(:ÖªÈË€ê€‡BÖªÈËÀÚö’“
-Randroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemVeryFastUidIdlearm64-v8a CtsSensorTestCases(:ÖªÈË€ß³“BÖªÈËÀÏ©Ÿ
-Oandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferFastarm64-v8a CtsSensorTestCases(:ÖªÈËÀÏ©ŸBÖªÈË€ÀŸ«—”
-Vandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferFastUidIdlearm64-v8a CtsSensorTestCases(:ÖªÈË€ÀŸ«BÖªÈË€µÒ·’
-Qandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferNormalarm64-v8a CtsSensorTestCases(:ÖªÈË€µÒ·BÖªÈË€–¾Ï™–
-Xandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferNormalUidIdlearm64-v8a CtsSensorTestCases(:ÖªÈË€‹ñÛBÖªÈË€‹ñÛ’
-Sandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferVeryFastarm64-v8a CtsSensorTestCases(:×ªÈËÀçû
-B×ªÈË€ì¸™–
-Zandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferVeryFastUidIdlearm64-v8a CtsSensorTestCases(:×ªÈËÀÜ®B×ªÈËÀÜ®…‚
-Fandroid.hardware.cts.SensorDirectReportTest#testSharedMemoryAllocationarm64-v8a CtsSensorTestCases(:×ªÈË€Í¤#B×ªÈË€Â×/|z
->android.hardware.cts.SensorHeadTrackerTest#testAddSecondSensorarm64-v8a CtsSensorTestCases(:×ªÈË€Â×/B×ªÈËÀˆì_~|
-?android.hardware.cts.SensorHeadTrackerTest#testArrayOfSixFloatsarm64-v8a CtsSensorTestCases(:×ªÈË€ùákB×ªÈË€Ï€‰†
-Handroid.hardware.cts.SensorHeadTrackerTest#testDisconnectionReconnectionarm64-v8a CtsSensorTestCases(:×ªÈË€Ï€B×ªÈËÀ••À|z
-<android.hardware.cts.SensorHeadTrackerTest#testDiscontinuityarm64-v8a CtsSensorTestCases(:×ªÈËÀ••ÀB×ªÈËÀÌŸü‘
-Pandroid.hardware.cts.SensorHeadTrackerTest#testIsDynamicSensorDiscoverySupportedarm64-v8a CtsSensorTestCases(:×ªÈËÀÌŸüB×ªÈË€ôŸÄ”‘
-Sandroid.hardware.cts.SensorHeadTrackerTest#testIsNotDynamicSensorDiscoverySupportedarm64-v8a CtsSensorTestCases(:×ªÈËÀøÜÄB×ªÈËÀ…†¥Œ‰
-Landroid.hardware.cts.SensorHeadTrackerTest#testRegisterDynamicSensorCallbackarm64-v8a CtsSensorTestCases(:×ªÈËÀ…†¥BØªÈË€ï¹4€~
-Aandroid.hardware.cts.SensorHeadTrackerTest#testSensorManagerFlusharm64-v8a CtsSensorTestCases(:ØªÈË€ï¹4BØªÈË€üâ”“
-Randroid.hardware.cts.SensorIntegrationTests#testAccelerometerAccelerometerStoppingarm64-v8a CtsSensorTestCases(:ØªÈË€ñ•¡BÜªÈË€äõºŒ
-Nandroid.hardware.cts.SensorIntegrationTests#testAccelerometerGyroscopeStoppingarm64-v8a CtsSensorTestCases(:ÜªÈËÀè²»BàªÈËÀäŒÖ©¦
-handroid.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesAccelerometerLimitedAxesStoppingarm64-v8a CtsSensorTestCases(:àªÈËÀäŒÖBäªÈË€å£ñ¥¢
-dandroid.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesGyroscopeLimitedAxesStoppingarm64-v8a CtsSensorTestCases(:äªÈËÀéàñBèªÈË€ê÷Œ›
-]android.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesMagneticFieldStoppingarm64-v8a CtsSensorTestCases(:èªÈËÀî´BëªÈËÀåºŒŸœ
-^android.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesReconfigureWhileActivearm64-v8a CtsSensorTestCases(:ëªÈË€ê÷ŒBòªÈË€Ÿ¯Ö«¨
-jandroid.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesUncalibratedReconfigureWhileActivearm64-v8a CtsSensorTestCases(:òªÈË€”ââBùªÈËÀ–Ìğ“
-Randroid.hardware.cts.SensorIntegrationTests#testAccelerometerMagneticFieldStoppingarm64-v8a CtsSensorTestCases(:ùªÈË€›‰ñBüªÈË€‰•ï”‘
-Sandroid.hardware.cts.SensorIntegrationTests#testAccelerometerReconfigureWhileActivearm64-v8a CtsSensorTestCases(:üªÈË€‰•ïBƒ«ÈË€üôˆ™–
-Xandroid.hardware.cts.SensorIntegrationTests#testGameRotationVectorReconfigureWhileActivearm64-v8a CtsSensorTestCases(:ƒ«ÈËÀ€²‰BŠ«ÈË€Ùº» 
-_android.hardware.cts.SensorIntegrationTests#testGeomagneticRotationVectorReconfigureWhileActivearm64-v8a CtsSensorTestCases(:Š«ÈËÀİ÷»B«ÈËÀÔıºŠ
-Mandroid.hardware.cts.SensorIntegrationTests#testGravityReconfigureWhileActivearm64-v8a CtsSensorTestCases(:«ÈËÀÉ°ÇB•«ÈË€­âŠ
-Nandroid.hardware.cts.SensorIntegrationTests#testGyroscopeAccelerometerStoppingarm64-v8a CtsSensorTestCases(:•«ÈË€¢•B™«ÈËÀ¿í!‰†
-Jandroid.hardware.cts.SensorIntegrationTests#testGyroscopeGyroscopeStoppingarm64-v8a CtsSensorTestCases(:™«ÈË€Äª"B«ÈËÀÄÁ=£ 
-dandroid.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesAccelerometerLimitedAxesStoppingarm64-v8a CtsSensorTestCases(:«ÈË€Éş=B¡«ÈË€ÅØXŸœ
-`android.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesGyroscopeLimitedAxesStoppingarm64-v8a CtsSensorTestCases(:¡«ÈËÀÉ•YB¥«ÈËÀÙ¶h˜•
-Yandroid.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesMagneticFieldStoppingarm64-v8a CtsSensorTestCases(:¥«ÈËÀÙ¶hB¨«ÈËÀÅïsš—
-Zandroid.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesReconfigureWhileActivearm64-v8a CtsSensorTestCases(:¨«ÈËÀÅïsB¯«ÈËÀº¢€§¤
-fandroid.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesUncalibratedReconfigureWhileActivearm64-v8a CtsSensorTestCases(:¯«ÈË€¿ß€B¶«ÈË€´’Œ
-Nandroid.hardware.cts.SensorIntegrationTests#testGyroscopeMagneticFieldStoppingarm64-v8a CtsSensorTestCases(:¶«ÈËÀ¸ÏB¹«ÈËÀ›˜
-Oandroid.hardware.cts.SensorIntegrationTests#testGyroscopeReconfigureWhileActivearm64-v8a CtsSensorTestCases(:¹«ÈËÀ›˜BÀ«ÈË€ø¥™–
-Xandroid.hardware.cts.SensorIntegrationTests#testLinearAccelerationReconfigureWhileActivearm64-v8a CtsSensorTestCases(:À«ÈËÀ¢µ¦BÇ«ÈË€šÒÀ›
-]android.hardware.cts.SensorIntegrationTests#testMagneticFieldAccelerometerLimitedAxesStoppingarm64-v8a CtsSensorTestCases(:Ç«ÈËÀÁBÊ«ÈËÀ••À“
-Randroid.hardware.cts.SensorIntegrationTests#testMagneticFieldAccelerometerStoppingarm64-v8a CtsSensorTestCases(:Ê«ÈË€šÒÀBÍ«ÈË€šÒÀš—
-Yandroid.hardware.cts.SensorIntegrationTests#testMagneticFieldGyroscopeLimitedAxesStoppingarm64-v8a CtsSensorTestCases(:Í«ÈË€šÒÀBĞ«ÈËÀ••ÀŒ
-Nandroid.hardware.cts.SensorIntegrationTests#testMagneticFieldGyroscopeStoppingarm64-v8a CtsSensorTestCases(:Ğ«ÈË€†‹ÌBÓ«ÈË€†‹Ì“
-Randroid.hardware.cts.SensorIntegrationTests#testMagneticFieldMagneticFieldStoppingarm64-v8a CtsSensorTestCases(:Ó«ÈË€†‹ÌBÖ«ÈË€ıË”‘
-Sandroid.hardware.cts.SensorIntegrationTests#testMagneticFieldReconfigureWhileActivearm64-v8a CtsSensorTestCases(:Ö«ÈËÀÎËBÙ«ÈË€ô–Ê’
-Qandroid.hardware.cts.SensorIntegrationTests#testOrientationReconfigureWhileActivearm64-v8a CtsSensorTestCases(:Ù«ÈË€éÉÖBÜ«ÈËÀÛ’ÕŒ
-Nandroid.hardware.cts.SensorIntegrationTests#testPressureReconfigureWhileActivearm64-v8a CtsSensorTestCases(:Ü«ÈË€àÏÕBß«ÈË€×ÕÔ•’
-Tandroid.hardware.cts.SensorIntegrationTests#testRotationVectorReconfigureWhileActivearm64-v8a CtsSensorTestCases(:ß«ÈË€×ÕÔBâ«ÈËÀ¾Ñßƒ€
-Bandroid.hardware.cts.SensorIntegrationTests#testSensorsMovingRatesarm64-v8a CtsSensorTestCases(:â«ÈË€ÃàBå«ÈË€º”ßŠ‡
-Iandroid.hardware.cts.SensorIntegrationTests#testSensorsWithSeveralClientsarm64-v8a CtsSensorTestCases(:å«ÈË€º”ßBè«ÈË€¦Íê 
-_android.hardware.cts.SensorIntegrationTests#testUncalibratedAccelerometerReconfigureWhileActivearm64-v8a CtsSensorTestCases(:è«ÈË€Ó¯ïBï«ÈËÀŞ“şœ™
-[android.hardware.cts.SensorIntegrationTests#testUncalibratedGyroscopeReconfigureWhileActivearm64-v8a CtsSensorTestCases(:ï«ÈË€ãĞşBö«ÈËÀåºŒ 
-_android.hardware.cts.SensorIntegrationTests#testUncalibratedMagneticFieldReconfigureWhileActivearm64-v8a CtsSensorTestCases(:ö«ÈË€ê÷ŒBù«ÈËÀÑó—|z
-<android.hardware.cts.SensorManagerStaticTest#testGetAltitudearm64-v8a CtsSensorTestCases(:ù«ÈËÀÑó—Bù«ÈË€Ö°˜}
-?android.hardware.cts.SensorManagerStaticTest#testGetAngleChangearm64-v8a CtsSensorTestCases(:ù«ÈË€Ö°˜Bù«ÈËÀÆ¦¤}
-?android.hardware.cts.SensorManagerStaticTest#testGetInclinationarm64-v8a CtsSensorTestCases(:ù«ÈË€Ëã¤Bù«ÈË€Ëã¤}
-?android.hardware.cts.SensorManagerStaticTest#testGetOrientationarm64-v8a CtsSensorTestCases(:ù«ÈË€Ëã¤Bù«ÈËÀ»Ù°‰†
-Handroid.hardware.cts.SensorManagerStaticTest#testGetQuaternionFromVectorarm64-v8a CtsSensorTestCases(:ù«ÈË€À–±Bù«ÈË€À–±ƒ€
-Bandroid.hardware.cts.SensorManagerStaticTest#testGetRotationMatrixarm64-v8a CtsSensorTestCases(:ù«ÈË€À–±Bù«ÈËÀ°Œ½Š
-Landroid.hardware.cts.SensorManagerStaticTest#testGetRotationMatrixFromVectorarm64-v8a CtsSensorTestCases(:ù«ÈË€µÉ½Bù«ÈËÀ¥¿É‡„
-Fandroid.hardware.cts.SensorManagerStaticTest#testRemapCoordinateSystemarm64-v8a CtsSensorTestCases(:ù«ÈË€ªüÉBù«ÈËÀšòÕpn
-0android.hardware.cts.SensorNativeTest#testNativearm64-v8a CtsSensorTestCases(:ù«ÈËÀšòÕBü«ÈË€÷ íŠ‡
-Iandroid.hardware.cts.SensorParameterRangeTest#testAccelerometerFifoLengtharm64-v8a CtsSensorTestCases(:ü«ÈËÀûİíBü«ÈËÀûİí…‚
-Dandroid.hardware.cts.SensorParameterRangeTest#testAccelerometerRangearm64-v8a CtsSensorTestCases(:ü«ÈË€ìÓùBü«ÈËÀğú€~
-@android.hardware.cts.SensorParameterRangeTest#testGyroscopeRangearm64-v8a CtsSensorTestCases(:ü«ÈËÀğúBü«ÈËÀğú„
-Candroid.hardware.cts.SensorParameterRangeTest#testMagnetometerRangearm64-v8a CtsSensorTestCases(:ü«ÈËÀğúBü«ÈËÀğú…‚
-Dandroid.hardware.cts.SensorParameterRangeTest#testPressureFifoLengtharm64-v8a CtsSensorTestCases(:ü«ÈËÀğúBü«ÈËÀğú}
-?android.hardware.cts.SensorParameterRangeTest#testPressureRangearm64-v8a CtsSensorTestCases(:ü«ÈË€õÍúBü«ÈË€õÍú†ƒ
-Eandroid.hardware.cts.SensorParameterRangeTest#testProximityFifoLengtharm64-v8a CtsSensorTestCases(:ü«ÈË€õÍúBü«ÈË€õÍú€~
-@android.hardware.cts.SensorParameterRangeTest#testStaticSensorIdarm64-v8a CtsSensorTestCases(:ü«ÈË€õÍúBü«ÈËÀåÃ†‰†
-Handroid.hardware.cts.SensorParameterRangeTest#testStepDetectorFifoLengtharm64-v8a CtsSensorTestCases(:ü«ÈË€ê€‡Bü«ÈË€ê€‡‹
-Mandroid.hardware.cts.SensorParameterRangeTest#testUncalMagnetometerFifoLengtharm64-v8a CtsSensorTestCases(:ü«ÈË€ê€‡Bü«ÈË€ê€‡
-Oandroid.hardware.cts.SensorSupportTest#testGameRotationVectorInputSensorSupportarm64-v8a CtsSensorTestCases(:ü«ÈË€ê€‡Bü«ÈË€ê€‡—”
-Vandroid.hardware.cts.SensorSupportTest#testGeomagneticRotationVectorInputSensorSupportarm64-v8a CtsSensorTestCases(:ü«ÈËÀî½‡Bü«ÈËÀî½‡…‚
-Dandroid.hardware.cts.SensorSupportTest#testGravityInputSensorSupportarm64-v8a CtsSensorTestCases(:ü«ÈËÀî½‡Bü«ÈËÀî½‡
-Oandroid.hardware.cts.SensorSupportTest#testLinearAccelerationInputSensorSupportarm64-v8a CtsSensorTestCases(:ü«ÈË€ß³“Bü«ÈËÀãğ“Œ‰
-Kandroid.hardware.cts.SensorSupportTest#testRotationVectorInputSensorSupportarm64-v8a CtsSensorTestCases(:ü«ÈËÀãğ“Bü«ÈËÀãğ“‰†
-Handroid.hardware.cts.SensorSupportTest#testStepCounterInputSensorSupportarm64-v8a CtsSensorTestCases(:ü«ÈËÀãğ“Bü«ÈËÀãğ“Š‡
-Iandroid.hardware.cts.SensorSupportTest#testStepDetectorInputSensorSupportarm64-v8a CtsSensorTestCases(:ü«ÈËÀãğ“Bü«ÈË€è­”€~
-@android.hardware.cts.SensorSupportTest#testSupportsAccelerometerarm64-v8a CtsSensorTestCases(:ü«ÈË€è­”Bü«ÈË€è­”Š
-Landroid.hardware.cts.SensorSupportTest#testSupportsAccelerometerUncalibratedarm64-v8a CtsSensorTestCases(:ü«ÈË€è­”Bü«ÈËÀØ£ †ƒ
-Eandroid.hardware.cts.SensorSupportTest#testSupportsGameRotationVectorarm64-v8a CtsSensorTestCases(:ü«ÈË€İà Bü«ÈË€İà „
-Candroid.hardware.cts.SensorSupportTest#testSupportsGeoMagneticFieldarm64-v8a CtsSensorTestCases(:ü«ÈË€İà Bü«ÈËÀÍÖ¬
-Oandroid.hardware.cts.SensorSupportTest#testSupportsGravityAndLinearAccelIfHasAGarm64-v8a CtsSensorTestCases(:ü«ÈË€Ò“­Bü«ÈË€Ò“­|z
-<android.hardware.cts.SensorSupportTest#testSupportsGyroscopearm64-v8a CtsSensorTestCases(:ü«ÈË€Ò“­Bü«ÈË€Ò“­‰†
-Handroid.hardware.cts.SensorSupportTest#testSupportsGyroscopeUncalibratedarm64-v8a CtsSensorTestCases(:ü«ÈË€Ò“­Bü«ÈËÀÖĞ­Š
-Landroid.hardware.cts.SensorSupportTest#testSupportsMagneticFieldUncalibratedarm64-v8a CtsSensorTestCases(:ü«ÈËÀÖĞ­Bü«ÈËÀÖĞ­{y
-;android.hardware.cts.SensorSupportTest#testSupportsPressurearm64-v8a CtsSensorTestCases(:ü«ÈËÀÖĞ­Bü«ÈËÀÖĞ­Š‡
-Iandroid.hardware.cts.SensorSupportTest#testSupportsRotationVectorIfHasAGMarm64-v8a CtsSensorTestCases(:ü«ÈËÀÖĞ­Bü«ÈËÀÖĞ­…‚
-Dandroid.hardware.cts.SensorSupportTest#testSupportsSignificantMotionarm64-v8a CtsSensorTestCases(:ü«ÈËÀËƒºBü«ÈËÀËƒº~|
->android.hardware.cts.SensorSupportTest#testSupportsStepCounterarm64-v8a CtsSensorTestCases(:ü«ÈËÀËƒºBü«ÈËÀËƒº}
-?android.hardware.cts.SensorSupportTest#testSupportsStepDetectorarm64-v8a CtsSensorTestCases(:ü«ÈË€ĞÀºBü«ÈË€ĞÀº}
-?android.hardware.cts.SensorSupportTest#testSupportsTiltDetectorarm64-v8a CtsSensorTestCases(:ü«ÈË€ĞÀºBü«ÈË€ĞÀºš—
-Yandroid.hardware.cts.SensorSupportTest#testUncalibratedGeomagneticFieldInputSensorSupportarm64-v8a CtsSensorTestCases(:ü«ÈË€ĞÀºBü«ÈË€ĞÀº“
-Randroid.hardware.cts.SensorSupportTest#testUncalibratedGyroscopeInputSensorSupportarm64-v8a CtsSensorTestCases(:ü«ÈË€ĞÀºBü«ÈË€ĞÀºqo
-1android.hardware.cts.SensorTest#testBatchAndFlusharm64-v8a CtsSensorTestCases(:ü«ÈË€ÅóÆB¬ÈË€–¬Ûxv
-8android.hardware.cts.SensorTest#testBatchAndFlushUidIdlearm64-v8a CtsSensorTestCases(:¬ÈËÀšéÛB¿¬ÈËÀÊÃ
-Bandroid.hardware.cts.SensorTest#testBatchAndFlushUseDefaultHandlerarm64-v8a CtsSensorTestCases(:¿¬ÈË€Ï€BÅ¬ÈË€ñŒ'{y
-<android.hardware.cts.SensorTest#testBatchAndFlushWithHandlerarm64-v8a CtsSensorTestCases(:Å¬ÈËÀõÉ'BÊ¬ÈË€Šš„
-Dandroid.hardware.cts.SensorTest#testBatchAndFlushWithMultipleSensorsarm64-v8a CtsSensorTestCases(:Ê¬ÈËÀ¢ÇšBÑ¬ÈË€Æıvt
-8android.hardware.cts.SensorTest#testBodySensorOperationsarm64-v8a CtsSensorTestCases(:Ñ¬ÈË€»°!BÑ¬ÈË€»°!„
-Eandroid.hardware.cts.SensorTest#testCancelTriggerWithNonTriggerSensorarm64-v8a CtsSensorTestCases(:Ñ¬ÈË€»°!BÑ¬ÈË€»°!€~
-Bandroid.hardware.cts.SensorTest#testGetDefaultSensorWithWakeUpFlagarm64-v8a CtsSensorTestCases(:Ñ¬ÈËÀ¿í!BÑ¬ÈËÀ¿í!xv
-:android.hardware.cts.SensorTest#testLegacySensorOperationsarm64-v8a CtsSensorTestCases(:Ñ¬ÈËÀ¿í!BÑ¬ÈË€°ã-~|
-?android.hardware.cts.SensorTest#testRegisterTwiceWithSameSensorarm64-v8a CtsSensorTestCases(:Ñ¬ÈËÀ´ .BÑ¬ÈËÀÁÉ}{
-=android.hardware.cts.SensorTest#testRegisterWithTriggerSensorarm64-v8a CtsSensorTestCases(:Ñ¬ÈË€Æ†BÑ¬ÈËÀ¶üš‡„
-Fandroid.hardware.cts.SensorTest#testRequestTriggerWithNonTriggerSensorarm64-v8a CtsSensorTestCases(:Ñ¬ÈË€»¹›BÑ¬ÈËÀ¿ö›„
-Dandroid.hardware.cts.SensorTest#testSanitizedContinuousEventsUidIdlearm64-v8a CtsSensorTestCases(:Ñ¬ÈËÀ¿ö›B¢¯ÈË€üR€~
-Bandroid.hardware.cts.SensorTest#testSensorOperations_accelerometerarm64-v8a CtsSensorTestCases(:¢¯ÈË€„¯_B¢¯ÈËÀô¤kŒ‰
-Mandroid.hardware.cts.SensorTest#testSensorOperations_accelerometerLimitedAxesarm64-v8a CtsSensorTestCases(:¢¯ÈË€ùákB¢¯ÈËÀé×w™–
-Yandroid.hardware.cts.SensorTest#testSensorOperations_accelerometerLimitedAxesUncalibratedarm64-v8a CtsSensorTestCases(:¢¯ÈË€î”xB¢¯ÈËÀŞŠ„~|
->android.hardware.cts.SensorTest#testSensorOperations_gyroscopearm64-v8a CtsSensorTestCases(:¢¯ÈË€ãÇ„B¢¯ÈËÀÓ½Š‡
-Iandroid.hardware.cts.SensorTest#testSensorOperations_gyroscopeLimitedAxesarm64-v8a CtsSensorTestCases(:¢¯ÈËÀÓ½B¢¯ÈËÀÈğœ–“
-Uandroid.hardware.cts.SensorTest#testSensorOperations_gyroscopeLimitedAxesUncalibratedarm64-v8a CtsSensorTestCases(:¢¯ÈËÀÈğœB¢¯ÈËÀ½£©|z
-<android.hardware.cts.SensorTest#testSensorOperations_headingarm64-v8a CtsSensorTestCases(:¢¯ÈËÀ½£©B¢¯ÈËÀ½£©}
-?android.hardware.cts.SensorTest#testSensorOperations_hingeAnglearm64-v8a CtsSensorTestCases(:¢¯ÈËÀ½£©B¢¯ÈË€Âà©ƒ€
-Bandroid.hardware.cts.SensorTest#testSensorOperations_magneticFieldarm64-v8a CtsSensorTestCases(:¢¯ÈË€Âà©B¢¯ÈË€Âà©€~
-@android.hardware.cts.SensorTest#testSensorOperations_orientationarm64-v8a CtsSensorTestCases(:¢¯ÈËÀ²ÖµB¢¯ÈË€·“¶}{
-=android.hardware.cts.SensorTest#testSensorOperations_pressurearm64-v8a CtsSensorTestCases(:¢¯ÈË€·“¶B¢¯ÈË€·“¶€~
-@android.hardware.cts.SensorTest#testSensorOperations_stepCounterarm64-v8a CtsSensorTestCases(:¢¯ÈË€·“¶B¢¯ÈË€·“¶
-Aandroid.hardware.cts.SensorTest#testSensorOperations_stepDetectorarm64-v8a CtsSensorTestCases(:¢¯ÈË€·“¶B¢¯ÈË€¬ÆÂ€~
-@android.hardware.cts.SensorTest#testSensorOperations_temperaturearm64-v8a CtsSensorTestCases(:¢¯ÈË€¬ÆÂB¢¯ÈË€¬ÆÂus
-5android.hardware.cts.SensorTest#testSensorStringTypesarm64-v8a CtsSensorTestCases(:¢¯ÈË€¬ÆÂB¢¯ÈË€¬ÆÂtr
-4android.hardware.cts.SensorTest#testSensorTimeStampsarm64-v8a CtsSensorTestCases(:¢¯ÈËÀ°ƒÃBà²ÈËÀ‹íˆwu
-7android.hardware.cts.SensorTest#testValuesForAllSensorsarm64-v8a CtsSensorTestCases(:à²ÈË€ª‰Bà²ÈËÀ˜–éom
-/android.hardware.cts.SensorTest#testWakeUpFlagsarm64-v8a CtsSensorTestCases(:à²ÈË€ÓéBà²ÈË€Óéƒ€
-Bandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_100hzarm64-v8a CtsSensorTestCases(:à²ÈË€ÓéBè²ÈË€ÑÜü
-Aandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_10hzarm64-v8a CtsSensorTestCases(:è²ÈËÀÕ™ıBğ²ÈË€¾Ã¾
-Aandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_15hzarm64-v8a CtsSensorTestCases(:ğ²ÈËÀÂ€¿Bø²ÈËÀÎûè€~
-@android.hardware.cts.SingleSensorTests#testAccelUncalibrated_1hzarm64-v8a CtsSensorTestCases(:ø²ÈËÀÎûèB€³ÈË€õÍúƒ€
-Bandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_200hzarm64-v8a CtsSensorTestCases(:€³ÈËÀùŠûBˆ³ÈËÀñ¾°
-Aandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_25hzarm64-v8a CtsSensorTestCases(:ˆ³ÈË€öû°B³ÈËÀ‘Ï€~
-Aandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_50hzarm64-v8a CtsSensorTestCases(:³ÈË€–¾ÏB™³ÈËÀ¨¥~|
-@android.hardware.cts.SingleSensorTests#testAccelUncalibrated_5hzarm64-v8a CtsSensorTestCases(:™³ÈË€­âB¡³ÈË€ã¾
-†ƒ
-Gandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_automotivearm64-v8a CtsSensorTestCases(:¡³ÈË€ØñB©³ÈË€â™Nƒ€
-Dandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_fastestarm64-v8a CtsSensorTestCases(:©³ÈË€â™NB±³ÈËÀ¬Ôc•’
-Uandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_100hzarm64-v8a CtsSensorTestCases(:±³ÈË€±‘dB¹³ÈËÀ­‚š•’
-Tandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_10hzarm64-v8a CtsSensorTestCases(:¹³ÈË€²¿šBÁ³ÈË€ªóÏ•’
-Tandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_15hzarm64-v8a CtsSensorTestCases(:Á³ÈË€Ÿ¦ÜBÉ³ÈË€™­„”‘
-Sandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_1hzarm64-v8a CtsSensorTestCases(:É³ÈËÀê„BÑ³ÈË€Ï‰Š–“
-Uandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_200hzarm64-v8a CtsSensorTestCases(:Ñ³ÈË€Ä¼–BÙ³ÈË€’ğ•’
-Tandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_25hzarm64-v8a CtsSensorTestCases(:Ù³ÈËÀ–ÌğBá³ÈËÀ¶•’
-Tandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_50hzarm64-v8a CtsSensorTestCases(:á³ÈË€»ËBé³ÈË€Û®“
-Sandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_5hzarm64-v8a CtsSensorTestCases(:é³ÈËÀßÊ®Bò³ÈË€Š¨7™–
-Zandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_automotivearm64-v8a CtsSensorTestCases(:ò³ÈËÀå7Bú³ÈË€©`—”
-Wandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_fastestarm64-v8a CtsSensorTestCases(:ú³ÈË€©`B‚´ÈË€æÈ­Š‡
-Iandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_100hzarm64-v8a CtsSensorTestCases(:‚´ÈËÀê…®BŠ´ÈËÀí†×‰†
-Handroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_10hzarm64-v8a CtsSensorTestCases(:Š´ÈË€òÃ×B’´ÈËÀÚí˜‰†
-Handroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_15hzarm64-v8a CtsSensorTestCases(:’´ÈË€ßª™Bš´ÈËÀïâÃˆ…
-Gandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_1hzarm64-v8a CtsSensorTestCases(:š´ÈË€ôŸÄB¢´ÈËÀ¡µ‰†
-Iandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_200hzarm64-v8a CtsSensorTestCases(:¢´ÈË€£ŞµB«´ÈËÀ‹ä‡„
-Handroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_25hzarm64-v8a CtsSensorTestCases(:«´ÈËÀ‹äB³´ÈË€§é,‡„
-Handroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_50hzarm64-v8a CtsSensorTestCases(:³´ÈËÀ«¦-B»´ÈËÀÖµ?‡„
-Gandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_5hzarm64-v8a CtsSensorTestCases(:»´ÈËÀÖµ?BÃ´ÈË€°ì§Œ
-Nandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_automotivearm64-v8a CtsSensorTestCases(:Ã´ÈËÀ´©¨BË´ÈË€’†öŒ‰
-Kandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_fastestarm64-v8a CtsSensorTestCases(:Ë´ÈË€’†öBÓ´ÈËÀü‚ª~|
->android.hardware.cts.SingleSensorTests#testAccelerometer_100hzarm64-v8a CtsSensorTestCases(:Ó´ÈËÀü‚ªBÛ´ÈËÀ§’¼}{
-=android.hardware.cts.SingleSensorTests#testAccelerometer_10hzarm64-v8a CtsSensorTestCases(:Û´ÈËÀ§’¼Bã´ÈËÀğú}{
-=android.hardware.cts.SingleSensorTests#testAccelerometer_15hzarm64-v8a CtsSensorTestCases(:ã´ÈË€õÍúBë´ÈË€ïÔ¢{y
-<android.hardware.cts.SingleSensorTests#testAccelerometer_1hzarm64-v8a CtsSensorTestCases(:ë´ÈËÀó‘£Bô´ÈËÀ Ù9|z
->android.hardware.cts.SingleSensorTests#testAccelerometer_200hzarm64-v8a CtsSensorTestCases(:ô´ÈË€¥–:Bü´ÈË€Ç«K{y
-=android.hardware.cts.SingleSensorTests#testAccelerometer_25hzarm64-v8a CtsSensorTestCases(:ü´ÈË€¼ŞWB„µÈË€©`{y
-=android.hardware.cts.SingleSensorTests#testAccelerometer_50hzarm64-v8a CtsSensorTestCases(:„µÈËÀ‘æ`BŒµÈËÀ¼õrzx
-<android.hardware.cts.SingleSensorTests#testAccelerometer_5hzarm64-v8a CtsSensorTestCases(:ŒµÈË€Á²sB”µÈË€’ı{ƒ€
-Candroid.hardware.cts.SingleSensorTests#testAccelerometer_automotivearm64-v8a CtsSensorTestCases(:”µÈË€’ı{BœµÈË€Æ†€~
-@android.hardware.cts.SingleSensorTests#testAccelerometer_fastestarm64-v8a CtsSensorTestCases(:œµÈËÀÊÃB¤µÈËÀÁ¤„
-Candroid.hardware.cts.SingleSensorTests#testGameRotationVector_100hzarm64-v8a CtsSensorTestCases(:¤µÈË€•ş¤B¬µÈËÀ¾Ñßƒ€
-Bandroid.hardware.cts.SingleSensorTests#testGameRotationVector_10hzarm64-v8a CtsSensorTestCases(:¬µÈË€ÃàB´µÈË€Óéƒ€
-Bandroid.hardware.cts.SingleSensorTests#testGameRotationVector_15hzarm64-v8a CtsSensorTestCases(:´µÈËÀ¡êB¼µÈË€ãĞş
-Aandroid.hardware.cts.SingleSensorTests#testGameRotationVector_1hzarm64-v8a CtsSensorTestCases(:¼µÈË€ãĞşBÄµÈË€à„
-Candroid.hardware.cts.SingleSensorTests#testGameRotationVector_200hzarm64-v8a CtsSensorTestCases(:ÄµÈË€àBÌµÈËÀæèÂƒ€
-Bandroid.hardware.cts.SingleSensorTests#testGameRotationVector_25hzarm64-v8a CtsSensorTestCases(:ÌµÈËÀÛ›ÏBÔµÈËÀˆşÓƒ€
-Bandroid.hardware.cts.SingleSensorTests#testGameRotationVector_50hzarm64-v8a CtsSensorTestCases(:ÔµÈËÀˆşÓBÜµÈË€éŠ
-Aandroid.hardware.cts.SingleSensorTests#testGameRotationVector_5hzarm64-v8a CtsSensorTestCases(:ÜµÈË€éŠBäµÈË€°ş›…‚
-Eandroid.hardware.cts.SingleSensorTests#testGameRotationVector_fastestarm64-v8a CtsSensorTestCases(:äµÈËÀ´»œBíµÈË€áë‹ˆ
-Landroid.hardware.cts.SingleSensorTests#testGeomagneticRotationVector_fastestarm64-v8a CtsSensorTestCases(:íµÈË€Ö$BğµÈË€Í¤#vt
-8android.hardware.cts.SingleSensorTests#testGravity_100hzarm64-v8a CtsSensorTestCases(:ğµÈËÀÑá#BøµÈË€æ¿3us
-7android.hardware.cts.SingleSensorTests#testGravity_10hzarm64-v8a CtsSensorTestCases(:øµÈË€æ¿3B€¶ÈË€ÿÚCus
-7android.hardware.cts.SingleSensorTests#testGravity_15hzarm64-v8a CtsSensorTestCases(:€¶ÈË€ôPBˆ¶ÈË€¡ğTtr
-6android.hardware.cts.SingleSensorTests#testGravity_1hzarm64-v8a CtsSensorTestCases(:ˆ¶ÈË€¡ğTB¶ÈË€Ã…fvt
-8android.hardware.cts.SingleSensorTests#testGravity_200hzarm64-v8a CtsSensorTestCases(:¶ÈË€Ã…fB˜¶ÈË€åšwvt
-7android.hardware.cts.SingleSensorTests#testGravity_25hzarm64-v8a CtsSensorTestCases(:˜¶ÈËÀé×wB ¶ÈËÀ”ç‰wu
-7android.hardware.cts.SingleSensorTests#testGravity_50hzarm64-v8a CtsSensorTestCases(: ¶ÈËÀ”ç‰B¨¶ÈËÀÜ·‘vt
-6android.hardware.cts.SingleSensorTests#testGravity_5hzarm64-v8a CtsSensorTestCases(:¨¶ÈË€áô‘B°¶ÈË€ñ•¡zx
-:android.hardware.cts.SingleSensorTests#testGravity_fastestarm64-v8a CtsSensorTestCases(:°¶ÈËÀõÒ¡B¸¶ÈËÀĞÅá’
-Qandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_100hzarm64-v8a CtsSensorTestCases(:¸¶ÈË€Õ‚âBÀ¶ÈË€Ä¼–‘
-Pandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_10hzarm64-v8a CtsSensorTestCases(:À¶ÈË€Ä¼–BÈ¶ÈË€Ôİ¥‘
-Pandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_15hzarm64-v8a CtsSensorTestCases(:È¶ÈËÀØš¦BĞ¶ÈË€øÅ©
-Oandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_1hzarm64-v8a CtsSensorTestCases(:Ğ¶ÈËÀü‚ªBØ¶ÈËÀ¢Çš‘
-Qandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_200hzarm64-v8a CtsSensorTestCases(:Ø¶ÈË€§„›Bá¶ÈËÀÜ®Œ
-Pandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_25hzarm64-v8a CtsSensorTestCases(:á¶ÈË€áëBé¶ÈËÀêü3Œ
-Pandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_50hzarm64-v8a CtsSensorTestCases(:é¶ÈË€ï¹4Bñ¶ÈË€„¯_Œ
-Oandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_5hzarm64-v8a CtsSensorTestCases(:ñ¶ÈËÀˆì_Bù¶ÈËÀÂ÷Ä”‘
-Sandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_fastestarm64-v8a CtsSensorTestCases(:ù¶ÈË€Ç´ÅB·ÈË€ƒ“†ƒ
-Eandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_100hzarm64-v8a CtsSensorTestCases(:·ÈËÀ‡ĞB‰·ÈËÀ²ß¯…‚
-Dandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_10hzarm64-v8a CtsSensorTestCases(:‰·ÈË€·œ°B‘·ÈËÀÔôÀ…‚
-Dandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_15hzarm64-v8a CtsSensorTestCases(:‘·ÈË€Ù±ÁB™·ÈËÀÎûè„
-Candroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_1hzarm64-v8a CtsSensorTestCases(:™·ÈË€Ó¸éB¡·ÈË€ìÓù†ƒ
-Eandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_200hzarm64-v8a CtsSensorTestCases(:¡·ÈËÀğúB©·ÈË€±¬Ò„
-Dandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_25hzarm64-v8a CtsSensorTestCases(:©·ÈË€±¬ÒB²·ÈËÀ¯Ìƒ€
-Dandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_50hzarm64-v8a CtsSensorTestCases(:²·ÈË€´‰Bº·ÈËÀ›…
-Candroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_5hzarm64-v8a CtsSensorTestCases(:º·ÈËÀ›…BÂ·ÈËÀ´ .†ƒ
-Gandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_fastestarm64-v8a CtsSensorTestCases(:Â·ÈËÀ´ .BÊ·ÈË€öàB…‚
-Fandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_100hzarm64-v8a CtsSensorTestCases(:Ê·ÈË€öàBBÒ·ÈË€˜öS…‚
-Eandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_10hzarm64-v8a CtsSensorTestCases(:Ò·ÈËÀœ³TBÚ·ÈËÀ÷¥”†ƒ
-Eandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_15hzarm64-v8a CtsSensorTestCases(:Ú·ÈË€üâ”Bâ·ÈËÀ­‚š…‚
-Dandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_1hzarm64-v8a CtsSensorTestCases(:â·ÈË€²¿šBê·ÈË€ÔÔ«‡„
-Fandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_200hzarm64-v8a CtsSensorTestCases(:ê·ÈËÀØ‘¬Bò·ÈË€Ù¨Ç†ƒ
-Eandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_25hzarm64-v8a CtsSensorTestCases(:ò·ÈË€Ù¨ÇBú·ÈË€ıË†ƒ
-Eandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_50hzarm64-v8a CtsSensorTestCases(:ú·ÈË€òÃ×B‚¸ÈËÀ‚ü…‚
-Dandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_5hzarm64-v8a CtsSensorTestCases(:‚¸ÈË€‡¹‚BŠ¸ÈË€ê÷Œ‰†
-Handroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_fastestarm64-v8a CtsSensorTestCases(:Š¸ÈËÀî´B’¸ÈË€ zx
-:android.hardware.cts.SingleSensorTests#testGyroscope_100hzarm64-v8a CtsSensorTestCases(:’¸ÈË€ Bš¸ÈË€À–±yw
-9android.hardware.cts.SingleSensorTests#testGyroscope_10hzarm64-v8a CtsSensorTestCases(:š¸ÈËÀÄÓ±B¢¸ÈË€â«Âyw
-9android.hardware.cts.SingleSensorTests#testGyroscope_15hzarm64-v8a CtsSensorTestCases(:¢¸ÈËÀæèÂBª¸ÈË€˜ˆÈxv
-8android.hardware.cts.SingleSensorTests#testGyroscope_1hzarm64-v8a CtsSensorTestCases(:ª¸ÈË€˜ˆÈB²¸ÈËÀµàØzx
-:android.hardware.cts.SingleSensorTests#testGyroscope_200hzarm64-v8a CtsSensorTestCases(:²¸ÈË€ºÙBº¸ÈË€€›îyw
-9android.hardware.cts.SingleSensorTests#testGyroscope_25hzarm64-v8a CtsSensorTestCases(:º¸ÈËÀ„ØîBÂ¸ÈËÀÈ‚‘yw
-9android.hardware.cts.SingleSensorTests#testGyroscope_50hzarm64-v8a CtsSensorTestCases(:Â¸ÈË€Í¿‘BÊ¸ÈË€“½¦wu
-8android.hardware.cts.SingleSensorTests#testGyroscope_5hzarm64-v8a CtsSensorTestCases(:Ê¸ÈË€“½¦BÓ¸ÈË€ï¹4{y
-<android.hardware.cts.SingleSensorTests#testGyroscope_fastestarm64-v8a CtsSensorTestCases(:Ó¸ÈËÀóö4BÛ¸ÈËÀÕƒvt
-6android.hardware.cts.SingleSensorTests#testHeading_1hzarm64-v8a CtsSensorTestCases(:Û¸ÈËÀÕƒBŞ¸ÈËÀÌ–‚}{
-=android.hardware.cts.SingleSensorTests#testHeading_automotivearm64-v8a CtsSensorTestCases(:Ş¸ÈËÀÌ–‚Bá¸ÈË€¿ß€„
-Candroid.hardware.cts.SingleSensorTests#testLinearAcceleration_100hzarm64-v8a CtsSensorTestCases(:á¸ÈËÀÃœBé¸ÈË€áô‘ƒ€
-Bandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_10hzarm64-v8a CtsSensorTestCases(:é¸ÈË€áô‘Bñ¸ÈË€ƒŠ£ƒ€
-Bandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_15hzarm64-v8a CtsSensorTestCases(:ñ¸ÈËÀ‡Ç£Bù¸ÈËÀ©Ü´
-Aandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_1hzarm64-v8a CtsSensorTestCases(:ù¸ÈËÀ©Ü´B¹ÈËÀËñÅ„
-Candroid.hardware.cts.SingleSensorTests#testLinearAcceleration_200hzarm64-v8a CtsSensorTestCases(:¹ÈË€Ğ®ÆB‰¹ÈËÀí†×ƒ€
-Bandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_25hzarm64-v8a CtsSensorTestCases(:‰¹ÈË€òÃ×B‘¹ÈËÀ„Ïôƒ€
-Bandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_50hzarm64-v8a CtsSensorTestCases(:‘¹ÈËÀ„ÏôB™¹ÈË€—Ú‘
-Aandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_5hzarm64-v8a CtsSensorTestCases(:™¹ÈËÀ›—’B¡¹ÈË€®¢¯‹ˆ
-Jandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_100hzarm64-v8a CtsSensorTestCases(:¡¹ÈËÀ²ß¯B¤¹ÈËÀ©å®Š‡
-Iandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_10hzarm64-v8a CtsSensorTestCases(:¤¹ÈËÀ˜»B§¹ÈËÀ˜»Š‡
-Iandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_15hzarm64-v8a CtsSensorTestCases(:§¹ÈË€£Õ»Bª¹ÈË€šÛº‰†
-Handroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_1hzarm64-v8a CtsSensorTestCases(:ª¹ÈËÀ˜»B­¹ÈË€£Õ»‹ˆ
-Jandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_200hzarm64-v8a CtsSensorTestCases(:­¹ÈË€£Õ»B°¹ÈËÀŠÑÆŠ‡
-Iandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_25hzarm64-v8a CtsSensorTestCases(:°¹ÈËÀŠÑÆB³¹ÈËÀ×ÅŠ‡
-Iandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_50hzarm64-v8a CtsSensorTestCases(:³¹ÈË€†”ÆB¶¹ÈË€ôŸÄ‰†
-Handroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_5hzarm64-v8a CtsSensorTestCases(:¶¹ÈËÀøÜÄB¹¹ÈË€àØÏŠ
-Landroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_fastestarm64-v8a CtsSensorTestCases(:¹¹ÈËÀä•ĞB¼¹ÈË€×ŞÎ~|
->android.hardware.cts.SingleSensorTests#testMagneticField_100hzarm64-v8a CtsSensorTestCases(:¼¹ÈË€×ŞÎB¿¹ÈË€ÎäÍ}{
-=android.hardware.cts.SingleSensorTests#testMagneticField_10hzarm64-v8a CtsSensorTestCases(:¿¹ÈË€Ã—ÚBÂ¹ÈËÀµàØ}{
-=android.hardware.cts.SingleSensorTests#testMagneticField_15hzarm64-v8a CtsSensorTestCases(:Â¹ÈË€ºÙBÅ¹ÈËÀ¬æ×|z
-<android.hardware.cts.SingleSensorTests#testMagneticField_1hzarm64-v8a CtsSensorTestCases(:Å¹ÈË€Ş…İBÈ¹ÈË€Õ‹Ü~|
->android.hardware.cts.SingleSensorTests#testMagneticField_200hzarm64-v8a CtsSensorTestCases(:È¹ÈË€Õ‹ÜBË¹ÈËÀĞÎÛ}{
-=android.hardware.cts.SingleSensorTests#testMagneticField_25hzarm64-v8a CtsSensorTestCases(:Ë¹ÈË€Õ‹ÜBÎ¹ÈËÀ¼‡ç}{
-=android.hardware.cts.SingleSensorTests#testMagneticField_50hzarm64-v8a CtsSensorTestCases(:Î¹ÈË€ÁÄçBÑ¹ÈË€¸Êæ|z
-<android.hardware.cts.SingleSensorTests#testMagneticField_5hzarm64-v8a CtsSensorTestCases(:Ñ¹ÈËÀ¼‡çBÔ¹ÈËÀ³æ€~
-@android.hardware.cts.SingleSensorTests#testMagneticField_fastestarm64-v8a CtsSensorTestCases(:Ô¹ÈË€¸ÊæB×¹ÈË€¸Êæ|z
-<android.hardware.cts.SingleSensorTests#testOrientation_100hzarm64-v8a CtsSensorTestCases(:×¹ÈËÀ±ºóBÚ¹ÈËÀÃ®õ{y
-;android.hardware.cts.SingleSensorTests#testOrientation_10hzarm64-v8a CtsSensorTestCases(:Ú¹ÈËÀÃ®õBİ¹ÈË€Èëõ{y
-;android.hardware.cts.SingleSensorTests#testOrientation_15hzarm64-v8a CtsSensorTestCases(:İ¹ÈËÀÌ¨öBà¹ÈË€¿ñôzx
-:android.hardware.cts.SingleSensorTests#testOrientation_1hzarm64-v8a CtsSensorTestCases(:à¹ÈËÀğúBã¹ÈËÀŞœø|z
-<android.hardware.cts.SingleSensorTests#testOrientation_200hzarm64-v8a CtsSensorTestCases(:ã¹ÈË€ãÙøBæ¹ÈËÀŞœø{y
-;android.hardware.cts.SingleSensorTests#testOrientation_25hzarm64-v8a CtsSensorTestCases(:æ¹ÈË€Ï’„Bé¹ÈËÀÊÕƒ{y
-;android.hardware.cts.SingleSensorTests#testOrientation_50hzarm64-v8a CtsSensorTestCases(:é¹ÈË€üôˆBì¹ÈËÀ÷·ˆzx
-:android.hardware.cts.SingleSensorTests#testOrientation_5hzarm64-v8a CtsSensorTestCases(:ì¹ÈË€üôˆBï¹ÈË€éŠ~|
->android.hardware.cts.SingleSensorTests#testOrientation_fastestarm64-v8a CtsSensorTestCases(:ï¹ÈËÀ’¦‹Bò¹ÈË€ İŒyw
-9android.hardware.cts.SingleSensorTests#testPressure_100hzarm64-v8a CtsSensorTestCases(:ò¹ÈËÀ¤šBõ¹ÈËÀ­”xv
-8android.hardware.cts.SingleSensorTests#testPressure_10hzarm64-v8a CtsSensorTestCases(:õ¹ÈË€²ÑBø¹ÈËÀ­”xv
-8android.hardware.cts.SingleSensorTests#testPressure_15hzarm64-v8a CtsSensorTestCases(:ø¹ÈËÀ­”Bû¹ÈË€•™wu
-7android.hardware.cts.SingleSensorTests#testPressure_1hzarm64-v8a CtsSensorTestCases(:û¹ÈË€•™Bş¹ÈË€ƒœ—yw
-9android.hardware.cts.SingleSensorTests#testPressure_200hzarm64-v8a CtsSensorTestCases(:ş¹ÈËÀ‡Ù—BºÈË€ú¡–xv
-8android.hardware.cts.SingleSensorTests#testPressure_25hzarm64-v8a CtsSensorTestCases(:ºÈËÀşŞ–B„ºÈËÀá¡xv
-8android.hardware.cts.SingleSensorTests#testPressure_50hzarm64-v8a CtsSensorTestCases(:„ºÈË€æÚ¡B‡ºÈË€ïÔ¢wu
-7android.hardware.cts.SingleSensorTests#testPressure_5hzarm64-v8a CtsSensorTestCases(:‡ºÈËÀó‘£BŠºÈË€É¤{y
-;android.hardware.cts.SingleSensorTests#testPressure_fastestarm64-v8a CtsSensorTestCases(:ŠºÈËÀ…†¥BºÈËÀ€¦}
-?android.hardware.cts.SingleSensorTests#testRotationVector_100hzarm64-v8a CtsSensorTestCases(:ºÈË€“½¦BºÈËÀ€¦~|
->android.hardware.cts.SingleSensorTests#testRotationVector_10hzarm64-v8a CtsSensorTestCases(:ºÈËÀ€¦B“ºÈË€öû°~|
->android.hardware.cts.SingleSensorTests#testRotationVector_15hzarm64-v8a CtsSensorTestCases(:“ºÈË€öû°B–ºÈËÀèÄ¯}{
-=android.hardware.cts.SingleSensorTests#testRotationVector_1hzarm64-v8a CtsSensorTestCases(:–ºÈËÀèÄ¯B™ºÈËÀÖĞ­}
-?android.hardware.cts.SingleSensorTests#testRotationVector_200hzarm64-v8a CtsSensorTestCases(:™ºÈËÀËƒºBœºÈËÀ¹¸~|
->android.hardware.cts.SingleSensorTests#testRotationVector_25hzarm64-v8a CtsSensorTestCases(:œºÈËÀ¹¸BŸºÈËÀ§›¶~|
->android.hardware.cts.SingleSensorTests#testRotationVector_50hzarm64-v8a CtsSensorTestCases(:ŸºÈË€˜‘ÂB¢ºÈËÀà¿}{
-=android.hardware.cts.SingleSensorTests#testRotationVector_5hzarm64-v8a CtsSensorTestCases(:¢ºÈË€†ÀB¥ºÈËÀïë½
-Aandroid.hardware.cts.SingleSensorTests#testRotationVector_fastestarm64-v8a CtsSensorTestCases(:¥ºÈË€àáÉB¨ºÈËÀÛ¤É{y
-;android.hardware.cts.SingleSensorTests#testSensorPropertiesarm64-v8a CtsSensorTestCases(:¨ºÈË€àáÉB¨ºÈË€àáÉ
-Aandroid.hardware.cts.helpers.SensorCtsHelperTest#testGetFrequencyarm64-v8a CtsSensorTestCases(:¨ºÈË€àáÉB¨ºÈË€àáÉ~|
->android.hardware.cts.helpers.SensorCtsHelperTest#testGetPeriodarm64-v8a CtsSensorTestCases(:¨ºÈË€àáÉB¨ºÈËÀäÊxv
-8android.hardware.cts.helpers.SensorStatsTest#testFlattenarm64-v8a CtsSensorTestCases(:¨ºÈËÀäÊB¨ºÈËÀäÊ›˜
-Zandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testDelaySensorOperationarm64-v8a CtsSensorTestCases(:¨ºÈËÀäÊB©ºÈËÀ÷®š—
-Yandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testFakeSensorOperationarm64-v8a CtsSensorTestCases(:©ºÈË€©Î“B©ºÈËÀïâÃš
-]android.hardware.cts.helpers.sensoroperations.SensorOperationTest#testParallelSensorOperationarm64-v8a CtsSensorTestCases(:©ºÈË€ôŸÄBªºÈËÀ¬Ôc¢Ÿ
-bandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testParallelSensorOperation_failarm64-v8a CtsSensorTestCases(:ªºÈËÀ¡‡pBªºÈË€İÎ¬¦£
-eandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testParallelSensorOperation_timeoutarm64-v8a CtsSensorTestCases(:ªºÈË€İÎ¬B«ºÈË€íï»Ÿœ
-^android.hardware.cts.helpers.sensoroperations.SensorOperationTest#testRepeatingSensorOperationarm64-v8a CtsSensorTestCases(:«ºÈËÀñ¬¼B¬ºÈË€‘Ø¿¤¡
-candroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testRepeatingSensorOperation_failarm64-v8a CtsSensorTestCases(:¬ºÈË€‘Ø¿B¬ºÈËÀ••À 
-_android.hardware.cts.helpers.sensoroperations.SensorOperationTest#testSequentialSensorOperationarm64-v8a CtsSensorTestCases(:¬ºÈË€†‹ÌB­ºÈËÀ¥¶Ï¥¢
-dandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testSequentialSensorOperation_failarm64-v8a CtsSensorTestCases(:­ºÈË€ªóÏB­ºÈË€ªóÏ–“
-Uandroid.hardware.cts.helpers.sensorverification.EventBasicVerificationTest#testVerifyarm64-v8a CtsSensorTestCases(:­ºÈË€ªóÏB­ºÈË€ªóÏœ™
-[android.hardware.cts.helpers.sensorverification.EventGapVerificationTest#testVerify_correctarm64-v8a CtsSensorTestCases(:­ºÈË€ªóÏB­ºÈËÀ®°Ğ›˜
-Zandroid.hardware.cts.helpers.sensorverification.EventGapVerificationTest#testVerify_jitterarm64-v8a CtsSensorTestCases(:­ºÈËÀ®°ĞB­ºÈËÀ®°Ğ£ 
-bandroid.hardware.cts.helpers.sensorverification.EventGapVerificationTest#testVerify_missing_eventsarm64-v8a CtsSensorTestCases(:­ºÈË€Ÿ¦ÜB­ºÈË€Ÿ¦Ü›
-]android.hardware.cts.helpers.sensorverification.EventGapVerificationTest#testVerify_no_eventsarm64-v8a CtsSensorTestCases(:­ºÈËÀ£ãÜB­ºÈËÀ£ãÜ¥¢
-dandroid.hardware.cts.helpers.sensorverification.EventOrderingVerificationTest#testMultipleOutOfOrderarm64-v8a CtsSensorTestCases(:­ºÈËÀ£ãÜB­ºÈËÀ£ãÜ›˜
-Zandroid.hardware.cts.helpers.sensorverification.EventOrderingVerificationTest#testNoEventsarm64-v8a CtsSensorTestCases(:­ºÈËÀ£ãÜB­ºÈËÀ£ãÜ¦£
-eandroid.hardware.cts.helpers.sensorverification.EventOrderingVerificationTest#testSequentialTimestamparm64-v8a CtsSensorTestCases(:­ºÈËÀ£ãÜB­ºÈËÀ£ãÜ£ 
-bandroid.hardware.cts.helpers.sensorverification.EventOrderingVerificationTest#testSingleOutofOrderarm64-v8a CtsSensorTestCases(:­ºÈË€¨ İB­ºÈË€¨ İš
-\android.hardware.cts.helpers.sensorverification.FrequencyVerificationTest#testVerifificationarm64-v8a CtsSensorTestCases(:­ºÈË€¨ İB­ºÈËÀ˜–é˜•
-Wandroid.hardware.cts.helpers.sensorverification.InitialValueVerificationTest#testVerifyarm64-v8a CtsSensorTestCases(:­ºÈËÀ˜–éB­ºÈËÀ˜–éš—
-Yandroid.hardware.cts.helpers.sensorverification.JitterVerificationTest#testCalculateDeltaarm64-v8a CtsSensorTestCases(:­ºÈË€ÓéB­ºÈË€Óé’
-Qandroid.hardware.cts.helpers.sensorverification.JitterVerificationTest#testVerifyarm64-v8a CtsSensorTestCases(:­ºÈË€ÓéB­ºÈË€Óé•’
-Tandroid.hardware.cts.helpers.sensorverification.MagnitudeVerificationTest#testVerifyarm64-v8a CtsSensorTestCases(:­ºÈË€ÓéB­ºÈË€Óéš—
-Yandroid.hardware.cts.helpers.sensorverification.MeanLargerThanVerificationTest#testVerifyarm64-v8a CtsSensorTestCases(:­ºÈË€ÓéB­ºÈË€Óé
-Oandroid.hardware.cts.helpers.sensorverification.MeanVerificationTest#testVerifyarm64-v8a CtsSensorTestCases(:­ºÈË€’†öB­ºÈË€’†öŸœ
-^android.hardware.cts.helpers.sensorverification.OffsetVerificationTest#testMultipleEventVerifyarm64-v8a CtsSensorTestCases(:­ºÈË€’†öB­ºÈË€’†öš
-\android.hardware.cts.helpers.sensorverification.OffsetVerificationTest#testSingleEventVerifyarm64-v8a CtsSensorTestCases(:­ºÈËÀ–ÃöB­ºÈËÀ–Ãöš
-\android.hardware.cts.helpers.sensorverification.StandardDeviationVerificationTest#testVerifyarm64-v8a CtsSensorTestCases(:­ºÈËÀ–ÃöB­ºÈËÀ–Ãö¥¢
-dandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_failarm64-v8a CtsSensorTestCases(:­ºÈËÀ–ÃöB­ºÈËÀ–Ãö¬©
-kandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_jitter_failarm64-v8a CtsSensorTestCases(:­ºÈËÀ–ÃöB­ºÈËÀ‹ö‚¬©
-kandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_jitter_passarm64-v8a CtsSensorTestCases(:­ºÈËÀ‹ö‚B­ºÈËÀ‹ö‚´±
-sandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_missing_events_failarm64-v8a CtsSensorTestCases(:­ºÈËÀ‹ö‚B­ºÈËÀ‹ö‚´±
-sandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_missing_events_passarm64-v8a CtsSensorTestCases(:­ºÈËÀ‹ö‚B­ºÈË€³ƒ¯¬
-nandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_no_events_failarm64-v8a CtsSensorTestCases(:­ºÈË€³ƒB­ºÈË€³ƒ¥¢
-dandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_passarm64-v8a CtsSensorTestCases(:­ºÈË€³ƒB­ºÈË€³ƒ ¢(:ë¥ÈË€‚÷ÚB­ºÈËÀÖÇ³R 
+Fandroid.hardware.cts.SensorAdditionalInfoTest#testSensorAdditionalInfoarm64-v8a CtsSensorTestCases(:êÊ¨Ø€ŠÃ¥BñÊ¨Ø€éÒĞˆ…
+Gandroid.hardware.cts.SensorBatchingFifoTest#testAccelerometerFifoLengtharm64-v8a CtsSensorTestCases(:ñÊ¨Ø€éÒĞBñÊ¨ØÀíÑŠ
+Landroid.hardware.cts.SensorBatchingFifoTest#testGameRotationVectorFifoLengtharm64-v8a CtsSensorTestCases(:ñÊ¨ØÀíÑBñÊ¨ØÀíÑƒ€
+Bandroid.hardware.cts.SensorBatchingFifoTest#testPressureFifoLengtharm64-v8a CtsSensorTestCases(:ñÊ¨ØÀíÑBñÊ¨ØÀíÑŒ‰
+Kandroid.hardware.cts.SensorBatchingFifoTest#testUncalMagnetometerFifoLengtharm64-v8a CtsSensorTestCases(:ñÊ¨ØÀíÑBñÊ¨ØÀíÑ}{
+>android.hardware.cts.SensorBatchingTests#testAccelUncalibratedarm64-v8a CtsSensorTestCases(:ñÊ¨ØÀâÂİB‚Ë¨ØÀúC‹ˆ
+Landroid.hardware.cts.SensorBatchingTests#testAccelUncalibrated_50hz_batchingarm64-v8a CtsSensorTestCases(:‚Ë¨Ø€ÿÚCB’Ë¨Ø€˜öS‰†
+Iandroid.hardware.cts.SensorBatchingTests#testAccelUncalibrated_50hz_flusharm64-v8a CtsSensorTestCases(:’Ë¨ØÀœ³TBšË¨Ø€„¸ÙŒ‰
+Landroid.hardware.cts.SensorBatchingTests#testAccelUncalibrated_fastest_flusharm64-v8a CtsSensorTestCases(:šË¨ØÀô­åB£Ë¨Ø€­â
+Qandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibratedarm64-v8a CtsSensorTestCases(:£Ë¨Ø€­âB³Ë¨ØÀ¼õrŸœ
+_android.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibrated_50hz_batchingarm64-v8a CtsSensorTestCases(:³Ë¨ØÀ¼õrBÃË¨ØÀ²Öµš
+\android.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibrated_50hz_flusharm64-v8a CtsSensorTestCases(:ÃË¨Ø€·“¶BËË¨ØÀœ¼Î£ 
+bandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibrated_fastest_batchingarm64-v8a CtsSensorTestCases(:ËË¨Ø€¡ùÎBÛË¨Ø€’†ö 
+_android.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxesUncalibrated_fastest_flusharm64-v8a CtsSensorTestCases(:ÛË¨Ø€’†öBãË¨Ø€áı‹”‘
+Sandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxes_50hz_batchingarm64-v8a CtsSensorTestCases(:ãË¨Ø€áı‹BóË¨ØÀÑó—‘
+Pandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxes_50hz_flusharm64-v8a CtsSensorTestCases(:óË¨ØÀÑó—BûË¨ØÀ“ËÇ—”
+Vandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxes_fastest_batchingarm64-v8a CtsSensorTestCases(:ûË¨Ø€˜ˆÈB‹Ì¨Ø€¬Ø¶”‘
+Sandroid.hardware.cts.SensorBatchingTests#testAccelerometerLimitedAxes_fastest_flusharm64-v8a CtsSensorTestCases(:‹Ì¨ØÀ°•·B“Ì¨Ø€éÛÊ—”
+Wandroid.hardware.cts.SensorBatchingTests#testAccelerometerUncalibrated_fastest_batchingarm64-v8a CtsSensorTestCases(:“Ì¨Ø€éÛÊB¤Ì¨Ø€‡§‡„
+Handroid.hardware.cts.SensorBatchingTests#testAccelerometer_50hz_batchingarm64-v8a CtsSensorTestCases(:¤Ì¨ØÀ‹äB´Ì¨ØÀ¿í!…‚
+Eandroid.hardware.cts.SensorBatchingTests#testAccelerometer_50hz_flusharm64-v8a CtsSensorTestCases(:´Ì¨Ø€Äª"B¼Ì¨Ø€ØúŒ‰
+Kandroid.hardware.cts.SensorBatchingTests#testAccelerometer_fastest_batchingarm64-v8a CtsSensorTestCases(:¼Ì¨ØÀÜ·‘BÌÌ¨ØÀß¸º‰†
+Handroid.hardware.cts.SensorBatchingTests#testAccelerometer_fastest_flusharm64-v8a CtsSensorTestCases(:ÌÌ¨ØÀß¸ºBÔÌ¨ØÀ–Ìğ‹
+Mandroid.hardware.cts.SensorBatchingTests#testGameRotationVector_50hz_batchingarm64-v8a CtsSensorTestCases(:ÔÌ¨Ø€›‰ñBäÌ¨Ø€Ï’„‹ˆ
+Jandroid.hardware.cts.SensorBatchingTests#testGameRotationVector_50hz_flusharm64-v8a CtsSensorTestCases(:äÌ¨Ø€Ï’„BìÌ¨Ø€²Ñ‘
+Pandroid.hardware.cts.SensorBatchingTests#testGameRotationVector_fastest_batchingarm64-v8a CtsSensorTestCases(:ìÌ¨Ø€§„›BüÌ¨Ø€³ÿÄŠ
+Mandroid.hardware.cts.SensorBatchingTests#testGameRotationVector_fastest_flusharm64-v8a CtsSensorTestCases(:üÌ¨ØÀ·¼ÅB…Í¨Ø€¤è“
+Tandroid.hardware.cts.SensorBatchingTests#testGeomagneticRotationVector_50hz_batchingarm64-v8a CtsSensorTestCases(:…Í¨ØÀ¨¥B…Í¨ØÀ¨¥
+Qandroid.hardware.cts.SensorBatchingTests#testGeomagneticRotationVector_50hz_flusharm64-v8a CtsSensorTestCases(:…Í¨ØÀ¨¥B…Í¨Ø€­â–“
+Wandroid.hardware.cts.SensorBatchingTests#testGeomagneticRotationVector_fastest_batchingarm64-v8a CtsSensorTestCases(:…Í¨Ø€­âB…Í¨Ø€­â“
+Tandroid.hardware.cts.SensorBatchingTests#testGeomagneticRotationVector_fastest_flusharm64-v8a CtsSensorTestCases(:…Í¨Ø€­âB…Í¨ØÀØ€~
+Bandroid.hardware.cts.SensorBatchingTests#testGravity_50hz_batchingarm64-v8a CtsSensorTestCases(:…Í¨Ø€¢•B•Í¨Ø€ÔË1~|
+?android.hardware.cts.SensorBatchingTests#testGravity_50hz_flusharm64-v8a CtsSensorTestCases(:•Í¨ØÀØˆ2BÍ¨Ø€ñ•¡†ƒ
+Eandroid.hardware.cts.SensorBatchingTests#testGravity_fastest_batchingarm64-v8a CtsSensorTestCases(:Í¨Ø€æÈ­B­Í¨ØÀÁÒˆƒ€
+Bandroid.hardware.cts.SensorBatchingTests#testGravity_fastest_flusharm64-v8a CtsSensorTestCases(:­Í¨Ø€Æ‰BµÍ¨ØÀñ¾°›˜
+[android.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxesUncalibrated_50hz_batchingarm64-v8a CtsSensorTestCases(:µÍ¨Ø€öû°BÆÍ¨Ø€õ²—”
+Xandroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxesUncalibrated_50hz_flusharm64-v8a CtsSensorTestCases(:ÆÍ¨Ø€êåBÎÍ¨ØÀŠ¿R›
+^android.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxesUncalibrated_fastest_batchingarm64-v8a CtsSensorTestCases(:ÎÍ¨Ø€üRBŞÍ¨ØÀ“ÂÍœ™
+[android.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxesUncalibrated_fastest_flusharm64-v8a CtsSensorTestCases(:ŞÍ¨ØÀ“ÂÍBæÍ¨Ø€²Ú
+Oandroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxes_50hz_batchingarm64-v8a CtsSensorTestCases(:æÍ¨Ø€‚åæBöÍ¨Ø€ßª™Š
+Landroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxes_50hz_flusharm64-v8a CtsSensorTestCases(:öÍ¨Ø€ßª™BşÍ¨ØÀÄÓ±“
+Randroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxes_fastest_batchingarm64-v8a CtsSensorTestCases(:şÍ¨Ø€É²BÎ¨ØÀ¾ÚÙ
+Oandroid.hardware.cts.SensorBatchingTests#testGyroscopeLimitedAxes_fastest_flusharm64-v8a CtsSensorTestCases(:Î¨Ø€Ã—ÚB–Î¨ØÀûİí‘
+Pandroid.hardware.cts.SensorBatchingTests#testGyroscopeUncalibrated_50hz_batchingarm64-v8a CtsSensorTestCases(:–Î¨ØÀûİíB¦Î¨Ø€¥±¨Š
+Mandroid.hardware.cts.SensorBatchingTests#testGyroscopeUncalibrated_50hz_flusharm64-v8a CtsSensorTestCases(:¦Î¨ØÀ©î¨B¯Î¨ØÀ†™m“
+Sandroid.hardware.cts.SensorBatchingTests#testGyroscopeUncalibrated_fastest_batchingarm64-v8a CtsSensorTestCases(:¯Î¨Ø€‹ÖmB¿Î¨ØÀê„‘
+Pandroid.hardware.cts.SensorBatchingTests#testGyroscopeUncalibrated_fastest_flusharm64-v8a CtsSensorTestCases(:¿Î¨Ø€¢§…BÇÎ¨ØÀ§›¶ƒ€
+Dandroid.hardware.cts.SensorBatchingTests#testGyroscope_50hz_batchingarm64-v8a CtsSensorTestCases(:ÇÎ¨Ø€¬Ø¶B
+ØÎ¨ØÀ„=}
+Aandroid.hardware.cts.SensorBatchingTests#testGyroscope_50hz_flusharm64-v8a CtsSensorTestCases(:
+ØÎ¨Ø€‰zBàÎ¨ØÀ‚ó‡ˆ…
+Gandroid.hardware.cts.SensorBatchingTests#testGyroscope_fastest_batchingarm64-v8a CtsSensorTestCases(:àÎ¨Ø€‡°ˆBğÎ¨ØÀÁ…‚
+Dandroid.hardware.cts.SensorBatchingTests#testGyroscope_fastest_flusharm64-v8a CtsSensorTestCases(:ğÎ¨Ø€£ÌÁBøÎ¨ØÀ–Ìğ‹
+Mandroid.hardware.cts.SensorBatchingTests#testLinearAcceleration_50hz_batchingarm64-v8a CtsSensorTestCases(:øÎ¨Ø€›‰ñBˆÏ¨Ø€ê€‡Š‡
+Jandroid.hardware.cts.SensorBatchingTests#testLinearAcceleration_50hz_flusharm64-v8a CtsSensorTestCases(:ˆÏ¨ØÀî½‡B‘Ï¨ØÀå¨Œ
+Pandroid.hardware.cts.SensorBatchingTests#testLinearAcceleration_fastest_batchingarm64-v8a CtsSensorTestCases(:‘Ï¨Ø€êåB¡Ï¨Ø€·Š<Š
+Mandroid.hardware.cts.SensorBatchingTests#testLinearAcceleration_fastest_flusharm64-v8a CtsSensorTestCases(:¡Ï¨ØÀ»Ç<B©Ï¨ØÀàæğ•’
+Tandroid.hardware.cts.SensorBatchingTests#testMagneticFieldUncalibrated_50hz_batchingarm64-v8a CtsSensorTestCases(:©Ï¨Ø€å£ñB©Ï¨Ø€å£ñ’
+Qandroid.hardware.cts.SensorBatchingTests#testMagneticFieldUncalibrated_50hz_flusharm64-v8a CtsSensorTestCases(:©Ï¨Ø€å£ñB©Ï¨ØÀéàñ˜•
+Wandroid.hardware.cts.SensorBatchingTests#testMagneticFieldUncalibrated_fastest_batchingarm64-v8a CtsSensorTestCases(:©Ï¨ØÀéàñB©Ï¨ØÀéàñ•’
+Tandroid.hardware.cts.SensorBatchingTests#testMagneticFieldUncalibrated_fastest_flusharm64-v8a CtsSensorTestCases(:©Ï¨ØÀéàñB©Ï¨ØÀéàñ‰†
+Handroid.hardware.cts.SensorBatchingTests#testMagneticField_50hz_batchingarm64-v8a CtsSensorTestCases(:©Ï¨ØÀéàñB©Ï¨ØÀéàñ†ƒ
+Eandroid.hardware.cts.SensorBatchingTests#testMagneticField_50hz_flusharm64-v8a CtsSensorTestCases(:©Ï¨ØÀéàñB©Ï¨ØÀŞ“şŒ‰
+Kandroid.hardware.cts.SensorBatchingTests#testMagneticField_fastest_batchingarm64-v8a CtsSensorTestCases(:©Ï¨ØÀŞ“şB©Ï¨ØÀŞ“ş‰†
+Handroid.hardware.cts.SensorBatchingTests#testMagneticField_fastest_flusharm64-v8a CtsSensorTestCases(:©Ï¨ØÀŞ“şB©Ï¨Ø€ãĞş‡„
+Fandroid.hardware.cts.SensorBatchingTests#testOrientation_50hz_batchingarm64-v8a CtsSensorTestCases(:©Ï¨Ø€ãĞşB©Ï¨Ø€ãĞş„
+Candroid.hardware.cts.SensorBatchingTests#testOrientation_50hz_flusharm64-v8a CtsSensorTestCases(:©Ï¨Ø€ãĞşB©Ï¨Ø€ãĞşŠ‡
+Iandroid.hardware.cts.SensorBatchingTests#testOrientation_fastest_batchingarm64-v8a CtsSensorTestCases(:©Ï¨Ø€ãĞşB©Ï¨Ø€ãĞş‡„
+Fandroid.hardware.cts.SensorBatchingTests#testOrientation_fastest_flusharm64-v8a CtsSensorTestCases(:©Ï¨Ø€ãĞşB©Ï¨Ø€Øƒ‹„
+Candroid.hardware.cts.SensorBatchingTests#testPressure_50hz_batchingarm64-v8a CtsSensorTestCases(:©Ï¨Ø€Øƒ‹B©Ï¨Ø€Øƒ‹€~
+@android.hardware.cts.SensorBatchingTests#testPressure_50hz_flusharm64-v8a CtsSensorTestCases(:©Ï¨Ø€Øƒ‹B©Ï¨ØÀÜÀ‹‡„
+Fandroid.hardware.cts.SensorBatchingTests#testPressure_fastest_batchingarm64-v8a CtsSensorTestCases(:©Ï¨ØÀÜÀ‹B©Ï¨ØÀÜÀ‹„
+Candroid.hardware.cts.SensorBatchingTests#testPressure_fastest_flusharm64-v8a CtsSensorTestCases(:©Ï¨ØÀÜÀ‹B©Ï¨ØÀÜÀ‹Š‡
+Iandroid.hardware.cts.SensorBatchingTests#testRotationVector_50hz_batchingarm64-v8a CtsSensorTestCases(:©Ï¨ØÀÜÀ‹B©Ï¨ØÀÜÀ‹‡„
+Fandroid.hardware.cts.SensorBatchingTests#testRotationVector_50hz_flusharm64-v8a CtsSensorTestCases(:©Ï¨ØÀÜÀ‹B©Ï¨ØÀÑó—Š
+Landroid.hardware.cts.SensorBatchingTests#testRotationVector_fastest_batchingarm64-v8a CtsSensorTestCases(:©Ï¨ØÀÑó—B©Ï¨ØÀÑó—Š‡
+Iandroid.hardware.cts.SensorBatchingTests#testRotationVector_fastest_flusharm64-v8a CtsSensorTestCases(:©Ï¨Ø€Ö°˜B©Ï¨Ø€Ö°˜ˆ…
+Gandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemFastarm64-v8a CtsSensorTestCases(:©Ï¨Ø€Ö°˜B±Ï¨Ø€¾Ã¾Œ
+Nandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemFastUidIdlearm64-v8a CtsSensorTestCases(:±Ï¨Ø€¾Ã¾B¾Ï¨ØÀñ¾°Š‡
+Iandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemNormalarm64-v8a CtsSensorTestCases(:¾Ï¨Ø€öû°BÆÏ¨Ø€ı¢¿
+Pandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemNormalUidIdlearm64-v8a CtsSensorTestCases(:ÆÏ¨ØÀà¿BÔÏ¨Ø€Œû)Š‡
+Kandroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemVeryFastarm64-v8a CtsSensorTestCases(:ÔÏ¨ØÀ¸*BÔÏ¨Ø€®6‘
+Randroid.hardware.cts.SensorDirectReportTest#testAccelerometerAshmemVeryFastUidIdlearm64-v8a CtsSensorTestCases(:ÔÏ¨ØÀ…ë6BÔÏ¨ØÀæÖN‹
+Oandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferFastarm64-v8a CtsSensorTestCases(:ÔÏ¨Ø€ë“OBÔÏ¨ØÀÛ‰[•’
+Vandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferFastUidIdlearm64-v8a CtsSensorTestCases(:ÔÏ¨ØÀĞ¼gBÔÏ¨ØÀĞ¼g
+Qandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferNormalarm64-v8a CtsSensorTestCases(:ÔÏ¨ØÀÅïsBÔÏ¨ØÀÅïs˜•
+Xandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferNormalUidIdlearm64-v8a CtsSensorTestCases(:ÔÏ¨Ø€¶åBÔÏ¨ØÀº¢€”‘
+Sandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferVeryFastarm64-v8a CtsSensorTestCases(:ÔÏ¨Ø€«˜ŒBÔÏ¨Ø€ Ë˜›˜
+Zandroid.hardware.cts.SensorDirectReportTest#testAccelerometerHardwareBufferVeryFastUidIdlearm64-v8a CtsSensorTestCases(:ÔÏ¨Ø€ Ë˜BÔÏ¨Ø€•ş¤„
+Candroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemFastarm64-v8a CtsSensorTestCases(:ÔÏ¨Ø€•ş¤BÜÏ¨ØÀŠÈÌ‹ˆ
+Jandroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemFastUidIdlearm64-v8a CtsSensorTestCases(:ÜÏ¨Ø€…ÍBéÏ¨ØÀê„†ƒ
+Eandroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemNormalarm64-v8a CtsSensorTestCases(:éÏ¨Ø€¢§…BñÏ¨Ø€•‡ŸŠ
+Landroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemNormalUidIdlearm64-v8a CtsSensorTestCases(:ñÏ¨ØÀ™ÄŸBşÏ¨ØÀ†«áˆ…
+Gandroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemVeryFastarm64-v8a CtsSensorTestCases(:şÏ¨ØÀ†«áBşÏ¨ØÀûİíŒ
+Nandroid.hardware.cts.SensorDirectReportTest#testGyroscopeAshmemVeryFastUidIdlearm64-v8a CtsSensorTestCases(:şÏ¨ØÀûİíBşÏ¨Ø€á††Œ‰
+Kandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferFastarm64-v8a CtsSensorTestCases(:şÏ¨Ø€á††BşÏ¨ØÀÑü‘“
+Randroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferFastUidIdlearm64-v8a CtsSensorTestCases(:şÏ¨Ø€Ö¹’BşÏ¨ØÀÆ¯‹
+Mandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferNormalarm64-v8a CtsSensorTestCases(:şÏ¨Ø€ËìBşÏ¨ØÀ»âª•’
+Tandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferNormalUidIdlearm64-v8a CtsSensorTestCases(:şÏ¨ØÀ»âªBşÏ¨ØÀ°•·
+Oandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferVeryFastarm64-v8a CtsSensorTestCases(:şÏ¨ØÀ°•·BşÏ¨ØÀ¥ÈÃ—”
+Vandroid.hardware.cts.SensorDirectReportTest#testGyroscopeHardwareBufferVeryFastUidIdlearm64-v8a CtsSensorTestCases(:şÏ¨Ø€–¾ÏBşÏ¨Ø€‹ñÛ‡„
+Gandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemFastarm64-v8a CtsSensorTestCases(:şÏ¨Ø€‹ñÛBÿÏ¨ØÀçû
+Š
+Nandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemFastUidIdlearm64-v8a CtsSensorTestCases(:ÿÏ¨Ø€ì¸BÿÏ¨ØÀÜ®ˆ…
+Iandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemNormalarm64-v8a CtsSensorTestCases(:ÿÏ¨Ø€áëBÿÏ¨ØÀÑá#Œ
+Pandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemNormalUidIdlearm64-v8a CtsSensorTestCases(:ÿÏ¨ØÀÑá#BÿÏ¨ØÀÆ”0Š‡
+Kandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemVeryFastarm64-v8a CtsSensorTestCases(:ÿÏ¨ØÀÆ”0BÿÏ¨Ø€·Š<‘
+Randroid.hardware.cts.SensorDirectReportTest#testMagneticFieldAshmemVeryFastUidIdlearm64-v8a CtsSensorTestCases(:ÿÏ¨ØÀ»Ç<BÿÏ¨ØÀœ³T‹
+Oandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferFastarm64-v8a CtsSensorTestCases(:ÿÏ¨Ø€¡ğTBÿÏ¨ØÀ‘æ`•’
+Vandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferFastUidIdlearm64-v8a CtsSensorTestCases(:ÿÏ¨ØÀ†™mBÿÏ¨Ø€÷y‘
+Qandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferNormalarm64-v8a CtsSensorTestCases(:ÿÏ¨ØÀûËyBÿÏ¨Ø€ìÁ…™–
+Xandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferNormalUidIdlearm64-v8a CtsSensorTestCases(:ÿÏ¨Ø€ìÁ…BÿÏ¨Ø€áô‘”‘
+Sandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferVeryFastarm64-v8a CtsSensorTestCases(:ÿÏ¨Ø€áô‘BÿÏ¨Ø€Ö§›˜
+Zandroid.hardware.cts.SensorDirectReportTest#testMagneticFieldHardwareBufferVeryFastUidIdlearm64-v8a CtsSensorTestCases(:ÿÏ¨Ø€Ö§BÿÏ¨ØÀÆª‡„
+Fandroid.hardware.cts.SensorDirectReportTest#testSharedMemoryAllocationarm64-v8a CtsSensorTestCases(:ÿÏ¨ØÀ»Ğ¶BÿÏ¨ØÀ°ƒÃ~|
+>android.hardware.cts.SensorHeadTrackerTest#testAddSecondSensorarm64-v8a CtsSensorTestCases(:ÿÏ¨ØÀ°ƒÃBÿÏ¨Ø€÷—ó}
+?android.hardware.cts.SensorHeadTrackerTest#testArrayOfSixFloatsarm64-v8a CtsSensorTestCases(:ÿÏ¨Ø€÷—óBÿÏ¨ØÀ½¬£‰†
+Handroid.hardware.cts.SensorHeadTrackerTest#testDisconnectionReconnectionarm64-v8a CtsSensorTestCases(:ÿÏ¨ØÀ½¬£BÿÏ¨Ø€„ÁÓ|z
+<android.hardware.cts.SensorHeadTrackerTest#testDiscontinuityarm64-v8a CtsSensorTestCases(:ÿÏ¨ØÀˆşÓBÿÏ¨Ø€Ï’„‘
+Pandroid.hardware.cts.SensorHeadTrackerTest#testIsDynamicSensorDiscoverySupportedarm64-v8a CtsSensorTestCases(:ÿÏ¨Ø€Ï’„BÿÏ¨ØÀö’Ì“
+Sandroid.hardware.cts.SensorHeadTrackerTest#testIsNotDynamicSensorDiscoverySupportedarm64-v8a CtsSensorTestCases(:ÿÏ¨Ø€ûÏÌB€Ğ¨Ø€ÿÚCŒ‰
+Landroid.hardware.cts.SensorHeadTrackerTest#testRegisterDynamicSensorCallbackarm64-v8a CtsSensorTestCases(:€Ğ¨Ø€ÿÚCB€Ğ¨Ø€íï»
+Aandroid.hardware.cts.SensorHeadTrackerTest#testSensorManagerFlusharm64-v8a CtsSensorTestCases(:€Ğ¨ØÀİåÇB€Ğ¨ØÀ¬æ×“
+Randroid.hardware.cts.SensorIntegrationTests#testAccelerometerAccelerometerStoppingarm64-v8a CtsSensorTestCases(:€Ğ¨ØÀ¡™äB„Ğ¨Ø€ß³“Œ
+Nandroid.hardware.cts.SensorIntegrationTests#testAccelerometerGyroscopeStoppingarm64-v8a CtsSensorTestCases(:„Ğ¨Ø€ß³“BˆĞ¨Ø€ÀŸ«©¦
+handroid.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesAccelerometerLimitedAxesStoppingarm64-v8a CtsSensorTestCases(:ˆĞ¨ØÀÄÜ«BŒĞ¨Ø€³ÿÄ£ 
+dandroid.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesGyroscopeLimitedAxesStoppingarm64-v8a CtsSensorTestCases(:ŒĞ¨Ø€³ÿÄB
+‘Ğ¨ØÀ„=›˜
+]android.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesMagneticFieldStoppingarm64-v8a CtsSensorTestCases(:
+‘Ğ¨ØÀ„=B”Ğ¨Ø€ÑÊš
+^android.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesReconfigureWhileActivearm64-v8a CtsSensorTestCases(:”Ğ¨ØÀÕ‡	B›Ğ¨ØÀ¯Ì©¦
+jandroid.hardware.cts.SensorIntegrationTests#testAccelerometerLimitedAxesUncalibratedReconfigureWhileActivearm64-v8a CtsSensorTestCases(:›Ğ¨Ø€´‰B¢Ğ¨ØÀõÉ'‘
+Randroid.hardware.cts.SensorIntegrationTests#testAccelerometerMagneticFieldStoppingarm64-v8a CtsSensorTestCases(:¢Ğ¨ØÀ¢¬,B¥Ğ¨Ø€Œû)’
+Sandroid.hardware.cts.SensorIntegrationTests#testAccelerometerReconfigureWhileActivearm64-v8a CtsSensorTestCases(:¥Ğ¨ØÀ¸*B¬Ğ¨ØÀÖµ?—”
+Xandroid.hardware.cts.SensorIntegrationTests#testGameRotationVectorReconfigureWhileActivearm64-v8a CtsSensorTestCases(:¬Ğ¨ØÀÖµ?B³Ğ¨ØÀ“¹S›
+_android.hardware.cts.SensorIntegrationTests#testGeomagneticRotationVectorReconfigureWhileActivearm64-v8a CtsSensorTestCases(:³Ğ¨Ø€˜öSB¶Ğ¨Ø€ı‡QŒ‰
+Mandroid.hardware.cts.SensorIntegrationTests#testGravityReconfigureWhileActivearm64-v8a CtsSensorTestCases(:¶Ğ¨Ø€ı‡QB½Ğ¨ØÀµÎdŠ
+Nandroid.hardware.cts.SensorIntegrationTests#testGyroscopeAccelerometerStoppingarm64-v8a CtsSensorTestCases(:½Ğ¨Ø€º‹eBÁĞ¨ØÀŸ´}Š‡
+Jandroid.hardware.cts.SensorIntegrationTests#testGyroscopeGyroscopeStoppingarm64-v8a CtsSensorTestCases(:ÁĞ¨Ø€¤ñ}BÅĞ¨ØÀá‹­¥¢
+dandroid.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesAccelerometerLimitedAxesStoppingarm64-v8a CtsSensorTestCases(:ÅĞ¨Ø€æÈ­BÉĞ¨Ø€Ù¨Ç¡
+`android.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesGyroscopeLimitedAxesStoppingarm64-v8a CtsSensorTestCases(:ÉĞ¨ØÀİåÇBÍĞ¨ØÀµ×Şš—
+Yandroid.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesMagneticFieldStoppingarm64-v8a CtsSensorTestCases(:ÍĞ¨Ø€º”ßBĞĞ¨Ø€¨ İ›˜
+Zandroid.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesReconfigureWhileActivearm64-v8a CtsSensorTestCases(:ĞĞ¨ØÀ¬İİB×Ğ¨ØÀéàñ§¤
+fandroid.hardware.cts.SensorIntegrationTests#testGyroscopeLimitedAxesUncalibratedReconfigureWhileActivearm64-v8a CtsSensorTestCases(:×Ğ¨ØÀéàñBŞĞ¨ØÀº«úŒ
+Nandroid.hardware.cts.SensorIntegrationTests#testGyroscopeMagneticFieldStoppingarm64-v8a CtsSensorTestCases(:ŞĞ¨Ø€«¡†BáĞ¨ØÀ¦ä…
+Oandroid.hardware.cts.SensorIntegrationTests#testGyroscopeReconfigureWhileActivearm64-v8a CtsSensorTestCases(:áĞ¨Ø€«¡†BèĞ¨ØÀ’‘™–
+Xandroid.hardware.cts.SensorIntegrationTests#testLinearAccelerationReconfigureWhileActivearm64-v8a CtsSensorTestCases(:èĞ¨ØÀ‡ĞBïĞ¨Ø€øÅ©›
+]android.hardware.cts.SensorIntegrationTests#testMagneticFieldAccelerometerLimitedAxesStoppingarm64-v8a CtsSensorTestCases(:ïĞ¨ØÀü‚ªBòĞ¨Ø€Àª“
+Randroid.hardware.cts.SensorIntegrationTests#testMagneticFieldAccelerometerStoppingarm64-v8a CtsSensorTestCases(:òĞ¨ØÀ…ıªBõĞ¨Ø€ïË¨š—
+Yandroid.hardware.cts.SensorIntegrationTests#testMagneticFieldGyroscopeLimitedAxesStoppingarm64-v8a CtsSensorTestCases(:õĞ¨Ø€äş´BøĞ¨ØÀ²ß¯Œ
+Nandroid.hardware.cts.SensorIntegrationTests#testMagneticFieldGyroscopeStoppingarm64-v8a CtsSensorTestCases(:øĞ¨Ø€·œ°BûĞ¨ØÀ•º“
+Randroid.hardware.cts.SensorIntegrationTests#testMagneticFieldMagneticFieldStoppingarm64-v8a CtsSensorTestCases(:ûĞ¨Ø€šÛºBşĞ¨ØÀú¯·”‘
+Sandroid.hardware.cts.SensorIntegrationTests#testMagneticFieldReconfigureWhileActivearm64-v8a CtsSensorTestCases(:şĞ¨ØÀú¯·BÑ¨Ø€Ç½¿’
+Qandroid.hardware.cts.SensorIntegrationTests#testOrientationReconfigureWhileActivearm64-v8a CtsSensorTestCases(:Ñ¨ØÀËú¿B„Ñ¨ØÀ°Œ½Œ
+Nandroid.hardware.cts.SensorIntegrationTests#testPressureReconfigureWhileActivearm64-v8a CtsSensorTestCases(:„Ñ¨ØÀ°Œ½B‡Ñ¨Ø€Ç•’
+Tandroid.hardware.cts.SensorIntegrationTests#testRotationVectorReconfigureWhileActivearm64-v8a CtsSensorTestCases(:‡Ñ¨ØÀ“ËÇBŠÑ¨ØÀøÜÄƒ€
+Bandroid.hardware.cts.SensorIntegrationTests#testSensorsMovingRatesarm64-v8a CtsSensorTestCases(:ŠÑ¨Ø€ı™ÅBÑ¨Ø€àØÏŠ‡
+Iandroid.hardware.cts.SensorIntegrationTests#testSensorsWithSeveralClientsarm64-v8a CtsSensorTestCases(:Ñ¨Ø€àØÏBÑ¨Ø€¨©× 
+_android.hardware.cts.SensorIntegrationTests#testUncalibratedAccelerometerReconfigureWhileActivearm64-v8a CtsSensorTestCases(:Ñ¨Ø€¨©×B—Ñ¨Ø€Ü²êœ™
+[android.hardware.cts.SensorIntegrationTests#testUncalibratedGyroscopeReconfigureWhileActivearm64-v8a CtsSensorTestCases(:—Ñ¨Ø€Ü²êBÑ¨ØÀùŠû 
+_android.hardware.cts.SensorIntegrationTests#testUncalibratedMagneticFieldReconfigureWhileActivearm64-v8a CtsSensorTestCases(:Ñ¨Ø€şÇûB¡Ñ¨Ø€Ñåö|z
+<android.hardware.cts.SensorManagerStaticTest#testGetAltitudearm64-v8a CtsSensorTestCases(:¡Ñ¨ØÀÁÛ‚B¡Ñ¨Ø€Æ˜ƒ}
+?android.hardware.cts.SensorManagerStaticTest#testGetAngleChangearm64-v8a CtsSensorTestCases(:¡Ñ¨Ø€Æ˜ƒB¡Ñ¨ØÀ¶}
+?android.hardware.cts.SensorManagerStaticTest#testGetInclinationarm64-v8a CtsSensorTestCases(:¡Ñ¨Ø€»ËB¡Ñ¨Ø€»Ë}
+?android.hardware.cts.SensorManagerStaticTest#testGetOrientationarm64-v8a CtsSensorTestCases(:¡Ñ¨Ø€»ËB¡Ñ¨ØÀ«Á›‰†
+Handroid.hardware.cts.SensorManagerStaticTest#testGetQuaternionFromVectorarm64-v8a CtsSensorTestCases(:¡Ñ¨Ø€°ş›B¡Ñ¨Ø€°ş›ƒ€
+Bandroid.hardware.cts.SensorManagerStaticTest#testGetRotationMatrixarm64-v8a CtsSensorTestCases(:¡Ñ¨ØÀ ô§B¡Ñ¨ØÀ•§´Š
+Landroid.hardware.cts.SensorManagerStaticTest#testGetRotationMatrixFromVectorarm64-v8a CtsSensorTestCases(:¡Ñ¨ØÀ•§´B¡Ñ¨ØÀ•§´‡„
+Fandroid.hardware.cts.SensorManagerStaticTest#testRemapCoordinateSystemarm64-v8a CtsSensorTestCases(:¡Ñ¨ØÀ•§´B¡Ñ¨ØÀŠÚÀom
+0android.hardware.cts.SensorNativeTest#testNativearm64-v8a CtsSensorTestCases(:¡Ñ¨ØÀŠÚÀB¨Ñ¨ØÀÜ®ˆ…
+Iandroid.hardware.cts.SensorParameterRangeTest#testAccelerometerFifoLengtharm64-v8a CtsSensorTestCases(:¨Ñ¨Ø€áëB¨Ñ¨Ø€áëƒ€
+Dandroid.hardware.cts.SensorParameterRangeTest#testAccelerometerRangearm64-v8a CtsSensorTestCases(:¨Ñ¨Ø€áëB¨Ñ¨ØÀÑá#~|
+@android.hardware.cts.SensorParameterRangeTest#testGyroscopeRangearm64-v8a CtsSensorTestCases(:¨Ñ¨Ø€Ö$B¨Ñ¨Ø€Ö$
+Candroid.hardware.cts.SensorParameterRangeTest#testMagnetometerRangearm64-v8a CtsSensorTestCases(:¨Ñ¨Ø€Ö$B¨Ñ¨Ø€Ö$ƒ€
+Dandroid.hardware.cts.SensorParameterRangeTest#testPressureFifoLengtharm64-v8a CtsSensorTestCases(:¨Ñ¨Ø€Ö$B¨Ñ¨ØÀÚÛ$}{
+?android.hardware.cts.SensorParameterRangeTest#testPressureRangearm64-v8a CtsSensorTestCases(:¨Ñ¨ØÀÚÛ$B¨Ñ¨ØÀÚÛ$„
+Eandroid.hardware.cts.SensorParameterRangeTest#testProximityFifoLengtharm64-v8a CtsSensorTestCases(:¨Ñ¨ØÀÚÛ$B¨Ñ¨ØÀÚÛ$~|
+@android.hardware.cts.SensorParameterRangeTest#testStaticSensorIdarm64-v8a CtsSensorTestCases(:¨Ñ¨ØÀÚÛ$B¨Ñ¨ØÀÚÛ$‡„
+Handroid.hardware.cts.SensorParameterRangeTest#testStepDetectorFifoLengtharm64-v8a CtsSensorTestCases(:¨Ñ¨ØÀÏ1B¨Ñ¨ØÀÏ1Œ‰
+Mandroid.hardware.cts.SensorParameterRangeTest#testUncalMagnetometerFifoLengtharm64-v8a CtsSensorTestCases(:¨Ñ¨ØÀÏ1B¨Ñ¨ØÀÏ1‹
+Oandroid.hardware.cts.SensorSupportTest#testGameRotationVectorInputSensorSupportarm64-v8a CtsSensorTestCases(:¨Ñ¨ØÀÏ1B¨Ñ¨Ø€ÔË1•’
+Vandroid.hardware.cts.SensorSupportTest#testGeomagneticRotationVectorInputSensorSupportarm64-v8a CtsSensorTestCases(:¨Ñ¨Ø€ÔË1B¨Ñ¨Ø€ÔË1ƒ€
+Dandroid.hardware.cts.SensorSupportTest#testGravityInputSensorSupportarm64-v8a CtsSensorTestCases(:¨Ñ¨Ø€ÔË1B¨Ñ¨Ø€ÔË1‹
+Oandroid.hardware.cts.SensorSupportTest#testLinearAccelerationInputSensorSupportarm64-v8a CtsSensorTestCases(:¨Ñ¨Ø€ÔË1B¨Ñ¨Ø€ÔË1Š‡
+Kandroid.hardware.cts.SensorSupportTest#testRotationVectorInputSensorSupportarm64-v8a CtsSensorTestCases(:¨Ñ¨Ø€ÔË1B¨Ñ¨Ø€Éş=‡„
+Handroid.hardware.cts.SensorSupportTest#testStepCounterInputSensorSupportarm64-v8a CtsSensorTestCases(:¨Ñ¨Ø€Éş=B¨Ñ¨Ø€Éş=ˆ…
+Iandroid.hardware.cts.SensorSupportTest#testStepDetectorInputSensorSupportarm64-v8a CtsSensorTestCases(:¨Ñ¨Ø€Éş=B¨Ñ¨Ø€Éş=~|
+@android.hardware.cts.SensorSupportTest#testSupportsAccelerometerarm64-v8a CtsSensorTestCases(:¨Ñ¨ØÀÍ»>B¨Ñ¨ØÀÍ»>‹ˆ
+Landroid.hardware.cts.SensorSupportTest#testSupportsAccelerometerUncalibratedarm64-v8a CtsSensorTestCases(:¨Ñ¨ØÀÍ»>B¨Ñ¨Ø€¾±J„
+Eandroid.hardware.cts.SensorSupportTest#testSupportsGameRotationVectorarm64-v8a CtsSensorTestCases(:¨Ñ¨ØÀÂîJB¨Ñ¨ØÀÂîJ
+Candroid.hardware.cts.SensorSupportTest#testSupportsGeoMagneticFieldarm64-v8a CtsSensorTestCases(:¨Ñ¨ØÀÂîJB¨Ñ¨ØÀÂîJ‹
+Oandroid.hardware.cts.SensorSupportTest#testSupportsGravityAndLinearAccelIfHasAGarm64-v8a CtsSensorTestCases(:¨Ñ¨Ø€³äVB¨Ñ¨ØÀ·¡Wzx
+<android.hardware.cts.SensorSupportTest#testSupportsGyroscopearm64-v8a CtsSensorTestCases(:¨Ñ¨ØÀ·¡WB¨Ñ¨ØÀ·¡W‡„
+Handroid.hardware.cts.SensorSupportTest#testSupportsGyroscopeUncalibratedarm64-v8a CtsSensorTestCases(:¨Ñ¨ØÀ·¡WB¨Ñ¨ØÀ·¡W‹ˆ
+Landroid.hardware.cts.SensorSupportTest#testSupportsMagneticFieldUncalibratedarm64-v8a CtsSensorTestCases(:¨Ñ¨ØÀ·¡WB¨Ñ¨ØÀ·¡Wyw
+;android.hardware.cts.SensorSupportTest#testSupportsPressurearm64-v8a CtsSensorTestCases(:¨Ñ¨ØÀ·¡WB¨Ñ¨Ø€¼ŞWˆ…
+Iandroid.hardware.cts.SensorSupportTest#testSupportsRotationVectorIfHasAGMarm64-v8a CtsSensorTestCases(:¨Ñ¨Ø€¼ŞWB¨Ñ¨Ø€¼ŞWƒ€
+Dandroid.hardware.cts.SensorSupportTest#testSupportsSignificantMotionarm64-v8a CtsSensorTestCases(:¨Ñ¨ØÀ¬ÔcB¨Ñ¨ØÀ¬Ôc|z
+>android.hardware.cts.SensorSupportTest#testSupportsStepCounterarm64-v8a CtsSensorTestCases(:¨Ñ¨Ø€±‘dB¨Ñ¨Ø€±‘d}{
+?android.hardware.cts.SensorSupportTest#testSupportsStepDetectorarm64-v8a CtsSensorTestCases(:¨Ñ¨Ø€±‘dB¨Ñ¨Ø€±‘d}{
+?android.hardware.cts.SensorSupportTest#testSupportsTiltDetectorarm64-v8a CtsSensorTestCases(:¨Ñ¨Ø€±‘dB¨Ñ¨Ø€±‘d˜•
+Yandroid.hardware.cts.SensorSupportTest#testUncalibratedGeomagneticFieldInputSensorSupportarm64-v8a CtsSensorTestCases(:¨Ñ¨Ø€±‘dB¨Ñ¨Ø€±‘d‘
+Randroid.hardware.cts.SensorSupportTest#testUncalibratedGyroscopeInputSensorSupportarm64-v8a CtsSensorTestCases(:¨Ñ¨ØÀµÎdB¨Ñ¨ØÀµÎdpn
+1android.hardware.cts.SensorTest#testBatchAndFlusharm64-v8a CtsSensorTestCases(:¨Ñ¨Ø€¦ÄpBÉÑ¨Ø€î¦ìxv
+8android.hardware.cts.SensorTest#testBatchAndFlushUidIdlearm64-v8a CtsSensorTestCases(:ÉÑ¨Ø€î¦ìBêÑ¨Ø€É²ƒ€
+Bandroid.hardware.cts.SensorTest#testBatchAndFlushUseDefaultHandlerarm64-v8a CtsSensorTestCases(:êÑ¨ØÀÍÍ²BğÑ¨Ø€…Í{y
+<android.hardware.cts.SensorTest#testBatchAndFlushWithHandlerarm64-v8a CtsSensorTestCases(:ğÑ¨ØÀ“ÂÍBöÑ¨ØÀâ°i„
+Dandroid.hardware.cts.SensorTest#testBatchAndFlushWithMultipleSensorsarm64-v8a CtsSensorTestCases(:öÑ¨ØÀâ°iBüÑ¨ØÀÂ÷Äxv
+8android.hardware.cts.SensorTest#testBodySensorOperationsarm64-v8a CtsSensorTestCases(:üÑ¨Ø€³íĞBüÑ¨ØÀ·ªÑ†ƒ
+Eandroid.hardware.cts.SensorTest#testCancelTriggerWithNonTriggerSensorarm64-v8a CtsSensorTestCases(:üÑ¨ØÀ·ªÑBüÑ¨ØÀ·ªÑƒ€
+Bandroid.hardware.cts.SensorTest#testGetDefaultSensorWithWakeUpFlagarm64-v8a CtsSensorTestCases(:üÑ¨ØÀ·ªÑBüÑ¨ØÀ·ªÑzx
+:android.hardware.cts.SensorTest#testLegacySensorOperationsarm64-v8a CtsSensorTestCases(:üÑ¨ØÀ·ªÑBüÑ¨ØÀ¬İİ}
+?android.hardware.cts.SensorTest#testRegisterTwiceWithSameSensorarm64-v8a CtsSensorTestCases(:üÑ¨ØÀ¬İİBüÑ¨ØÀ¬İİ}{
+=android.hardware.cts.SensorTest#testRegisterWithTriggerSensorarm64-v8a CtsSensorTestCases(:üÑ¨ØÀ¡êBüÑ¨ØÀ¡ê‡„
+Fandroid.hardware.cts.SensorTest#testRequestTriggerWithNonTriggerSensorarm64-v8a CtsSensorTestCases(:üÑ¨ØÀ¡êBüÑ¨Ø€¦Íê…‚
+Dandroid.hardware.cts.SensorTest#testSanitizedContinuousEventsUidIdlearm64-v8a CtsSensorTestCases(:üÑ¨Ø€¦ÍêBÍÔ¨Ø€ë¥Ãƒ€
+Bandroid.hardware.cts.SensorTest#testSensorOperations_accelerometerarm64-v8a CtsSensorTestCases(:ÍÔ¨ØÀïâÃBÍÔ¨Ø€àØÏ‹
+Mandroid.hardware.cts.SensorTest#testSensorOperations_accelerometerLimitedAxesarm64-v8a CtsSensorTestCases(:ÍÔ¨ØÀä•ĞBÍÔ¨Ø€Õ‹Üš—
+Yandroid.hardware.cts.SensorTest#testSensorOperations_accelerometerLimitedAxesUncalibratedarm64-v8a CtsSensorTestCases(:ÍÔ¨ØÀÙÈÜBÍÔ¨Ø€Ê¾è~|
+>android.hardware.cts.SensorTest#testSensorOperations_gyroscopearm64-v8a CtsSensorTestCases(:ÍÔ¨Ø€Ê¾èBÍÔ¨Ø€¿ñôŠ‡
+Iandroid.hardware.cts.SensorTest#testSensorOperations_gyroscopeLimitedAxesarm64-v8a CtsSensorTestCases(:ÍÔ¨Ø€¿ñôBÍÔ¨Ø€¿ñô–“
+Uandroid.hardware.cts.SensorTest#testSensorOperations_gyroscopeLimitedAxesUncalibratedarm64-v8a CtsSensorTestCases(:ÍÔ¨ØÀ¯ç€BÍÔ¨Ø€´¤|z
+<android.hardware.cts.SensorTest#testSensorOperations_headingarm64-v8a CtsSensorTestCases(:ÍÔ¨ØÀ¤šBÍÔ¨ØÀ¤š}
+?android.hardware.cts.SensorTest#testSensorOperations_hingeAnglearm64-v8a CtsSensorTestCases(:ÍÔ¨ØÀ¤šBÍÔ¨Ø€©×ƒ€
+Bandroid.hardware.cts.SensorTest#testSensorOperations_magneticFieldarm64-v8a CtsSensorTestCases(:ÍÔ¨Ø€©×BÍÔ¨Ø€©×€~
+@android.hardware.cts.SensorTest#testSensorOperations_orientationarm64-v8a CtsSensorTestCases(:ÍÔ¨Ø€©×BÍÔ¨Ø€©×}{
+=android.hardware.cts.SensorTest#testSensorOperations_pressurearm64-v8a CtsSensorTestCases(:ÍÔ¨Ø€ŠšBÍÔ¨Ø€Šš€~
+@android.hardware.cts.SensorTest#testSensorOperations_stepCounterarm64-v8a CtsSensorTestCases(:ÍÔ¨Ø€ŠšBÍÔ¨Ø€Šš
+Aandroid.hardware.cts.SensorTest#testSensorOperations_stepDetectorarm64-v8a CtsSensorTestCases(:ÍÔ¨Ø€ŠšBÍÔ¨Ø€Šš€~
+@android.hardware.cts.SensorTest#testSensorOperations_temperaturearm64-v8a CtsSensorTestCases(:ÍÔ¨Ø€“½¦BÍÔ¨Ø€“½¦us
+5android.hardware.cts.SensorTest#testSensorStringTypesarm64-v8a CtsSensorTestCases(:ÍÔ¨Ø€“½¦BÍÔ¨Ø€“½¦tr
+4android.hardware.cts.SensorTest#testSensorTimeStampsarm64-v8a CtsSensorTestCases(:ÍÔ¨Ø€“½¦BŠØ¨ØÀğ‡€wu
+7android.hardware.cts.SensorTest#testValuesForAllSensorsarm64-v8a CtsSensorTestCases(:ŠØ¨ØÀåºŒBŠØ¨ØÀı°àom
+/android.hardware.cts.SensorTest#testWakeUpFlagsarm64-v8a CtsSensorTestCases(:ŠØ¨ØÀòãìBŠØ¨Ø€÷ íƒ€
+Bandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_100hzarm64-v8a CtsSensorTestCases(:ŠØ¨Ø€÷ íB’Ø¨ØÀùŠû
+Aandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_10hzarm64-v8a CtsSensorTestCases(:’Ø¨Ø€şÇûBšØ¨Ø€Ùº»
+Aandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_15hzarm64-v8a CtsSensorTestCases(:šØ¨Ø€Ùº»B¢Ø¨ØÀøå¾}
+@android.hardware.cts.SingleSensorTests#testAccelUncalibrated_1hzarm64-v8a CtsSensorTestCases(:¢Ø¨ØÀí˜ËB«Ø¨ØÀÅQ€~
+Bandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_200hzarm64-v8a CtsSensorTestCases(:«Ø¨Ø€†‚RB³Ø¨Ø€Ã…f}
+Aandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_25hzarm64-v8a CtsSensorTestCases(:³Ø¨Ø€Ã…fB»Ø¨Ø€Êo€~
+Aandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_50hzarm64-v8a CtsSensorTestCases(:»Ø¨ØÀ¡‡pBÃØ¨ØÀ‹íˆ€~
+@android.hardware.cts.SingleSensorTests#testAccelUncalibrated_5hzarm64-v8a CtsSensorTestCases(:ÃØ¨Ø€ª‰BËØ¨ØÀéàñˆ…
+Gandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_automotivearm64-v8a CtsSensorTestCases(:ËØ¨Ø€ÚÖıBÓØ¨Ø€íøµ…‚
+Dandroid.hardware.cts.SingleSensorTests#testAccelUncalibrated_fastestarm64-v8a CtsSensorTestCases(:ÓØ¨Ø€íøµBÛØ¨ØÀÎûè–“
+Uandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_100hzarm64-v8a CtsSensorTestCases(:ÛØ¨ØÀÃ®õBãØ¨Ø€¥±¨Œ
+Tandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_10hzarm64-v8a CtsSensorTestCases(:ãØ¨Ø€¥±¨BìØ¨Ø’
+Tandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_15hzarm64-v8a CtsSensorTestCases(:
+ìØ¨ØÀ„=BôØ¨Ø€æ¿3’
+Sandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_1hzarm64-v8a CtsSensorTestCases(:ôØ¨ØÀêü3BüØ¨Ø€“¢8•’
+Uandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_200hzarm64-v8a CtsSensorTestCases(:üØ¨Ø€ˆÕDB„Ù¨ØÀÜ·‘•’
+Tandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_25hzarm64-v8a CtsSensorTestCases(:„Ù¨ØÀÜ·‘BŒÙ¨Ø€×–•’
+Tandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_50hzarm64-v8a CtsSensorTestCases(:ŒÙ¨ØÀ’”—B”Ù¨Ø€ˆŞ¾”‘
+Sandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_5hzarm64-v8a CtsSensorTestCases(:”Ù¨ØÀŒ›¿BœÙ¨ØÀ°ƒÃ›˜
+Zandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_automotivearm64-v8a CtsSensorTestCases(:œÙ¨Ø€µÀÃB¤Ù¨Ø€…æ˜•
+Wandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxesUncalibrated_fastestarm64-v8a CtsSensorTestCases(:¤Ù¨Ø€…æB¬Ù¨Ø€ˆç¸Š‡
+Iandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_100hzarm64-v8a CtsSensorTestCases(:¬Ù¨ØÀŒ¤¹B´Ù¨Ø€„ÁÓ‰†
+Handroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_10hzarm64-v8a CtsSensorTestCases(:´Ù¨ØÀˆşÓB¼Ù¨ØÀ†«á‰†
+Handroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_15hzarm64-v8a CtsSensorTestCases(:¼Ù¨Ø€‹èáBÄÙ¨ØÀ’¦‹ˆ…
+Gandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_1hzarm64-v8a CtsSensorTestCases(:ÄÙ¨Ø€ƒœ—BÌÙ¨ØÀ«Á›Š‡
+Iandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_200hzarm64-v8a CtsSensorTestCases(:ÌÙ¨ØÀ«Á›BÔÙ¨ØÀ°•·‰†
+Handroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_25hzarm64-v8a CtsSensorTestCases(:ÔÙ¨Ø€µÒ·BÜÙ¨Ø€â´¼ˆ…
+Handroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_50hzarm64-v8a CtsSensorTestCases(:ÜÙ¨ØÀæñ¼BåÙ¨Ø€ÈĞ†ƒ
+Gandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_5hzarm64-v8a CtsSensorTestCases(:åÙ¨ØÀÌBíÙ¨Ø€¸¸r‹
+Nandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_automotivearm64-v8a CtsSensorTestCases(:íÙ¨Ø€¸¸rBõÙ¨ØÀÃœŒ‰
+Kandroid.hardware.cts.SingleSensorTests#testAccelerometerLimitedAxes_fastestarm64-v8a CtsSensorTestCases(:õÙ¨Ø€ÈÙBıÙ¨ØÀå±’~|
+>android.hardware.cts.SingleSensorTests#testAccelerometer_100hzarm64-v8a CtsSensorTestCases(:ıÙ¨Ø€êî’B…Ú¨Ø€§ò¦}{
+=android.hardware.cts.SingleSensorTests#testAccelerometer_10hzarm64-v8a CtsSensorTestCases(:…Ú¨ØÀ«¯§BÚ¨Ø€À·}{
+=android.hardware.cts.SingleSensorTests#testAccelerometer_15hzarm64-v8a CtsSensorTestCases(:Ú¨Ø€À·B•Ú¨ØÀÙ¿â|z
+<android.hardware.cts.SingleSensorTests#testAccelerometer_1hzarm64-v8a CtsSensorTestCases(:•Ú¨ØÀÙ¿âBÚ¨ØÀ·³Ë~|
+>android.hardware.cts.SingleSensorTests#testAccelerometer_200hzarm64-v8a CtsSensorTestCases(:Ú¨Ø€¼ğËB¥Ú¨Ø€¦Öä}{
+=android.hardware.cts.SingleSensorTests#testAccelerometer_25hzarm64-v8a CtsSensorTestCases(:¥Ú¨ØÀª“åB­Ú¨ØÀî½‡}{
+=android.hardware.cts.SingleSensorTests#testAccelerometer_50hzarm64-v8a CtsSensorTestCases(:­Ú¨Ø€óú‡BµÚ¨ØÀ¢Çš{y
+<android.hardware.cts.SingleSensorTests#testAccelerometer_5hzarm64-v8a CtsSensorTestCases(:µÚ¨Ø€§„›B¾Ú¨Ø€•õ*
+Candroid.hardware.cts.SingleSensorTests#testAccelerometer_automotivearm64-v8a CtsSensorTestCases(:¾Ú¨ØÀ™²+BÆÚ¨ØÀå7~|
+@android.hardware.cts.SingleSensorTests#testAccelerometer_fastestarm64-v8a CtsSensorTestCases(:ÆÚ¨Ø€“¢8BÎÚ¨ØÀæÖN
+Candroid.hardware.cts.SingleSensorTests#testGameRotationVector_100hzarm64-v8a CtsSensorTestCases(:ÎÚ¨Ø€ë“OBÖÚ¨Ø€òº]€~
+Bandroid.hardware.cts.SingleSensorTests#testGameRotationVector_10hzarm64-v8a CtsSensorTestCases(:ÖÚ¨Ø€òº]BŞÚ¨Ø€ğçj€~
+Bandroid.hardware.cts.SingleSensorTests#testGameRotationVector_15hzarm64-v8a CtsSensorTestCases(:ŞÚ¨ØÀô¤kBæÚ¨ØÀ„Æz€~
+Aandroid.hardware.cts.SingleSensorTests#testGameRotationVector_1hzarm64-v8a CtsSensorTestCases(:æÚ¨ØÀ„ÆzBîÚ¨Ø€õ»†„
+Candroid.hardware.cts.SingleSensorTests#testGameRotationVector_200hzarm64-v8a CtsSensorTestCases(:îÚ¨ØÀùø†BöÚ¨ØÀÈğœƒ€
+Bandroid.hardware.cts.SingleSensorTests#testGameRotationVector_25hzarm64-v8a CtsSensorTestCases(:öÚ¨Ø€Í­BşÚ¨ØÀóÿ®ƒ€
+Bandroid.hardware.cts.SingleSensorTests#testGameRotationVector_50hzarm64-v8a CtsSensorTestCases(:şÚ¨Ø€ø¼¯B†Û¨Ø€öé¼
+Aandroid.hardware.cts.SingleSensorTests#testGameRotationVector_5hzarm64-v8a CtsSensorTestCases(:†Û¨ØÀú¦½BÛ¨Ø€ıË†ƒ
+Eandroid.hardware.cts.SingleSensorTests#testGameRotationVector_fastestarm64-v8a CtsSensorTestCases(:Û¨ØÀ®°ĞB–Û¨Ø€çöãŠ
+Landroid.hardware.cts.SingleSensorTests#testGeomagneticRotationVector_fastestarm64-v8a CtsSensorTestCases(:–Û¨ØÀë³äB™Û¨ØÀô­åxv
+8android.hardware.cts.SingleSensorTests#testGravity_100hzarm64-v8a CtsSensorTestCases(:™Û¨Ø€ùêåB¡Û¨Ø€€’ôwu
+7android.hardware.cts.SingleSensorTests#testGravity_10hzarm64-v8a CtsSensorTestCases(:¡Û¨ØÀ„ÏôB©Û¨ØÀ‹ö‚wu
+7android.hardware.cts.SingleSensorTests#testGravity_15hzarm64-v8a CtsSensorTestCases(:©Û¨Ø€³ƒB±Û¨ØÀ‰£vt
+6android.hardware.cts.SingleSensorTests#testGravity_1hzarm64-v8a CtsSensorTestCases(:±Û¨ØÀ‰£B¹Û¨ØÀŞœøxv
+8android.hardware.cts.SingleSensorTests#testGravity_200hzarm64-v8a CtsSensorTestCases(:¹Û¨Ø€Ï’„BÁÛ¨Ø€ûÏÌvt
+7android.hardware.cts.SingleSensorTests#testGravity_25hzarm64-v8a CtsSensorTestCases(:ÁÛ¨ØÀÿŒÍBÊÛ¨ØÀÕ‡	us
+7android.hardware.cts.SingleSensorTests#testGravity_50hzarm64-v8a CtsSensorTestCases(:ÊÛ¨ØÀÊºBÒÛ¨ØÀå¨tr
+6android.hardware.cts.SingleSensorTests#testGravity_5hzarm64-v8a CtsSensorTestCases(:ÒÛ¨ØÀå¨BÚÛ¨ØÀãÕ%xv
+:android.hardware.cts.SingleSensorTests#testGravity_fastestarm64-v8a CtsSensorTestCases(:ÚÛ¨ØÀãÕ%BâÛ¨ØÀ–º|‘
+Qandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_100hzarm64-v8a CtsSensorTestCases(:âÛ¨ØÀ–º|BêÛ¨ØÀá‹­‘
+Pandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_10hzarm64-v8a CtsSensorTestCases(:êÛ¨ØÀá‹­BòÛ¨ØÀÖ¾¹‘
+Pandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_15hzarm64-v8a CtsSensorTestCases(:òÛ¨ØÀÖ¾¹BúÛ¨ØÀªŠë
+Oandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_1hzarm64-v8a CtsSensorTestCases(:úÛ¨Ø€¯ÇëB‚Ü¨ØÀŸ½÷’
+Qandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_200hzarm64-v8a CtsSensorTestCases(:‚Ü¨Ø€¤ú÷BŠÜ¨Ø€â«Â‘
+Pandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_25hzarm64-v8a CtsSensorTestCases(:ŠÜ¨ØÀæèÂB’Ü¨Ø€éÒĞ‘
+Pandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_50hzarm64-v8a CtsSensorTestCases(:’Ü¨Ø€Ş…İBšÜ¨ØÀÎûè
+Oandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_5hzarm64-v8a CtsSensorTestCases(:šÜ¨Ø€Ó¸éB¢Ü¨Ø€¤ƒò”‘
+Sandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxesUncalibrated_fastestarm64-v8a CtsSensorTestCases(:¢Ü¨Ø€¤ƒòBªÜ¨ØÀÔıº…‚
+Eandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_100hzarm64-v8a CtsSensorTestCases(:ªÜ¨Ø€Ùº»B³Ü¨Ø€™›ƒ€
+Dandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_10hzarm64-v8a CtsSensorTestCases(:³Ü¨Ø€ÎB»Ü¨Ø€ Âƒ€
+Dandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_15hzarm64-v8a CtsSensorTestCases(:»Ü¨Ø€•õ*BÃÜ¨Ø€†‚R
+Candroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_1hzarm64-v8a CtsSensorTestCases(:ÃÜ¨Ø€†‚RBËÜ¨Ø€ùák…‚
+Eandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_200hzarm64-v8a CtsSensorTestCases(:ËÜ¨ØÀılBÓÜ¨ØÀ©Ü´…‚
+Dandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_25hzarm64-v8a CtsSensorTestCases(:ÓÜ¨ØÀ©Ü´BÛÜ¨ØÀÎË…‚
+Dandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_50hzarm64-v8a CtsSensorTestCases(:ÛÜ¨Ø€†‹ÌBãÜ¨ØÀô­å„
+Candroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_5hzarm64-v8a CtsSensorTestCases(:ãÜ¨ØÀô­åBëÜ¨Ø€ûÆÒˆ…
+Gandroid.hardware.cts.SingleSensorTests#testGyroscopeLimitedAxes_fastestarm64-v8a CtsSensorTestCases(:ëÜ¨Ø€ûÆÒBóÜ¨ØÀàïê‡„
+Fandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_100hzarm64-v8a CtsSensorTestCases(:óÜ¨Ø€å¬ëBûÜ¨Ø€Èëõ†ƒ
+Eandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_10hzarm64-v8a CtsSensorTestCases(:ûÜ¨Ø€ÈëõBƒİ¨Ø€ë®½…‚
+Eandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_15hzarm64-v8a CtsSensorTestCases(:ƒİ¨ØÀïë½BŒİ¨Ø€¶Üƒ€
+Dandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_1hzarm64-v8a CtsSensorTestCases(:Œİ¨Ø€¶ÜB”İ¨ØÀ¼õr†ƒ
+Fandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_200hzarm64-v8a CtsSensorTestCases(:”İ¨ØÀ¼õrBœİ¨ØÀ’”—†ƒ
+Eandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_25hzarm64-v8a CtsSensorTestCases(:œİ¨Ø€—Ñ—B¤İ¨Ø€öé¼†ƒ
+Eandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_50hzarm64-v8a CtsSensorTestCases(:¤İ¨ØÀú¦½B¬İ¨ØÀĞÅá…‚
+Dandroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_5hzarm64-v8a CtsSensorTestCases(:¬İ¨ØÀÅøíB´İ¨ØÀÎòî‰†
+Handroid.hardware.cts.SingleSensorTests#testGyroscopeUncalibrated_fastestarm64-v8a CtsSensorTestCases(:´İ¨ØÀÃ¥ûB¼İ¨ØÀ÷«zx
+:android.hardware.cts.SingleSensorTests#testGyroscope_100hzarm64-v8a CtsSensorTestCases(:¼İ¨ØÀƒª¸BÄİ¨Ø€Õ‹Üyw
+9android.hardware.cts.SingleSensorTests#testGyroscope_10hzarm64-v8a CtsSensorTestCases(:Äİ¨ØÀÙÈÜBÌİ¨Ø€Ó¸éyw
+9android.hardware.cts.SingleSensorTests#testGyroscope_15hzarm64-v8a CtsSensorTestCases(:Ìİ¨ØÀ×õéBÔİ¨Ø€•™xv
+8android.hardware.cts.SingleSensorTests#testGyroscope_1hzarm64-v8a CtsSensorTestCases(:Ôİ¨Ø€•™BÜİ¨ØÀ€¦zx
+:android.hardware.cts.SingleSensorTests#testGyroscope_200hzarm64-v8a CtsSensorTestCases(:Üİ¨Ø€“½¦Bäİ¨Ø€†Àxv
+9android.hardware.cts.SingleSensorTests#testGyroscope_25hzarm64-v8a CtsSensorTestCases(:äİ¨ØÀŠÚÀBíİ¨Ø€ÑÊwu
+9android.hardware.cts.SingleSensorTests#testGyroscope_50hzarm64-v8a CtsSensorTestCases(:íİ¨Ø€ÑÊBõİ¨ØÀ¿í!wu
+8android.hardware.cts.SingleSensorTests#testGyroscope_5hzarm64-v8a CtsSensorTestCases(:õİ¨Ø€Äª"Bıİ¨Ø€Æ†|z
+<android.hardware.cts.SingleSensorTests#testGyroscope_fastestarm64-v8a CtsSensorTestCases(:ıİ¨Ø€Æ†B…Ş¨Ø€©Å™vt
+6android.hardware.cts.SingleSensorTests#testHeading_1hzarm64-v8a CtsSensorTestCases(:…Ş¨Ø€ø¥BˆŞ¨Ø€ú¢}{
+=android.hardware.cts.SingleSensorTests#testHeading_automotivearm64-v8a CtsSensorTestCases(:ˆŞ¨ØÀşÌ¢B‹Ş¨Ø€Âà©„
+Candroid.hardware.cts.SingleSensorTests#testLinearAcceleration_100hzarm64-v8a CtsSensorTestCases(:‹Ş¨ØÀóÿ®B“Ş¨ØÀİåÇƒ€
+Bandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_10hzarm64-v8a CtsSensorTestCases(:“Ş¨Ø€â¢ÈB›Ş¨ØÀÛ’Õƒ€
+Bandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_15hzarm64-v8a CtsSensorTestCases(:›Ş¨Ø€àÏÕB£Ş¨ØÀë³ä
+Aandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_1hzarm64-v8a CtsSensorTestCases(:£Ş¨Ø€ğğäB«Ş¨Ø€€’ô„
+Candroid.hardware.cts.SingleSensorTests#testLinearAcceleration_200hzarm64-v8a CtsSensorTestCases(:«Ş¨Ø€€’ôB³Ş¨Ø€óñƒ€
+Bandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_25hzarm64-v8a CtsSensorTestCases(:³Ş¨ØÀ÷®B»Ş¨Ø€Ëã¤ƒ€
+Bandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_50hzarm64-v8a CtsSensorTestCases(:»Ş¨ØÀÏ ¥BÃŞ¨ØÀ§’¼
+Aandroid.hardware.cts.SingleSensorTests#testLinearAcceleration_5hzarm64-v8a CtsSensorTestCases(:ÃŞ¨ØÀœÅÈBËŞ¨ØÀ©î¨‹ˆ
+Jandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_100hzarm64-v8a CtsSensorTestCases(:ËŞ¨ØÀ©î¨BÎŞ¨Ø€‘ê³Š‡
+Iandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_10hzarm64-v8a CtsSensorTestCases(:ÎŞ¨ØÀ•§´BÑŞ¨Ø€ÿõ±Š‡
+Iandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_15hzarm64-v8a CtsSensorTestCases(:ÑŞ¨ØÀƒ³²BÔŞ¨Ø€â´¼‰†
+Handroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_1hzarm64-v8a CtsSensorTestCases(:ÔŞ¨Ø€â´¼B×Ş¨Ø€ÇÆ¹‹ˆ
+Jandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_200hzarm64-v8a CtsSensorTestCases(:×Ş¨Ø€ÇÆ¹BÚŞ¨ØÀœÎÂŠ‡
+Iandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_25hzarm64-v8a CtsSensorTestCases(:ÚŞ¨ØÀœÎÂBİŞ¨ØÀà¿Š‡
+Iandroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_50hzarm64-v8a CtsSensorTestCases(:İŞ¨Ø€†ÀBàŞ¨Ø€àáÉ‰†
+Handroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_5hzarm64-v8a CtsSensorTestCases(:àŞ¨ØÀäÊBãŞ¨ØÀÒªÈŠ
+Landroid.hardware.cts.SingleSensorTests#testMagneticFieldUncalibrated_fastestarm64-v8a CtsSensorTestCases(:ãŞ¨ØÀÒªÈBæŞ¨ØÀÀ¶Æ~|
+>android.hardware.cts.SingleSensorTests#testMagneticField_100hzarm64-v8a CtsSensorTestCases(:æŞ¨ØÀµéÒBéŞ¨Ø€Ÿ¸Ğ}{
+=android.hardware.cts.SingleSensorTests#testMagneticField_10hzarm64-v8a CtsSensorTestCases(:éŞ¨ØÀ£õĞBìŞ¨Ø€„ÊÍ}{
+=android.hardware.cts.SingleSensorTests#testMagneticField_15hzarm64-v8a CtsSensorTestCases(:ìŞ¨ØÀô¿ÙBïŞ¨ØÀÙÑÖ|z
+<android.hardware.cts.SingleSensorTests#testMagneticField_1hzarm64-v8a CtsSensorTestCases(:ïŞ¨Ø€Ş×BòŞ¨ØÀÇİÔ}{
+>android.hardware.cts.SingleSensorTests#testMagneticField_200hzarm64-v8a CtsSensorTestCases(:òŞ¨ØÀÇİÔBöŞ¨ØÀ·|z
+=android.hardware.cts.SingleSensorTests#testMagneticField_25hzarm64-v8a CtsSensorTestCases(:öŞ¨Ø€’ôBøŞ¨Ø€‹ñÛ|z
+=android.hardware.cts.SingleSensorTests#testMagneticField_50hzarm64-v8a CtsSensorTestCases(:øŞ¨Ø€‹ñÛBüŞ¨ØÀÃ“zx
+<android.hardware.cts.SingleSensorTests#testMagneticField_5hzarm64-v8a CtsSensorTestCases(:üŞ¨Ø€ÈĞBÿŞ¨ØÀ–±~|
+@android.hardware.cts.SingleSensorTests#testMagneticField_fastestarm64-v8a CtsSensorTestCases(:ÿŞ¨ØÀ‹äB‚ß¨ØÀğõzx
+<android.hardware.cts.SingleSensorTests#testOrientation_100hzarm64-v8a CtsSensorTestCases(:‚ß¨Ø€õ²B…ß¨ØÀÁÀyw
+;android.hardware.cts.SingleSensorTests#testOrientation_10hzarm64-v8a CtsSensorTestCases(:…ß¨Ø€ÆıBˆß¨Ø€«yw
+;android.hardware.cts.SingleSensorTests#testOrientation_15hzarm64-v8a CtsSensorTestCases(:ˆß¨ØÀ¯ÌB‹ß¨ØÀ‹äxv
+:android.hardware.cts.SingleSensorTests#testOrientation_1hzarm64-v8a CtsSensorTestCases(:‹ß¨ØÀ€—Bß¨Ø€Øñzx
+<android.hardware.cts.SingleSensorTests#testOrientation_200hzarm64-v8a CtsSensorTestCases(:ß¨ØÀÜ®B‘ß¨Ø€ Âyw
+;android.hardware.cts.SingleSensorTests#testOrientation_25hzarm64-v8a CtsSensorTestCases(:‘ß¨Ø€ ÂB”ß¨Ø€êåyw
+;android.hardware.cts.SingleSensorTests#testOrientation_50hzarm64-v8a CtsSensorTestCases(:”ß¨ØÀÚÛ$B—ß¨ØÀ­ùxv
+:android.hardware.cts.SingleSensorTests#testOrientation_5hzarm64-v8a CtsSensorTestCases(:—ß¨Ø€²¶ Bšß¨Ø€ñŒ'|z
+>android.hardware.cts.SingleSensorTests#testOrientation_fastestarm64-v8a CtsSensorTestCases(:šß¨Ø€ñŒ'Bß¨ØÀ´ .wu
+9android.hardware.cts.SingleSensorTests#testPressure_100hzarm64-v8a CtsSensorTestCases(:ß¨Ø€¹İ.B ß¨Ø€Œû)vt
+8android.hardware.cts.SingleSensorTests#testPressure_10hzarm64-v8a CtsSensorTestCases(: ß¨ØÀ¸*B£ß¨Ø€ï¹4vt
+8android.hardware.cts.SingleSensorTests#testPressure_15hzarm64-v8a CtsSensorTestCases(:£ß¨ØÀóö4B¦ß¨ØÀØˆ2us
+7android.hardware.cts.SingleSensorTests#testPressure_1hzarm64-v8a CtsSensorTestCases(:¦ß¨ØÀØˆ2B©ß¨ØÀ²Í;wu
+9android.hardware.cts.SingleSensorTests#testPressure_200hzarm64-v8a CtsSensorTestCases(:©ß¨ØÀ²Í;B¬ß¨Ø€œœ9vt
+8android.hardware.cts.SingleSensorTests#testPressure_25hzarm64-v8a CtsSensorTestCases(:¬ß¨ØÀ Ù9B¯ß¨Ø€öàBvt
+8android.hardware.cts.SingleSensorTests#testPressure_50hzarm64-v8a CtsSensorTestCases(:¯ß¨ØÀúCB²ß¨ØÀè©Aus
+7android.hardware.cts.SingleSensorTests#testPressure_5hzarm64-v8a CtsSensorTestCases(:²ß¨ØÀè©ABµß¨ØÀÍ»>yw
+;android.hardware.cts.SingleSensorTests#testPressure_fastestarm64-v8a CtsSensorTestCases(:µß¨Ø€¾±JB¸ß¨ØÀ§€H}{
+?android.hardware.cts.SingleSensorTests#testRotationVector_100hzarm64-v8a CtsSensorTestCases(:¸ß¨Ø€¬½HB»ß¨ØÀÅQ|z
+>android.hardware.cts.SingleSensorTests#testRotationVector_10hzarm64-v8a CtsSensorTestCases(:»ß¨Ø€†‚RB¾ß¨ØÀİÜM|z
+>android.hardware.cts.SingleSensorTests#testRotationVector_15hzarm64-v8a CtsSensorTestCases(:¾ß¨ØÀİÜMBÁß¨Ø€³äV{y
+=android.hardware.cts.SingleSensorTests#testRotationVector_1hzarm64-v8a CtsSensorTestCases(:Áß¨ØÀ·¡WBÄß¨ØÀ¥­U}{
+?android.hardware.cts.SingleSensorTests#testRotationVector_200hzarm64-v8a CtsSensorTestCases(:Äß¨Ø€ªêUBÇß¨ØÀ¥­U|z
+>android.hardware.cts.SingleSensorTests#testRotationVector_25hzarm64-v8a CtsSensorTestCases(:Çß¨Ø€ªêUBÊß¨ØÀ‘æ`|z
+>android.hardware.cts.SingleSensorTests#testRotationVector_50hzarm64-v8a CtsSensorTestCases(:Êß¨Ø€–£aBÍß¨ØÀÿñ^{y
+=android.hardware.cts.SingleSensorTests#testRotationVector_5hzarm64-v8a CtsSensorTestCases(:Íß¨Ø€„¯_BĞß¨Ø€Şóh}
+Aandroid.hardware.cts.SingleSensorTests#testRotationVector_fastestarm64-v8a CtsSensorTestCases(:Ğß¨Ø€ŞóhBÓß¨Ø€Ìÿfyw
+;android.hardware.cts.SingleSensorTests#testSensorPropertiesarm64-v8a CtsSensorTestCases(:Óß¨Ø€ÌÿfBÓß¨Ø€Ìÿf}
+Aandroid.hardware.cts.helpers.SensorCtsHelperTest#testGetFrequencyarm64-v8a CtsSensorTestCases(:Óß¨ØÀĞ¼gBÓß¨ØÀĞ¼g|z
+>android.hardware.cts.helpers.SensorCtsHelperTest#testGetPeriodarm64-v8a CtsSensorTestCases(:Óß¨Ø€Á²sBÓß¨Ø€Á²svt
+8android.hardware.cts.helpers.SensorStatsTest#testFlattenarm64-v8a CtsSensorTestCases(:Óß¨ØÀÅïsBÓß¨ØÀÅïsš—
+Zandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testDelaySensorOperationarm64-v8a CtsSensorTestCases(:Óß¨ØÀÅïsBÓß¨Ø€ß³“š—
+Yandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testFakeSensorOperationarm64-v8a CtsSensorTestCases(:Óß¨ØÀãğ“BÓß¨Ø€ª…Ä›
+]android.hardware.cts.helpers.sensoroperations.SensorOperationTest#testParallelSensorOperationarm64-v8a CtsSensorTestCases(:Óß¨Ø€ª…ÄBÔß¨Ø€Ó¯ï£ 
+bandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testParallelSensorOperation_failarm64-v8a CtsSensorTestCases(:Ôß¨ØÀ×ìïBÔß¨ØÀ÷«¦£
+eandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testParallelSensorOperation_timeoutarm64-v8a CtsSensorTestCases(:Ôß¨ØÀ÷«BÕß¨Ø€‘á¹Ÿœ
+^android.hardware.cts.helpers.sensoroperations.SensorOperationTest#testRepeatingSensorOperationarm64-v8a CtsSensorTestCases(:Õß¨ØÀ•ºBÖß¨Ø€£Õ»¤¡
+candroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testRepeatingSensorOperation_failarm64-v8a CtsSensorTestCases(:Öß¨Ø€˜ˆÈBÖß¨Ø€˜ˆÈ 
+_android.hardware.cts.helpers.sensoroperations.SensorOperationTest#testSequentialSensorOperationarm64-v8a CtsSensorTestCases(:Öß¨ØÀœÅÈB×ß¨Ø€ªüÉ¥¢
+dandroid.hardware.cts.helpers.sensoroperations.SensorOperationTest#testSequentialSensorOperation_failarm64-v8a CtsSensorTestCases(:×ß¨ØÀ®¹ÊB×ß¨ØÀ®¹Ê–“
+Uandroid.hardware.cts.helpers.sensorverification.EventBasicVerificationTest#testVerifyarm64-v8a CtsSensorTestCases(:×ß¨ØÀ®¹ÊB×ß¨Ø€Ÿ¯Öœ™
+[android.hardware.cts.helpers.sensorverification.EventGapVerificationTest#testVerify_correctarm64-v8a CtsSensorTestCases(:×ß¨ØÀ£ìÖB×ß¨ØÀ£ìÖ›˜
+Zandroid.hardware.cts.helpers.sensorverification.EventGapVerificationTest#testVerify_jitterarm64-v8a CtsSensorTestCases(:×ß¨ØÀ£ìÖB×ß¨ØÀ£ìÖ£ 
+bandroid.hardware.cts.helpers.sensorverification.EventGapVerificationTest#testVerify_missing_eventsarm64-v8a CtsSensorTestCases(:×ß¨ØÀ£ìÖB×ß¨ØÀ£ìÖ›
+]android.hardware.cts.helpers.sensorverification.EventGapVerificationTest#testVerify_no_eventsarm64-v8a CtsSensorTestCases(:×ß¨ØÀ£ìÖB×ß¨Ø€¨©×¥¢
+dandroid.hardware.cts.helpers.sensorverification.EventOrderingVerificationTest#testMultipleOutOfOrderarm64-v8a CtsSensorTestCases(:×ß¨Ø€¨©×B×ß¨Ø€¨©×›˜
+Zandroid.hardware.cts.helpers.sensorverification.EventOrderingVerificationTest#testNoEventsarm64-v8a CtsSensorTestCases(:×ß¨Ø€¨©×B×ß¨Ø€¨©×¦£
+eandroid.hardware.cts.helpers.sensorverification.EventOrderingVerificationTest#testSequentialTimestamparm64-v8a CtsSensorTestCases(:×ß¨ØÀ˜ŸãB×ß¨ØÀ˜Ÿã£ 
+bandroid.hardware.cts.helpers.sensorverification.EventOrderingVerificationTest#testSingleOutofOrderarm64-v8a CtsSensorTestCases(:×ß¨Ø€ÜãB×ß¨Ø€Üãš
+\android.hardware.cts.helpers.sensorverification.FrequencyVerificationTest#testVerifificationarm64-v8a CtsSensorTestCases(:×ß¨Ø€ÜãB×ß¨Ø€Üã˜•
+Wandroid.hardware.cts.helpers.sensorverification.InitialValueVerificationTest#testVerifyarm64-v8a CtsSensorTestCases(:×ß¨Ø€ÜãB×ß¨Ø€Üãš—
+Yandroid.hardware.cts.helpers.sensorverification.JitterVerificationTest#testCalculateDeltaarm64-v8a CtsSensorTestCases(:×ß¨Ø€ÜãB×ß¨Ø€Üã’
+Qandroid.hardware.cts.helpers.sensorverification.JitterVerificationTest#testVerifyarm64-v8a CtsSensorTestCases(:×ß¨ØÀ¡™äB×ß¨Ø€’ğ•’
+Tandroid.hardware.cts.helpers.sensorverification.MagnitudeVerificationTest#testVerifyarm64-v8a CtsSensorTestCases(:×ß¨Ø€’ğB×ß¨Ø€’ğš—
+Yandroid.hardware.cts.helpers.sensorverification.MeanLargerThanVerificationTest#testVerifyarm64-v8a CtsSensorTestCases(:×ß¨Ø€’ğB×ß¨Ø€’ğ
+Oandroid.hardware.cts.helpers.sensorverification.MeanVerificationTest#testVerifyarm64-v8a CtsSensorTestCases(:×ß¨ØÀ–ÌğB×ß¨ØÀ–ÌğŸœ
+^android.hardware.cts.helpers.sensorverification.OffsetVerificationTest#testMultipleEventVerifyarm64-v8a CtsSensorTestCases(:×ß¨ØÀ–ÌğB×ß¨ØÀ–Ìğš
+\android.hardware.cts.helpers.sensorverification.OffsetVerificationTest#testSingleEventVerifyarm64-v8a CtsSensorTestCases(:×ß¨ØÀ–ÌğB×ß¨ØÀ–Ìğš
+\android.hardware.cts.helpers.sensorverification.StandardDeviationVerificationTest#testVerifyarm64-v8a CtsSensorTestCases(:×ß¨Ø€‡ÂüB×ß¨ØÀ‹ÿü¥¢
+dandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_failarm64-v8a CtsSensorTestCases(:×ß¨ØÀ‹ÿüB×ß¨ØÀ‹ÿü¬©
+kandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_jitter_failarm64-v8a CtsSensorTestCases(:×ß¨ØÀ‹ÿüB×ß¨ØÀ‹ÿü¬©
+kandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_jitter_passarm64-v8a CtsSensorTestCases(:×ß¨ØÀ‹ÿüB×ß¨ØÀ‹ÿü´±
+sandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_missing_events_failarm64-v8a CtsSensorTestCases(:×ß¨ØÀ‹ÿüB×ß¨Ø€¼ı´±
+sandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_missing_events_passarm64-v8a CtsSensorTestCases(:×ß¨Ø€¼ıB×ß¨Ø€¼ı¯¬
+nandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_no_events_failarm64-v8a CtsSensorTestCases(:×ß¨ØÀ€²‰B×ß¨ØÀ€²‰¥¢
+dandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificationTest#testVerify_passarm64-v8a CtsSensorTestCases(:×ß¨Ø€…ï‰B×ß¨Ø€…ï‰ ¢(:êÊ¨ØÀ…†¥B
+Øß¨Ø€‰zR 
 	PREP_TIME
-Ê'millisecondsR"
+Ã-millisecondsR"
 	TEST_TIME
-ñ  millisecondsR
+¿ô¢millisecondsR
 MODULE_TEST_COUNT
 
 ¢intR$
 TEARDOWN_TIME
-Šmilliseconds(:³ºÈËÀÚí˜B³ºÈË€è¤šZ
-,type.googleapis.com/tradefed.invoker.ContextÜì
-DEFAULT_DEVICEÙ
+‰milliseconds(:Şß¨ØÀß¯@BŞß¨Ø€íæAZŠ
+,type.googleapis.com/tradefed.invoker.ContextÙé
+DEFAULT_DEVICEÖ
 	eng.coder"
 SUITE_BUILD	eng.coder"
-START_TIME_MS1769080557730"Y
+START_TIME_MS1795823977807"Y
 system_img_infoFRaspberry/bosch_hal_aidl/rpi4:15/BP1A.250505.005/3:userdebug/test-keys"1
 *192.168.0.12:5555-battery-initial -> setup100"#
 cts:build_manufacturer	Raspberry"
@@ -960,7 +966,7 @@ dandroid.hardware.cts.helpers.sensorverification.TimestampClockSourceVerificatio
 cts:build_tags	test-keys""
 cts:build_version_incremental3"
 cts:build_brand	Raspberry"¶
-ROOT_DIR©/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/MEMS-Android-HAL-CTS_development/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts"_
+ROOT_DIR©/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL-CTS_PR-81/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts"_
 cts:build_fingerprintFRaspberry/bosch_hal_aidl/rpi4:15/BP1A.250505.005/3:userdebug/test-keys"
 SUITE_VERSION15_r1"
 
@@ -975,12 +981,12 @@ SUITE_PLANcts".
 cts:build_bootimage_fingerprint "°
 DYNAMIC_CONFIG_OVERRIDE_URLhttps://androidpartner.googleapis.com/v1/dynamicconfig/suites/CTS/modules/{module}/version/{version}?key=AIzaSyAbwX5JRlmsLeygY2WWihpIJPXFLueOQ3U"!
 
-RESULT_DIR2026.01.22_11.15.57"
+RESULT_DIR2026.11.27_23.59.37"
 cts:build_version_sdk35"$
 cts:build_serial1000000023072340".
  cts:build_version_security_patch
 2025-05-05"
-device_kernel_infoiLinux localhost 6.6.116-v8-g06e9d6ca8fe9-dirty #1 SMP PREEMPT Wed Dec 17 09:53:32 UTC 2025 aarch64 Toybox"
+device_kernel_infoiLinux localhost 6.6.116-v8-g06e9d6ca8fe9-dirty #1 SMP PREEMPT Wed Nov 25 15:43:22 UTC 2026 aarch64 Toybox"
 cts:build_abi	arm64-v8a"
 cts:build_abis_64	arm64-v8a"
 
@@ -993,23 +999,23 @@ SUITE_NAMECTS"f
 cts:build_version_release15"
 cts:build_abi2 *Ò
 testsdirÅ
-0¿/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/MEMS-Android-HAL-CTS_development/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/testcases*b
-cts15060585565930305354.dynamic?
-DYNAMIC_CONFIG_FILE:cts$/tmp/cts15060585565930305354.dynamic*C
-device_info_dir0
-v1*/tmp/device-info-files150858840506889846122*com.android.tradefed.build.DeviceBuildInfo
+0¿/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL-CTS_PR-81/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/testcases*`
+cts5771495726874825655.dynamic>
+DYNAMIC_CONFIG_FILE:cts#/tmp/cts5771495726874825655.dynamic*B
+device_info_dir/
+v1)/tmp/device-info-files76271167300605255972*com.android.tradefed.build.DeviceBuildInfo
 
 module-abi	arm64-v8a!
 module-nameCtsSensorTestCases)
 	module-idarm64-v8a CtsSensorTestCases"
-MODULE_START_TIME1769083613017 
-MODULE_END_TIME1769086256238"½
+MODULE_START_TIME1795827034931 
+MODULE_END_TIME1795829722794"½
 cts
 	componentlocationl
 	parameterinstant_app	multi_abisecondary_user#secondary_user_on_secondary_displayrun_on_sdk_sandboxæ
-module-dir-pathÒ/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/MEMS-Android-HAL-CTS_development/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/testcases/CtsSensorTestCases
+module-dir-pathÒ/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL-CTS_PR-81/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/testcases/CtsSensorTestCases
 prioritize-host-configfalse 2CtsSensorTestCases:
-	arm64-v8a64(:³ºÈË€²È”BùæÈË€‡°ˆZÊ
+	arm64-v8a64(:Şß¨Ø€®;BÒŒ©Ø€¹İ.ZÊ
 ,type.googleapis.com/tradefed.invoker.Context™
 ctsÿ
 DEFAULT_DEVICEì
@@ -1019,20 +1025,20 @@ module-abi	arm64-v8a!
 SUITE_BUILD	eng.coder"
 
 SUITE_NAMECTS"
-START_TIME_MS1769080557730"¶
-ROOT_DIR©/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/MEMS-Android-HAL-CTS_development/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts"
+START_TIME_MS1795823977807"¶
+ROOT_DIR©/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL-CTS_PR-81/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts"
 SUITE_VERSION15_r1"
 
 SUITE_PLANcts"°
 DYNAMIC_CONFIG_OVERRIDE_URLhttps://androidpartner.googleapis.com/v1/dynamicconfig/suites/CTS/modules/{module}/version/{version}?key=AIzaSyAbwX5JRlmsLeygY2WWihpIJPXFLueOQ3U"!
 
-RESULT_DIR2026.01.22_11.15.57*Ò
+RESULT_DIR2026.11.27_23.59.37*Ò
 testsdirÅ
-0¿/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/MEMS-Android-HAL-CTS_development/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/testcases2*com.android.tradefed.build.DeviceBuildInfo
+0¿/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL-CTS_PR-81/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/testcases2*com.android.tradefed.build.DeviceBuildInfo
 invocation-id1©
 command_line_args“cts -s 192.168.0.12:5555 --skip-all-system-status-check --retry-strategy RETRY_ANY_FAILURE --max-testcase-run-count 3 -m CtsSensorTestCases -l INFOd
  invocation-external-dependencies@com.android.tradefed.dependencies.connectivity.NetworkDependencye
 adb_versionV1.0.41 subVersion: 28.0.2-debian install path: /usr/lib/android-sdk/platform-tools/adb
 java_version21.0.4ª
-java_classpath—/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/MEMS-Android-HAL-CTS_development/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/tools/tradefed.jar:/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/MEMS-Android-HAL-CTS_development/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/tools/ats_console_deploy.jar:/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/MEMS-Android-HAL-CTS_development/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/tools/ats_olc_server_local_mode_deploy.jar:/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/MEMS-Android-HAL-CTS_development/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/tools/compatibility-host-util.jar:/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/MEMS-Android-HAL-CTS_development/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/tools/compatibility-tradefed.jar:/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/MEMS-Android-HAL-CTS_development/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/tools/cts-tradefed-tests.jar:/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/MEMS-Android-HAL-CTS_development/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/tools/cts-tradefed.jar:/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/MEMS-Android-HAL-CTS_development/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/tools/loganalysis.jar">8
-SERVER_REFERENCE$359f24fa-a8d5-451f-9227-05d39bf53c2a 
+java_classpath—/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL-CTS_PR-81/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/tools/tradefed.jar:/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL-CTS_PR-81/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/tools/ats_console_deploy.jar:/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL-CTS_PR-81/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/tools/ats_olc_server_local_mode_deploy.jar:/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL-CTS_PR-81/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/tools/compatibility-host-util.jar:/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL-CTS_PR-81/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/tools/compatibility-tradefed.jar:/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL-CTS_PR-81/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/tools/cts-tradefed-tests.jar:/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL-CTS_PR-81/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/tools/cts-tradefed.jar:/home/btm5rt/jenkins/CLJ-C-005DF/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL-CTS_PR-81/build/SMI240/out_hal/android15/multihal/aidl/host/linux-x86/cts/android-cts/tools/loganalysis.jar">8
+SERVER_REFERENCE$ab6db112-72ec-4ed2-849b-29cc43a59c3e 

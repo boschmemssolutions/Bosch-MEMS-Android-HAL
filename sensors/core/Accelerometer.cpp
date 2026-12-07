@@ -1,5 +1,7 @@
 /*
- * Copyright (C) 2024-2026 Robert Bosch GmbH
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -38,7 +40,6 @@ void Accelerometer::init(int deviceNum) {
 }
 
 void Accelerometer::enableSensor(bool enable) {
-  checkAndUpdateRange();
   mSensorThread->enable(ACCEL_IDX, enable, mSysfsPower, enable ? mAccelData.sysfsEnable : mAccelData.sysfsDisable);
 }
 
@@ -107,5 +108,45 @@ void Accelerometer::checkAndUpdateRange() {
   mSensorData.resolution = gravityToAcceleration(static_cast<int>(range) / 32768.0f);
   mSensorThread->setResolution(ACCEL_IDX, mSensorData.resolution);
 }
+
+void Accelerometer::update(const std::vector<SensorValues>& values) {
+  // Suspend dynamic-calibration learning/persistence while the one-shot static calibration service
+  // is running, so the two calibrators never update the shared bias property concurrently. The
+  // stillness monitor keeps running (it only publishes verdicts, never writes the shared property).
+  const bool dynamicActive = mDynamicCalibrationEnabled && !isStaticCalibrationActive();
+  int64_t lastTimestampNs = 0;
+  for (const auto& value : values) {
+    if (!value.flushRequest && value.data.size() >= 3) {
+      // Publish accelerometer-based stillness verdicts consumed by the gyro (and this accel's own)
+      // bias estimator. The monitor self-calibrates gravity via a slow EMA, so it is fed the
+      // physical (raw) acceleration; the streams are not sample-synchronized, so the monitor
+      // matches verdicts by timestamp freshness.
+      if (mStillnessMonitor) {
+        mStillnessMonitor->updateAccel(value.data[0], value.data[1], value.data[2], value.timestamp);
+      }
+      // Feed RAW accel samples to the gravity-radial bias estimator so it learns the ABSOLUTE bias.
+      // This is persisted to the single shared <acc>_bias.config property (last writer wins with the
+      // oneshot calibration service) and applied once downstream in SensorCore::update via mBias.
+      if (dynamicActive) {
+        mDynamicCalibrator.process(value.data[0], value.data[1], value.data[2], value.timestamp);
+      }
+      lastTimestampNs = value.timestamp;
+    }
+  }
+
+  // Refresh the single applied bias from the estimator (absolute bias) so runtime drift correction
+  // reaches both the calibrated stream (SensorCore::update) and the uncalibrated stream (getBias),
+  // then persist it (throttled) so it can be seeded at the next startup.
+  if (dynamicActive && lastTimestampNs != 0) {
+    const auto estimatedBias = mDynamicCalibrator.getBias();
+    setBias(estimatedBias);
+    maybePersistDynamicBias(estimatedBias, lastTimestampNs);
+  }
+
+  // Forward to base class for normal distribution to observers.
+  SensorCore::update(values);
+}
+
+void Accelerometer::seedDynamicCalibrator(const std::array<float, 3>& bias) { mDynamicCalibrator.seedBias(bias); }
 
 }  // namespace bosch::sensors

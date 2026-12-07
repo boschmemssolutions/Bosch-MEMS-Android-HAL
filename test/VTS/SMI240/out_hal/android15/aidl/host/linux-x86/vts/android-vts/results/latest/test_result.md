@@ -11,9 +11,9 @@ Test Report
 | --- | --- |
 | Suite / Plan | VTS / vts-bosch |
 | Suite / Build | 15\_r3 / eng.coder |
-| Host Info | Result/@start CLJ-C-005DF (Linux - 6.5.0-26-generic) |
-| Start time / End Time | Thu Jan 22 12:58:29 UTC 2026 / Thu Jan 22 13:05:31 UTC 2026 |
-| Tests Passed | 32 |
+| Host Info | Result/@start CLJ-C-005DF (Linux - 6.8.0-147-generic) |
+| Start time / End Time | Fri Nov 27 17:48:30 UTC 2026 / Fri Nov 27 17:55:50 UTC 2026 |
+| Tests Passed | 36 |
 | Tests Failed | 0 |
 | Modules Done | 3 |
 | Modules Total | 3 |
@@ -26,6 +26,6 @@ Test Report
 
 | Module | Passed | Failed | Assumption Failure | Ignored | Total Tests | Done | Reason |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [arm64-v8a BoschAidlHalSensorsTargetTest](module_reports/arm64-v8a_BoschAidlHalSensorsTargetTest.md) | 15 | 0 | 0 | 0 | 15 | true |  |
+| [arm64-v8a BoschAidlHalSensorsTargetTest](module_reports/arm64-v8a_BoschAidlHalSensorsTargetTest.md) | 18 | 0 | 0 | 0 | 18 | true |  |
 | [arm64-v8a VtsAidlHalSensorsTargetTest](module_reports/arm64-v8a_VtsAidlHalSensorsTargetTest.md) | 13 | 0 | 0 | 0 | 13 | true |  |
-| [arm64-v8a VtsHalSensorManagerTargetTest](module_reports/arm64-v8a_VtsHalSensorManagerTargetTest.md) | 4 | 0 | 0 | 1 | 5 | true |  |  
+| [arm64-v8a VtsHalSensorManagerTargetTest](module_reports/arm64-v8a_VtsHalSensorManagerTargetTest.md) | 5 | 0 | 0 | 0 | 5 | true |  |  

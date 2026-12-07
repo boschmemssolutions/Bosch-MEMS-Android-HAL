@@ -1,5 +1,7 @@
 /*
- * Copyright (C) 2024 Robert Bosch GmbH
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -39,14 +41,12 @@ private:
     .maxRange = AccelRange::RANGE_16G,
     .odrMap =
       {
-        {80000, "12"},
-        {40000, "25"},
-        {20000, "50"},
-        {10000, "100"},
-        {5000, "200"},
-        {2500, "400"},
-        {1250, "800"},
-        {625, "1600"},
+        {80000, "12.500000"},
+        {40000, "25.000000"},
+        {20000, "50.000000"},
+        {10000, "100.000000"},
+        {5000, "200.000000"},
+        {2500, "400.000000"},
       },
   };
 };
@@ -63,17 +63,15 @@ private:
     .sysfsTrigger = "smi330-trigger",
     .defaultRange = GyroRange::RANGE_250_DEG_S,
     .minRange = GyroRange::RANGE_125_DEG_S,
-    .maxRange = GyroRange::RANGE_500_DEG_S,
+    .maxRange = GyroRange::RANGE_2000_DEG_S,
     .odrMap =
       {
-        {80000, "12"},
-        {40000, "25"},
-        {20000, "50"},
-        {10000, "100"},
-        {5000, "200"},
-        {2500, "400"},
-        {1250, "800"},
-        {625, "1600"},
+        {80000, "12.500000"},
+        {40000, "25.000000"},
+        {20000, "50.000000"},
+        {10000, "100.000000"},
+        {5000, "200.000000"},
+        {2500, "400.000000"},
       },
     .powerOnForChange = false,
   };
@@ -91,13 +89,13 @@ public:
   ~Smi330Gravity() = default;
 };
 
-class Smi330AccUncalibrated : public Dummy {
+class Smi330AccUncalibrated : public Uncalibrated {
 public:
   Smi330AccUncalibrated(const std::shared_ptr<SensorCore> base);
   ~Smi330AccUncalibrated() = default;
 };
 
-class Smi330GyroUncalibrated : public Dummy {
+class Smi330GyroUncalibrated : public Uncalibrated {
 public:
   Smi330GyroUncalibrated(const std::shared_ptr<SensorCore> base);
   ~Smi330GyroUncalibrated() = default;

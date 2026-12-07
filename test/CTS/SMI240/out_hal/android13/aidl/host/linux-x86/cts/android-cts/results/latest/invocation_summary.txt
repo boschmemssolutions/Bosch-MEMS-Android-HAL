@@ -2,22 +2,22 @@ TEXT:
 ============================================
 ================= Results ==================
 =============== Consumed Time ==============
-    arm64-v8a CtsSensorTestCases[instant]: 47m 51s
-    armeabi-v7a CtsSensorTestCases: 43m 31s
-    arm64-v8a CtsSensorTestCases: 43m 30s
-Total aggregated tests run time: 2h 14m 52s
+    arm64-v8a CtsSensorTestCases[instant]: 47m 52s
+    armeabi-v7a CtsSensorTestCases: 44m 14s
+    arm64-v8a CtsSensorTestCases: 44m 13s
+Total aggregated tests run time: 2h 16m 20s
 ============== TOP 3 Slow Modules ==============
-    arm64-v8a CtsSensorTestCases[instant]: 0.15 tests/sec [417 tests / 2871394 msec]
-    armeabi-v7a CtsSensorTestCases: 0.15 tests/sec [399 tests / 2611079 msec]
-    arm64-v8a CtsSensorTestCases: 0.15 tests/sec [399 tests / 2610290 msec]
+    arm64-v8a CtsSensorTestCases[instant]: 0.15 tests/sec [417 tests / 2872936 msec]
+    armeabi-v7a CtsSensorTestCases: 0.15 tests/sec [399 tests / 2654562 msec]
+    arm64-v8a CtsSensorTestCases: 0.15 tests/sec [399 tests / 2653450 msec]
 ============== Modules Preparation Times ==============
-    arm64-v8a CtsSensorTestCases => prep = 4750 ms || clean = 1626 ms
-    arm64-v8a CtsSensorTestCases[instant] => prep = 2856 ms || clean = 1584 ms
-    armeabi-v7a CtsSensorTestCases => prep = 4728 ms || clean = 1599 ms
-Total preparation time: 12s  ||  Total tear down time: 4s
+    arm64-v8a CtsSensorTestCases => prep = 4475 ms || clean = 1474 ms
+    arm64-v8a CtsSensorTestCases[instant] => prep = 2597 ms || clean = 1627 ms
+    armeabi-v7a CtsSensorTestCases => prep = 4828 ms || clean = 1587 ms
+Total preparation time: 11s  ||  Total tear down time: 4s
 =======================================================
 =============== Summary ===============
-Total Run time: 2h 17m 1s
+Total Run time: 2h 18m 20s
 3/3 modules completed
 Total Tests       : 1215
 PASSED            : 1215

@@ -1,6 +1,8 @@
 /*
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
  * Copyright (C) 2021 The Android Open Source Project
- * Copyright (C) 2025 Robert Bosch GmbH
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -45,7 +47,6 @@ class SensorsHalAidl : public BnSensors, public ISensorsEventCallback {
 public:
   SensorsHalAidl()
     : mEventQueueFlag(nullptr),
-      mNextHandle(1),
       mOutstandingWakeUpEvents(0),
       mReadWakeLockQueueRun(false),
       mAutoReleaseWakeLockTime(0),
@@ -56,7 +57,9 @@ public:
   virtual ~SensorsHalAidl() {
     deleteEventFlag();
     mReadWakeLockQueueRun = false;
-    mWakeLockThread.join();
+    if (mWakeLockThread.joinable()) {
+      mWakeLockThread.join();
+    }
   }
 
   ::ndk::ScopedAStatus activate(int32_t in_sensorHandle, bool in_enabled) override;
@@ -125,11 +128,13 @@ public:
           ev.uncalibrated_gyro.x_bias = event.payload.get<Event::EventPayload::uncal>().xBias;
           ev.uncalibrated_gyro.y_bias = event.payload.get<Event::EventPayload::uncal>().yBias;
           ev.uncalibrated_gyro.z_bias = event.payload.get<Event::EventPayload::uncal>().zBias;
-        } else {
+        } else if (event.payload.getTag() == Event::EventPayload::Tag::vec3) {
           ev.acceleration.x = event.payload.get<Event::EventPayload::vec3>().x;
           ev.acceleration.y = event.payload.get<Event::EventPayload::vec3>().y;
           ev.acceleration.z = event.payload.get<Event::EventPayload::vec3>().z;
           ev.acceleration.status = (int32_t)event.payload.get<Event::EventPayload::vec3>().status;
+        } else {
+          continue;
         }
         channel->write(&ev);
       }
@@ -213,8 +218,6 @@ private:
   std::shared_ptr<::aidl::android::hardware::sensors::ISensorsCallback> mCallback;
   // A map of the available sensors.
   std::map<int32_t, std::shared_ptr<Sensor>> mSensors;
-  // The next available sensor handle.
-  int32_t mNextHandle;
   // A list of the available sensors
   bosch::sensors::SensorList mSensorList;
   // Lock to protect writes to the FMQs.

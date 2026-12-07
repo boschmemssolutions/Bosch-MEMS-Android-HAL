@@ -1,0 +1,153 @@
+11-25 23:44:46.671 10123  1649  1759 W MediaProvider: isAppCloneUserPair for user 0: false
+11-25 23:44:46.818 10123  1649  1759 W MediaProvider: Ignoring param:deletedata post U for external apps
+11-25 23:44:46.831 10123  1649  1759 I MediaProvider: Deleted 1 0 0 0 0 0 0 items on external_primary due to com.android.shell
+11-25 23:44:47.151  1000   713   801 I commit_sys_config_file: [settings-0-0,13]
+11-25 23:44:47.730 shell  8373  8373 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-25 23:44:47.746 shell  8373  8373 I AndroidRuntime: Using default boot image
+11-25 23:44:47.746 shell  8373  8373 I AndroidRuntime: Leaving lock profiling enabled
+11-25 23:44:47.757 shell  8373  8373 I app_process: Core platform API reporting enabled, enforcing=false
+11-25 23:44:47.758 shell  8373  8373 I app_process: Using CollectorTypeCMC GC.
+11-25 23:44:48.256 shell  8373  8373 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+11-25 23:44:48.313 shell  8373  8373 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+11-25 23:44:48.313 shell  8373  8373 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/8/icu") succeeded. 
+11-25 23:44:48.315 shell  8373  8373 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt75l.dat
+11-25 23:44:48.321 shell  8373  8373 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+11-25 23:44:48.325 shell  8373  8373 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+11-25 23:44:48.406 shell  8373  8373 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+11-25 23:44:48.407 shell  8373  8373 D AndroidRuntime: Calling main entry com.android.commands.content.Content
+11-25 23:44:48.430 shell  8373  8373 I service_manager_slow: [11,activity]
+11-25 23:44:48.452  1000   713  4259 D ActivityManager: sync unfroze 3510 android.tradefed.contentprovider for 7
+11-25 23:44:48.454  1000   713   904 D BackgroundInstallControlService: Package event received: 0
+11-25 23:44:48.454  1000   713   802 I am_unfreeze: [3510,android.tradefed.contentprovider,7]
+11-25 23:44:48.454  1000   713  4259 I am_uid_active: 1010139
+11-25 23:44:48.473 1010139  3510  8384 E TradefedContentProvider: Query - File from uri: 'content://android.tradefed.contentprovider/%252Fsdcard%252Freport-log-files%252F' does not exists.
+11-25 23:44:48.477 shell  8373  8373 D AndroidRuntime: Shutting down VM
+11-25 23:44:48.486  root   468   580 I netd    : tetherGetStats() -> {[]} <1.62ms>
+11-25 23:44:49.428  1000   713   747 I ActivityManager: Force stopping android.tradefed.contentprovider appid=10139 user=-1: deletePackageX
+11-25 23:44:49.429  1000   713   772 I AppsFilter: interaction: PackageSetting{7b4a8f2 com.android.microdroid.empty_payload/10133} -> PackageSetting{812b7c1 android.tradefed.contentprovider/10139} BLOCKED
+11-25 23:44:49.429  1000   713   772 I AppsFilter: interaction: PackageSetting{7b4a8f2 com.android.microdroid.empty_payload/10133} -> PackageSetting{812b7c1 android.tradefed.contentprovider/10139} BLOCKED
+11-25 23:44:49.431  1000   713   747 I am_uid_stopped: 1010139
+11-25 23:44:49.431  1000   713   736 D DisplayManagerService: Drop pending events for gone uid 1010139
+11-25 23:44:49.433  1000   713   747 I ActivityManager: Killing 3510:android.tradefed.contentprovider/u10a139 (adj 905): stop android.tradefed.contentprovider due to deletePackageX
+11-25 23:44:49.433  1000   713   747 I am_kill : [10,3510,android.tradefed.contentprovider,905,stop android.tradefed.contentprovider due to deletePackageX,77076]
+11-25 23:44:49.453  1000   713  4271 V ActivityManager: Got obituary of 3510:android.tradefed.contentprovider
+11-25 23:44:49.454  root   470   470 I Zygote  : Process 3510 exited due to signal 9 (Killed)
+11-25 23:44:49.460  1000   713   750 I libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1010139/pid_3510
+11-25 23:44:49.461  1017   290   315 I keystore2: system/security/keystore2/src/maintenance.rs:461 - clearNamespace(r#APP, nspace=10139)
+11-25 23:44:49.465  1017   290   315 I keystore2: system/security/keystore2/src/maintenance.rs:461 - clearNamespace(r#APP, nspace=1010139)
+11-25 23:44:49.556  1000   713   772 I commit_sys_config_file: [package,89]
+11-25 23:44:49.560  1000   713   772 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+11-25 23:44:49.553  root     0     0 I logd    : start watching /data/system/packages.list ...
+11-25 23:44:49.562  root     0     0 I logd    : ReadPackageList, total packages: 142
+11-25 23:44:49.561  1000   713   772 D PackageManager: Clear ephemeral installer activity
+11-25 23:44:49.561  1000   713   904 D BackgroundInstallControlService: Package event received: 2
+11-25 23:44:49.562  1000   713   904 D BackgroundInstallControlService: handlePackageRemove: removing android.tradefed.contentprovider from 0
+11-25 23:44:49.562  1000   713  1664 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-25 23:44:49.562  1000   713  1664 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-25 23:44:49.562  1000   713  1664 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-25 23:44:49.586  1000   713   770 I commit_sys_config_file: [package-user-0,30]
+11-25 23:44:49.587  1000   713   772 I ActivityManager: Force stopping android.tradefed.contentprovider appid=10139 user=10: pkg removed
+11-25 23:44:49.591  1000   713   772 W IPCThreadState: Sending oneway calls to frozen process.
+11-25 23:44:49.593  1000   713   772 W IPCThreadState: Sending oneway calls to frozen process.
+11-25 23:44:49.602 radio  1079  1079 D CarrierSvcBindHelper: onPackageRemoved: android.tradefed.contentprovider
+11-25 23:44:49.603  1000   713   903 D ShortcutService: received package broadcast intent: Intent { act=android.intent.action.PACKAGE_REMOVED dat=package: flg=0x4000010 (has extras) }
+11-25 23:44:49.603  1000   713   903 D ShortcutService: removing package: android.tradefed.contentprovider userId=10
+11-25 23:44:49.603  1000   713   903 D ShortcutService: handlePackageRemoved: android.tradefed.contentprovider userId=10
+11-25 23:44:49.607  1000   713   772 I ActivityManager: Force stopping android.tradefed.contentprovider appid=10139 user=0: pkg removed
+11-25 23:44:49.610  1000   947  1019 D CarPackageManagerService: Updating allowlist and denylist mapping for package: android.tradefed.contentprovider for UserId: 10
+11-25 23:44:49.610  1000   947  1019 W CarPackageManagerService: android.tradefed.contentprovider not installed! User Id: 10
+11-25 23:44:49.610  1000   947  1019 D CarPackageManagerService: Updating allowlist and denylist mapping for package: android.tradefed.contentprovider for UserId: 0
+11-25 23:44:49.611  1000   947  1019 W CarPackageManagerService: android.tradefed.contentprovider not installed! User Id: 0
+11-25 23:44:49.611  1000   713   772 W IPCThreadState: Sending oneway calls to frozen process.
+11-25 23:44:49.617  1000   713   825 V StorageManagerService: Package android.tradefed.contentprovider does not have legacy storage
+11-25 23:44:49.622  1000   713   825 V StorageManagerService: Package android.tradefed.contentprovider does not have legacy storage
+11-25 23:44:49.624  1000   713   821 I system_server: AssetManager2(0xb4000070421ec8f8) locale list changing from [] to [en-US]
+11-25 23:44:49.633  1000   713   824 I system_server: AssetManager2(0xb4000070421e5b98) locale list changing from [] to [en-US]
+11-25 23:44:49.635  1000   713   713 I notification_cancel_all: [1000,713,android.tradefed.contentprovider,10,0,0,5,NULL]
+11-25 23:44:49.635  1000   713   735 I ServiceWatcher: [TrustManagerService] chose new implementation null
+11-25 23:44:49.636  1000   713   735 I ServiceWatcher: [TrustManagerService] chose new implementation null
+11-25 23:44:49.637  1000   713   827 I service_manager_slow: [12,backup]
+11-25 23:44:49.639  1000   713   738 I system_server: AssetManager2(0xb4000070421f2078) locale list changing from [] to [en-US]
+11-25 23:44:49.647  1000   947  1019 D CarPackageManagerService: Updating allowlist and denylist mapping for package: android.tradefed.contentprovider for UserId: 10
+11-25 23:44:49.648  1000   713   847 W WifiService: Couldn't get PackageInfo for package:android.tradefed.contentprovider
+11-25 23:44:49.649  1000   713   847 D WifiService: Remove settings for package:android.tradefed.contentprovider
+11-25 23:44:49.649  1000   713   847 D WifiConfigManager: Remove all networks for app ApplicationInfo{bcebef1 android.tradefed.contentprovider}
+11-25 23:44:49.649  1000   713   847 I PasspointManager: No app ops listener found for android.tradefed.contentprovider
+11-25 23:44:49.649  1000   713   824 I system_server: AssetManager2(0xb4000070421efaf8) locale list changing from [] to [en-US]
+11-25 23:44:49.651  1000   713   824 I system_server: AssetManager2(0xb40000704217e358) locale list changing from [] to [en-US]
+11-25 23:44:49.652 radio  1079  1079 D CarrierSvcBindHelper: onPackageRemoved: android.tradefed.contentprovider
+11-25 23:44:49.657  1000   713   824 I system_server: AssetManager2(0xb4000070421f0138) locale list changing from [] to [en-US]
+11-25 23:44:49.660  1000   947  1019 W CarPackageManagerService: android.tradefed.contentprovider not installed! User Id: 10
+11-25 23:44:49.660  1000   947  1019 D CarPackageManagerService: Updating allowlist and denylist mapping for package: android.tradefed.contentprovider for UserId: 0
+11-25 23:44:49.661  1000   713   746 W TextServicesManagerService: no available spell checker services found
+11-25 23:44:49.664  1000   947  1019 W CarPackageManagerService: android.tradefed.contentprovider not installed! User Id: 0
+11-25 23:44:49.666  1000   713   713 I ConditionProviders: Disallowing condition provider android.tradefed.contentprovider (userSet: true)
+11-25 23:44:49.670  1000   713   806 I RoleService: Granting default roles...
+11-25 23:44:49.674  1000   713  2713 W Role    : Cannot get ApplicationInfo for default holder: com.android.messaging
+11-25 23:44:49.680  1000   713   903 D ShortcutService: received package broadcast intent: Intent { act=android.intent.action.PACKAGE_REMOVED dat=package: flg=0x4000010 (has extras) }
+11-25 23:44:49.680  1000   713   903 D ShortcutService: removing package: android.tradefed.contentprovider userId=0
+11-25 23:44:49.681  1000   713   903 D ShortcutService: handlePackageRemoved: android.tradefed.contentprovider userId=0
+11-25 23:44:49.681  1000   713   770 I commit_sys_config_file: [package-user-10,124]
+11-25 23:44:49.718  1000   713   806 I RoleService: Granting default roles...
+11-25 23:44:49.727  1000   713  2711 W Role    : Cannot get ApplicationInfo for default holder: com.android.messaging
+11-25 23:44:49.730  1000   713  2711 W Role    : Cannot get ApplicationInfo for default holder: com.android.contacts
+11-25 23:44:49.730  1000   713   772 I AppsFilter: interaction: PackageSetting{7b4a8f2 com.android.microdroid.empty_payload/10133} -> PackageSetting{89464db com.android.tradefed.utils.wifi/10136} BLOCKED
+11-25 23:44:49.731  1000   713   772 I AppsFilter: interaction: PackageSetting{7b4a8f2 com.android.microdroid.empty_payload/10133} -> PackageSetting{89464db com.android.tradefed.utils.wifi/10136} BLOCKED
+11-25 23:44:49.731  1000   713  2711 W Role    : Cannot get ApplicationInfo for default holder: com.android.settings.intelligence
+11-25 23:44:49.784  1000   713   713 W Looper  : Slow dispatch took 104ms main h=android.app.ActivityThread$H c=android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0@43355c5 m=0
+11-25 23:44:49.789  1000   713   824 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-25 23:44:49.793  1000   713   713 I Telecom : CarModeTracker: Package android.tradefed.contentprovider is not tracked.: SSH.oR@AHI🔒
+11-25 23:44:49.794  1000   713   713 I Telecom : InCallController: updateCarModeForConnections: car mode apps: : SSH.oR@AHI🔒
+11-25 23:44:49.794  1000   713   713 I Telecom : InCallController: update carmode current:UserHandle{10} parent:null: SSH.oR@AHI🔒
+11-25 23:44:49.798  1000   713  2711 W Role    : Cannot get ApplicationInfo for default holder: com.android.gallery3d
+11-25 23:44:49.799  1000   713   904 D BackgroundInstallControlService: Package event received: 0
+11-25 23:44:49.810  1017   290   315 I keystore2: system/security/keystore2/src/maintenance.rs:461 - clearNamespace(r#APP, nspace=10136)
+11-25 23:44:49.813  1017   290   315 I keystore2: system/security/keystore2/src/maintenance.rs:461 - clearNamespace(r#APP, nspace=1010136)
+11-25 23:44:49.830  1000   713   796 I RollbackManager: broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=android.tradefed.contentprovider
+11-25 23:44:49.837  1000   713   726 I system_server: Background concurrent mark compact GC freed 18MB AllocSpace bytes, 44(1432KB) LOS objects, 49% free, 23MB/46MB, paused 3.180ms,2.928ms total 274.671ms
+11-25 23:44:49.842  1000   713   892 I commit_sys_config_file: [session_index,12]
+11-25 23:44:49.854  1000   713   892 I commit_sys_config_file: [blobs_index,12]
+11-25 23:44:49.917  1000   713   772 I commit_sys_config_file: [package,89]
+11-25 23:44:49.917  1000   713   747 I dvm_lock_sample: [system_server,1,ActivityManager,89,PackageManagerService.java,1211,com.android.server.pm.Computer com.android.server.pm.PackageManagerService.snapshotComputer(boolean),RemovePackageHelper.java,482,void com.android.server.pm.RemovePackageHelper.removePackageDataLIF(com.android.server.pm.PackageSetting, int, int[], com.android.server.pm.PackageRemovedInfo, int, boolean),17]
+11-25 23:44:49.918  1000   713   746 I dvm_lock_sample: [system_server,0,android.bg,108,PackageManagerService.java,1198,com.android.server.pm.Computer com.android.server.pm.PackageManagerService.snapshotComputer(boolean),,0,null,21]
+11-25 23:44:49.918  1000   713   746 W TextServicesManagerService: no available spell checker services found
+11-25 23:44:49.919  1000   713   713 W Looper  : Slow dispatch took 117ms main h=com.android.server.alarm.AlarmManagerService$AlarmHandler c=null m=11
+11-25 23:44:49.920  1000   713   713 I notification_cancel_all: [1000,713,android.tradefed.contentprovider,0,0,0,5,NULL]
+11-25 23:44:49.920  1000   713   713 W Looper  : Slow delivery took 241ms main h=com.android.server.notification.NotificationManagerService$WorkerHandler c=com.android.server.notification.NotificationManagerService$16@9133b58 m=0
+11-25 23:44:49.922  1000   713   713 I ConditionProviders: Disallowing condition provider android.tradefed.contentprovider (userSet: true)
+11-25 23:44:49.924  1000   713   796 I RollbackManager: broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=android.tradefed.contentprovider
+11-25 23:44:49.924  1000   713   847 W WifiService: Couldn't get PackageInfo for package:android.tradefed.contentprovider
+11-25 23:44:49.925 1010123  1875  1875 I MediaProvider: Invalidating LocalCallingIdentity cache for package android.tradefed.contentprovider. Reason: package android.intent.action.PACKAGE_REMOVED
+11-25 23:44:49.925 1010123  1875  1875 W MediaProvider: WorkProfileOwnerApps cache is empty
+11-25 23:44:49.925  1000   713   847 D WifiService: Remove settings for package:android.tradefed.contentprovider
+11-25 23:44:49.925 1010123  1875  1875 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@d5ba5b3[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+11-25 23:44:49.925  1000   713   847 D WifiConfigManager: Remove all networks for app ApplicationInfo{c225d96 android.tradefed.contentprovider}
+11-25 23:44:49.925 1010123  1875  1875 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@d5ba5b3[Locked by thread main]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+11-25 23:44:49.925  1000   713   847 I PasspointManager: No app ops listener found for android.tradefed.contentprovider
+11-25 23:44:49.925 1010123  1875  1875 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@d5ba5b3[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+11-25 23:44:49.926  1000   713   747 I ActivityManager: Force stopping com.android.tradefed.utils.wifi appid=10136 user=-1: deletePackageX
+11-25 23:44:49.927 10123  1649  1649 W MediaProvider: WorkProfileOwnerApps cache is empty
+11-25 23:44:49.928 10123  1649  1649 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@b165722[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+11-25 23:44:49.928 10123  1649  1649 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@b165722[Locked by thread main]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+11-25 23:44:49.928 10123  1649  1649 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@b165722[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+11-25 23:44:49.928  1000   713   824 I system_server: AssetManager2(0xb400007042172e18) locale list changing from [] to [en-US]
+11-25 23:44:49.920  root     0     0 I logd    : start watching /data/system/packages.list ...
+11-25 23:44:49.931  1000   713   904 D BackgroundInstallControlService: Package event received: 0
+11-25 23:44:49.934  1000   713   824 I system_server: AssetManager2(0xb4000070421ebf98) locale list changing from [] to [en-US]
+11-25 23:44:49.935  1000   713   772 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+11-25 23:44:49.935  1000   713   772 D PackageManager: Clear ephemeral installer activity
+11-25 23:44:49.936  1000   713   824 I system_server: AssetManager2(0xb4000070421ecc18) locale list changing from [] to [en-US]
+11-25 23:44:49.938  1000   713   904 D BackgroundInstallControlService: Package event received: 2
+11-25 23:44:49.938  1000   713   904 D BackgroundInstallControlService: handlePackageRemove: removing com.android.tradefed.utils.wifi from 0
+11-25 23:44:49.943  1000   713  4256 W JobInfo : Job 'com.android.providers.media.module/com.android.providers.media.MediaService#-300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+11-25 23:44:49.939  root     0     0 I logd    : ReadPackageList, total packages: 141
+11-25 23:44:49.945  1000   713  4271 W JobInfo : Job 'com.android.providers.media.module/com.android.providers.media.MediaService#-300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+11-25 23:44:49.947  1000   713   713 W IPCThreadState: Sending oneway calls to frozen process.
+11-25 23:44:49.952  1000   713  1664 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-25 23:44:49.952  1000   713  1664 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-25 23:44:49.952  1000   713  1664 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-25 23:44:49.963  1000   713   892 I commit_sys_config_file: [session_index,39]
+11-25 23:44:49.966 1010130  2449  2449 D PersistedStoragePackageUninstalledReceiver: Received android.intent.action.PACKAGE_FULLY_REMOVED for android.tradefed.contentprovider for u10
+11-25 23:44:49.982  root   468   580 I netd    : tetherGetStats() -> {[]} <1.62ms>
+11-25 23:44:49.994  1000   713   892 I commit_sys_config_file: [blobs_index,29]
+11-25 23:44:49.997  1000   713   770 I commit_sys_config_file: [package-user-0,79]

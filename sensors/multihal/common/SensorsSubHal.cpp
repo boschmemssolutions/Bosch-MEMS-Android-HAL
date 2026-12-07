@@ -1,6 +1,8 @@
 /*
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
  * Copyright (C) 2019 The Android Open Source Project
- * Copyright (C) 2024-2025 Robert Bosch GmbH
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -80,17 +82,20 @@ Return<Result> ISensorsSubHalBase::batch(int32_t sensorHandle, int64_t samplingP
 }
 
 void ISensorsSubHalBase::AddSensors() {
+  std::map<int32_t, int32_t> typeInstanceCount;
   for (const auto& sensor : mSensorList.getAvailableSensors()) {
     const auto& data = sensor->getSensorData();
     SensorInfo sensorInfo{};
-    sensorInfo.sensorHandle = mNextHandle++;
+    int32_t typeVal = static_cast<int32_t>(data.type);
+    sensorInfo.sensorHandle = (typeVal << 8) | typeInstanceCount[typeVal]++;
     sensorInfo.name = data.sensorName;
     sensorInfo.vendor = data.vendor;
     sensorInfo.type = static_cast<SensorType>(data.type);
     sensorInfo.typeAsString = "";
     sensorInfo.version = 1;
     sensorInfo.fifoReservedEventCount = 0;
-    sensorInfo.fifoMaxEventCount = 0;
+    sensorInfo.fifoMaxEventCount =
+      (data.scanType == bosch::sensors::ScanType::HW_FIFO) ? bosch::sensors::IIO_BUFFER_LENGTH : 0;
     sensorInfo.requiredPermission = "";
 
     switch (data.reportMode) {
@@ -101,8 +106,15 @@ void ISensorsSubHalBase::AddSensors() {
         sensorInfo.flags |= V1_0::SensorFlagBits::CONTINUOUS_MODE;
         sensorInfo.flags |= V1_0::SensorFlagBits::ADDITIONAL_INFO;
         sensorInfo.flags |= V1_0::SensorFlagBits::DIRECT_CHANNEL_ASHMEM;
-        sensorInfo.flags |=
-          (static_cast<int32_t>(RateLevel::NORMAL) << static_cast<uint8_t>(V1_0::SensorFlagShift::DIRECT_REPORT));
+        {
+          int32_t maxDirectRate = static_cast<int32_t>(RateLevel::NORMAL);
+          if (data.minDelayUs > 0 && data.minDelayUs <= 1250) {
+            maxDirectRate = static_cast<int32_t>(RateLevel::VERY_FAST);
+          } else if (data.minDelayUs > 0 && data.minDelayUs <= 5000) {
+            maxDirectRate = static_cast<int32_t>(RateLevel::FAST);
+          }
+          sensorInfo.flags |= (maxDirectRate << static_cast<uint8_t>(V1_0::SensorFlagShift::DIRECT_REPORT));
+        }
         break;
       case bosch::sensors::SensorReportingMode::ONE_SHOT:
         sensorInfo.flags |= V1_0::SensorFlagBits::ONE_SHOT_MODE;
@@ -122,8 +134,12 @@ void ISensorsSubHalBase::AddSensors() {
     sensorInfo.resolution = data.resolution;
 
     std::shared_ptr<Sensor> halSensor = std::make_shared<Sensor>(this /* callback */, sensorInfo, sensor);
-    mSensors[halSensor->getSensorInfo().sensorHandle] = halSensor;
-    ALOGD("AddSensor[%d] %s", halSensor->getSensorInfo().sensorHandle, halSensor->getSensorInfo().name.c_str());
+    int32_t handle = halSensor->getSensorInfo().sensorHandle;
+    if (mSensors.count(handle)) {
+      ALOGE("Duplicate sensor handle %d for %s", handle, halSensor->getSensorInfo().name.c_str());
+    }
+    mSensors[handle] = halSensor;
+    ALOGD("AddSensor[%d] %s", handle, halSensor->getSensorInfo().name.c_str());
   }
 }
 
@@ -264,7 +280,7 @@ Return<void> ISensorsSubHalBase::configDirectReport(int32_t sensorHandle, int32_
   channelIt->second->sensorHandles.insert(sensorHandle);
   sensorIt->second->addDirectChannel(channelHandle, channelIt->second->rateNs[sensorHandle]);
 
-  _hidl_cb(Result::OK, sensorHandle);
+  _hidl_cb(Result::OK, (rate == RateLevel::STOP) ? 0 : sensorHandle);
 
   return Void();
 }

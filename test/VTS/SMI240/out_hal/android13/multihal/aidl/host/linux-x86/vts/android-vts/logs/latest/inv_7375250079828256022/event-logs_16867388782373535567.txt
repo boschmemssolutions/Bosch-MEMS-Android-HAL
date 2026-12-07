@@ -1,0 +1,76 @@
+[invocation started]
+[    log: tradefed-expanded-config | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/tradefed-expanded-config_2050201448545369195.xml]
+[    log: InputDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/InputDeviceInfo.deviceinfo.json_1734951154428281871.txt.gz]
+[    log: CpuDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/CpuDeviceInfo.deviceinfo.json_15050758356865494125.txt.gz]
+[    log: ScreenDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/ScreenDeviceInfo.deviceinfo.json_16469234608620041183.txt.gz]
+[    log: SensorDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/SensorDeviceInfo.deviceinfo.json_4450612779131808344.txt.gz]
+[    log: ClientIdDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/ClientIdDeviceInfo.deviceinfo.json_17193102925294336827.txt.gz]
+[    log: UserDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/UserDeviceInfo.deviceinfo.json_11090572026187170814.txt.gz]
+[    log: framework_compatibility_matrix.xml | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/framework_compatibility_matrix.xml_2561095078720692796.txt.gz]
+[    log: HapticsDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/HapticsDeviceInfo.deviceinfo.json_18233897575332842639.txt.gz]
+[    log: MemoryDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/MemoryDeviceInfo.deviceinfo.json_8219782505876596799.txt.gz]
+[    log: ConfigurationDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/ConfigurationDeviceInfo.deviceinfo.json_1961629520498508536.txt.gz]
+[    log: GenericDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/GenericDeviceInfo.deviceinfo.json_4833401916561818347.txt.gz]
+[    log: VintfDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/VintfDeviceInfo.deviceinfo.json_7545516144663628584.txt.gz]
+[    log: MediaDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/MediaDeviceInfo.deviceinfo.json_15426419013304439822.txt.gz]
+[    log: VulkanDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/VulkanDeviceInfo.deviceinfo.json_12342522951540291335.txt.gz]
+[    log: CameraDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/CameraDeviceInfo.deviceinfo.json_6352873705834784777.txt.gz]
+[    log: GraphicsDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/GraphicsDeviceInfo.deviceinfo.json_4535502640814935603.txt.gz]
+[    log: framework_manifest.xml | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/framework_manifest.xml_9387663207705851535.txt.gz]
+[    log: LocaleDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/LocaleDeviceInfo.deviceinfo.json_3521246954461750645.txt.gz]
+[    log: FeatureDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/FeatureDeviceInfo.deviceinfo.json_17759291850948939315.txt.gz]
+[    log: PackageDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/PackageDeviceInfo.deviceinfo.json_17555276697407626000.txt.gz]
+[    log: device_manifest.xml | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/device_manifest.xml_14031148794035549228.txt.gz]
+[    log: AppStandbyDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/AppStandbyDeviceInfo.deviceinfo.json_10154979429714586942.txt.gz]
+[    log: device_compatibility_matrix.xml | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/device_compatibility_matrix.xml_5046903382753345782.txt.gz]
+[    log: StorageDeviceInfo.deviceinfo.json | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/StorageDeviceInfo.deviceinfo.json_938108559035922140.txt.gz]
+[    log: device_logcat_setup_192.168.137.14:5555 | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/device_logcat_setup_192.168.137.14:5555_2995845750594734926.txt]
+  [module arm64-v8a BoschAidlHalSensorsTargetTest started]
+    [run arm64-v8a BoschAidlHalSensorsTargetTest (testCount: 17,attempt: 0) started]
+      - test: Sensors/BoschSensorTest#SensorListContainsBoschSensor/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/BoschSensorTest#AccelerometerCheckSensorVector/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/BoschSensorTest#GyroscopeCheckSensorVector/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/BoschSensorTest#GravityCheckSensorVector/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/BoschSensorTest#LinearAccelerationCheckSensorVector/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/BoschSensorTest#AccelerometerCheckDirectChVector/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/BoschSensorTest#GyroscopeCheckDirectChVector/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/BoschSensorTest#GravityCheckDirectChVector/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/BoschSensorTest#LinearAccelerationCheckDirectChVector/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/BoschSensorTest#AccelerometerCheckMultiChannelVector/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/BoschSensorTest#GyroscopeCheckMultiChannelVector/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/BoschSensorTest#LinearAccelerationCheckMultiChannelVector/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/BoschSensorTest#GravityCheckMultiChannelVector/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/BoschSensorTest#AccelerometerCheckTemperature/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/BoschSensorTest#GyroscopeCheckTemperature/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/BoschSensorTest#AccelerometerIgnoresForeignScanElements/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/BoschSensorTest#ConfigCheck/0_android_hardware_sensors_ISensors_default (status=PASSED)
+    [run ended]
+  [module ended]
+  [module arm64-v8a VtsAidlHalSensorsTargetTest started]
+    [run arm64-v8a VtsAidlHalSensorsTargetTest (testCount: 12,attempt: 0) started]
+      - test: Sensors/SensorsAidlTest#SensorListValid/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/SensorsAidlTest#SetOperationMode/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/SensorsAidlTest#InjectSensorEventData/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/SensorsAidlTest#CallInitializeTwice/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/SensorsAidlTest#CleanupConnectionsOnInitialize/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/SensorsAidlTest#FlushSensor/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/SensorsAidlTest#FlushOneShotSensor/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/SensorsAidlTest#FlushInactiveSensor/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/SensorsAidlTest#Batch/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/SensorsAidlTest#Activate/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/SensorsAidlTest#NoStaleEvents/0_android_hardware_sensors_ISensors_default (status=PASSED)
+      - test: Sensors/SensorsAidlTest#DirectChannelAshmem/0_android_hardware_sensors_ISensors_default (status=PASSED)
+    [run ended]
+  [module ended]
+  [module arm64-v8a VtsHalSensorManagerV1_0TargetTest started]
+    [run arm64-v8a VtsHalSensorManagerV1_0TargetTest (testCount: 4,attempt: 0) started]
+      - test: PerInstance/SensorManagerTest#List/0_default (status=PASSED)
+      - test: PerInstance/SensorManagerTest#Ashmem/0_default (status=PASSED)
+      - test: PerInstance/SensorManagerTest#GetDefaultAccelerometer/0_default (status=PASSED)
+      - test: PerInstance/SensorManagerTest#Accelerometer/0_default (status=PASSED)
+    [run ended]
+  [module ended]
+[    log: device_logcat_test_192.168.137.14:5555 | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/device_logcat_test_192.168.137.14:5555_686745751237739139.txt]
+[    log: executeShellCommandLog_192.168.137.14:5555 | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/executeShellCommandLog_192.168.137.14:5555_15153488165079602917.txt.gz]
+[    log: host_adb_log | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/host_adb_log_15411378883446977446.txt]
+[    log: host_log | path: /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/host_log_17383089226924957508.txt]

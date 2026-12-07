@@ -1,6 +1,6 @@
 //
 // Copyright (C) 2019 The Android Open Source Project
-// Copyright (C) 2025 Robert Bosch GmbH
+// Copyright (C) 2024,2025,2026 Robert Bosch GmbH
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
@@ -20,6 +20,7 @@ cc_library_shared {
     relative_install_path: "hw",
     defaults: ["hidl_defaults"],
     owner: "Robert Bosch GmbH",
+    export_include_dirs: ["."],
     srcs: [
         "SensorsSubHal.cpp",
         "Sensor.cpp",
@@ -42,6 +43,10 @@ cc_library_shared {
         "libboschsensorcore",
         "libboschsensors",
         "libxml2",
+    ],
+    export_static_lib_headers: [
+        "libboschsensorcore",
+        "libboschsensors",
     ],
     header_libs: [
       "android.hardware.sensors@2.X-multihal.header",

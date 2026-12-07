@@ -1,6 +1,8 @@
 /*
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
  * Copyright (C) 2021 The Android Open Source Project
- * Copyright (C) 2024,2026 Robert Bosch GmbH
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -92,11 +94,11 @@ void Sensor::batch(int64_t samplingPeriodNs, int64_t maxReportLatencyNs) {
   ALOGD("Sensor batch %s %zu %zu", mSensorInfo.name.c_str(), static_cast<size_t>(samplingPeriodNs),
         static_cast<size_t>(maxReportLatencyNs));
 
-  int64_t usedSamplingPeriodNs;
-  int64_t usedDirectChannelRateNs;
+  int64_t effectiveRateNs;
   {
     std::lock_guard<std::mutex> lock(mMutex);
     mSamplingPeriodNs = samplingPeriodNs;
+    mMaxReportLatencyNs = maxReportLatencyNs;
 
     if (mSamplingPeriodNs < mSensorInfo.minDelayUs * 1000LL) {
       mSamplingPeriodNs = mSensorInfo.minDelayUs * 1000LL;
@@ -104,13 +106,11 @@ void Sensor::batch(int64_t samplingPeriodNs, int64_t maxReportLatencyNs) {
       mSamplingPeriodNs = mSensorInfo.maxDelayUs * 1000LL;
     }
 
-    usedSamplingPeriodNs = mSamplingPeriodNs;
-    usedDirectChannelRateNs = mDirectChannelRateNs;
+    const int64_t directRateNs = mDirectChannelEnabled ? mDirectChannelRateNs : std::numeric_limits<int64_t>::max();
+    effectiveRateNs = std::min<int64_t>(mSamplingPeriodNs, directRateNs);
   }
 
-  if (usedSamplingPeriodNs < usedDirectChannelRateNs) {
-    mSensor->batch(usedSamplingPeriodNs, maxReportLatencyNs);
-  }
+  mSensor->batch(effectiveRateNs, maxReportLatencyNs);
 }
 
 void Sensor::sendAdditionalInfoReport() {
@@ -148,27 +148,35 @@ void Sensor::activate(bool enable) {
   ALOGD("Sensor activate %s %d", mSensorInfo.name.c_str(), enable);
 
   bool updateNeeded = false;
+  bool directChannelActive = false;
+  int64_t directChannelRateNs;
   {
     std::lock_guard<std::mutex> lock(mMutex);
     if (mIsEnabled != enable) {
       updateNeeded = true;
       mIsEnabled = enable;
-      mNextSampleTimeNs = mIsEnabled ? 0 : std::numeric_limits<int64_t>::max();
     }
+    directChannelActive = mDirectChannelEnabled;
+    directChannelRateNs = mDirectChannelRateNs;
   }
 
   if (updateNeeded) {
-    mSensor->activate(enable);
     if (enable) {
-      mSensor->registerObserver(shared_from_this());
+      if (!directChannelActive) {
+        mSensor->activate(true);
+        mSensor->registerObserver(shared_from_this());
+      }
       sendAdditionalInfoReport();
     } else {
-      mSensor->removeObserver(shared_from_this());
+      if (!directChannelActive) {
+        mSensor->activate(false);
+        mSensor->removeObserver(shared_from_this());
+      } else {
+        mSensor->batch(directChannelRateNs, 0);
+      }
     }
   }
 }
-
-bool Sensor::isEnabled() { return mIsEnabled; }
 
 ScopedAStatus Sensor::flush() {
   ALOGD("Sensor flush %s", mSensorInfo.name.c_str());
@@ -234,10 +242,12 @@ void Sensor::removeDirectChannel(int32_t channelHandle) {
 }
 
 void Sensor::updateDirectChannel() {
+  bool updateNeeded = false;
+  bool normalModeActive = false;
   bool anyChannelEnabled = false;
-  bool needsBatch = false;
-  bool needsActivate = true;
   int64_t directChannelRateNs = std::numeric_limits<int64_t>::max();
+  int64_t normalRateNs = std::numeric_limits<int64_t>::max();
+  int64_t maxReportLatencyNs = 0;
   {
     std::lock_guard<std::mutex> lock(mMutex);
 
@@ -249,34 +259,31 @@ void Sensor::updateDirectChannel() {
         }
       }
     }
+    normalModeActive = mIsEnabled;
+    normalRateNs = normalModeActive ? mSamplingPeriodNs : std::numeric_limits<int64_t>::max();
+    maxReportLatencyNs = mMaxReportLatencyNs;
+    updateNeeded = (anyChannelEnabled != mDirectChannelEnabled) ||
+                   (anyChannelEnabled && (directChannelRateNs != mDirectChannelRateNs));
 
-    if (mDirectChannelRateNs != directChannelRateNs) {
-      mDirectChannelRateNs = directChannelRateNs;
-      if (anyChannelEnabled && (!mIsEnabled || (mDirectChannelRateNs < mSamplingPeriodNs))) {
-        needsBatch = true;
-      }
-    }
-
-    if (mDirectChannelEnabled != anyChannelEnabled) {
-      mDirectChannelEnabled = anyChannelEnabled;
-      mNextDirectChannelNs = mDirectChannelEnabled ? 0 : std::numeric_limits<int64_t>::max();
-      if (!mIsEnabled) {
-        needsActivate = true;
-      }
-    }
+    mDirectChannelRateNs = directChannelRateNs;
+    mDirectChannelEnabled = anyChannelEnabled;
   }
 
-  if (needsBatch) {
-    mSensor->batch(directChannelRateNs, 0);
-  }
-
-  if (needsActivate) {
-    mSensor->activate(anyChannelEnabled);
-
+  if (updateNeeded) {
     if (anyChannelEnabled) {
-      mSensor->registerObserver(shared_from_this());
+      mSensor->batch(std::min<int64_t>(normalRateNs, directChannelRateNs), anyChannelEnabled ? 0 : maxReportLatencyNs);
+
+      if (!normalModeActive) {
+        mSensor->activate(true);
+        mSensor->registerObserver(shared_from_this());
+      }
     } else {
-      mSensor->removeObserver(shared_from_this());
+      if (!normalModeActive) {
+        mSensor->activate(false);
+        mSensor->removeObserver(shared_from_this());
+      } else {
+        mSensor->batch(normalRateNs, 0);
+      }
     }
   }
 }
@@ -286,9 +293,12 @@ void Sensor::update(const std::vector<bosch::sensors::SensorValues>& values) {
   std::vector<Event> directEvents;
   const size_t xyzLength = 3;
   bool needsFlush = false;
+  const int64_t odrNs = mSensor->getOdrNs();
 
   {
     std::lock_guard<std::mutex> lock(mMutex);
+    const size_t decimationFactor = mSamplingPeriodNs / odrNs;
+    const size_t decimationFactorDirectChannel = mDirectChannelRateNs / odrNs;
 
     for (const auto& value : values) {
       if (static_cast<int>(value.type) == static_cast<int>(SensorType::META_DATA)) {
@@ -313,13 +323,18 @@ void Sensor::update(const std::vector<bosch::sensors::SensorValues>& values) {
         if ((mSensorInfo.type == SensorType::GYROSCOPE_UNCALIBRATED) ||
             (mSensorInfo.type == SensorType::ACCELEROMETER_UNCALIBRATED)) {
           if (value.data.size() == xyzLength) {
+            // Report the single applied bias so that uncalibrated - bias reproduces the calibrated
+            // stream. The dynamic estimator and the oneshot calibration service share the same
+            // <acc|gyro>_bias.config property (last writer wins), loaded into this value at startup.
+            // x/y/z stay raw.
+            const auto bias = mSensor->getBias();
             EventPayload::Uncal uncal = {
               .x = value.data[0],
               .y = value.data[1],
               .z = value.data[2],
-              .xBias = 0,
-              .yBias = 0,
-              .zBias = 0,
+              .xBias = bias[0],
+              .yBias = bias[1],
+              .zBias = bias[2],
             };
             event.payload.set<EventPayload::Tag::uncal>(uncal);
             // ALOGD("%f, %f, %f, %zu", uncal.x, uncal.y, uncal.z, static_cast<size_t>(event.timestamp));
@@ -328,6 +343,8 @@ void Sensor::update(const std::vector<bosch::sensors::SensorValues>& values) {
           }
         } else {
           if (value.data.size() == xyzLength) {
+            // The bias is already removed by SensorCore::update (single application point, shared by
+            // the normal and direct-report channels), so the calibrated value is reported as-is.
             EventPayload::Vec3 vec3 = {
               .x = value.data[0],
               .y = value.data[1],
@@ -342,17 +359,23 @@ void Sensor::update(const std::vector<bosch::sensors::SensorValues>& values) {
           }
         }
 
-        if (mDirectChannelEnabled) {
-          if (event.timestamp >= mNextDirectChannelNs) {
-            mNextDirectChannelNs = event.timestamp + mDirectChannelRateNs * bosch::sensors::MIN_VALID_TIMESTAMP_FACTOR;
-            directEvents.push_back(event);
-          }
-        }
-        if (mIsEnabled) {
-          if (event.timestamp >= mNextSampleTimeNs) {
-            mNextSampleTimeNs = event.timestamp + mSamplingPeriodNs * bosch::sensors::MIN_VALID_TIMESTAMP_FACTOR;
+        // Check needed because direct channel and normal mode can be active at the same time,
+        // data is received with the faster rate
+        if (mIsEnabled && mDirectChannelEnabled) {
+          mSampleCounter++;
+          if (mSampleCounter >= decimationFactor) {
             events.push_back(event);
+            mSampleCounter = 0;
           }
+          mDirectSampleCounter++;
+          if (mDirectSampleCounter >= decimationFactorDirectChannel) {
+            directEvents.push_back(event);
+            mDirectSampleCounter = 0;
+          }
+        } else if (mIsEnabled) {
+          events.push_back(event);
+        } else if (mDirectChannelEnabled) {
+          directEvents.push_back(event);
         }
       }
     }

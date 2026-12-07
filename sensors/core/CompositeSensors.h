@@ -1,5 +1,7 @@
 /*
- * Copyright (C) 2024,2026 Robert Bosch GmbH
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -17,6 +19,7 @@
 #ifndef ANDROID_HARDWARE_BOSCH_COMPOSITE_SENSORS_H
 #define ANDROID_HARDWARE_BOSCH_COMPOSITE_SENSORS_H
 
+#include <atomic>
 #include <deque>
 #include <memory>
 #include <mutex>
@@ -41,6 +44,7 @@ public:
   void batch(int64_t samplingPeriodNs, int64_t maxReportLatencyNs) override;
   void flush() override;
   bool readSensorTemperature(float* temperature) override;
+  int64_t getOdrNs() const override { return mOdrNs; }
   const SensorData& getSensorData() const override { return mSensorData; }
   const std::array<float, 9>& getRotationMatrix() const override { return mDependencyList[0]->getRotationMatrix(); };
   const std::array<float, 3>& getLocationVector() const override { return mDependencyList[0]->getLocationVector(); };
@@ -60,7 +64,8 @@ protected:
   std::mutex mMutex;
 
   bool mJustStarted{false};
-  int64_t mSamplingPeriodNs;
+  int64_t mSamplingPeriodNs{0};
+  std::atomic<int64_t> mOdrNs{0};
 
   std::atomic_bool mStopThread{false};
   std::condition_variable mWaitCV;
@@ -68,8 +73,7 @@ protected:
 
   int64_t mLastAccTimestampNs{0};
   int64_t mLastGyroTimestampNs{0};
-  int64_t mLastTimestampNs{0};
-  int64_t mMinValidDiffNs{0};
+  size_t mDecimationFactor{1};
 };
 
 class CompositeSensor : public CompositeSensorCore, public std::enable_shared_from_this<CompositeSensor> {
@@ -84,11 +88,7 @@ public:
 protected:
   SensorValues calculateGravity(const SensorValues& accValues, const SensorValues& gyroValues);
 
-  static constexpr size_t MAX_QUEUE_SIZE = 1024;
-
   float mGyroVar{0};
-  int64_t mAccelFlushRequestCount{0};
-  int64_t mGyroFlushRequestCount{0};
 
 private:
   static void startThread(CompositeSensor* sensor);
@@ -102,6 +102,16 @@ private:
   android::mat<float, 3, 4> getF(const android::vec4_t& q);
 
   std::function<SensorValues(const SensorValues&, const SensorValues&)> mCalcCallback;
+
+  bool mAccHasBias{false};
+  bool mGyroHasBias{false};
+  std::array<float, 3> mAccBias{0.0f, 0.0f, 0.0f};
+  std::array<float, 3> mGyroBias{0.0f, 0.0f, 0.0f};
+
+  size_t mAccSampleCounter{0};
+  size_t mGyroSampleCounter{0};
+  size_t mAccelFlushRequestCount{0};
+  size_t mGyroFlushRequestCount{0};
 
   std::deque<SensorValues> mAccValues;
   std::deque<SensorValues> mGyroValues;
@@ -132,18 +142,21 @@ public:
   SensorValues calc(const SensorValues& accValues, const SensorValues& gyroValues);
 };
 
-class Dummy : public CompositeSensorCore, public std::enable_shared_from_this<Dummy> {
+class Uncalibrated : public CompositeSensorCore, public std::enable_shared_from_this<Uncalibrated> {
 public:
-  Dummy(const std::shared_ptr<SensorCore> base);
-  ~Dummy() override;
+  Uncalibrated(const std::shared_ptr<SensorCore> base);
+  ~Uncalibrated() override;
 
   void activate(bool enable) override;
   void update(const std::vector<SensorValues>& values) override;
+  std::array<float, 3> getBias() const override;
+  std::array<float, 3> getEstimatedBias() const override;
 
 private:
   void run();
-  static void startThread(Dummy* sensor);
+  static void startThread(Uncalibrated* sensor);
 
+  size_t mSampleCounter{1};
   std::vector<SensorValues> mValues;
 };
 

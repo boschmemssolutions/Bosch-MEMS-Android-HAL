@@ -1,6 +1,8 @@
 /*
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
  * Copyright (C) 2019 The Android Open Source Project
- * Copyright (C) 2024-2025 Robert Bosch GmbH
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -27,8 +29,6 @@
 
 using ::android::hardware::sensors::V1_0::AdditionalInfo;
 using ::android::hardware::sensors::V1_0::AdditionalInfoType;
-using ::android::hardware::sensors::V1_0::EventPayload;
-using ::android::hardware::sensors::V1_0::OperationMode;
 using ::android::hardware::sensors::V1_0::Result;
 using ::android::hardware::sensors::V2_1::Event;
 using ::android::hardware::sensors::V2_1::SensorInfo;
@@ -59,10 +59,8 @@ public:
   const SensorInfo& getSensorInfo() const;
   void batch(int64_t samplingPeriodNs, int64_t maxReportLatencyNs);
   void activate(bool enable);
-  bool isEnabled();
   Result flush();
 
-  bool supportsDataInjection() const;
   Result injectEvent(const Event& event);
 
   void addDirectChannel(int32_t channelHandle, int64_t samplingPeriodNs);
@@ -82,9 +80,10 @@ private:
   bool mDirectChannelEnabled{false};
   int64_t mFlushRequestCount{0};
   int64_t mSamplingPeriodNs{0};
+  int64_t mMaxReportLatencyNs{0};
   int64_t mDirectChannelRateNs{0};
-  int64_t mNextSampleTimeNs{std::numeric_limits<int64_t>::max()};
-  int64_t mNextDirectChannelNs{std::numeric_limits<int64_t>::max()};
+  size_t mSampleCounter{0};
+  size_t mDirectSampleCounter{0};
 
   struct DirectChannel {
     bool enabled;

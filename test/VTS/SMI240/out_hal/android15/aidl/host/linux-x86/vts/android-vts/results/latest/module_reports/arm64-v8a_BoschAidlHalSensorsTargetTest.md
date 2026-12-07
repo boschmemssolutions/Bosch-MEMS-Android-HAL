@@ -23,4 +23,7 @@
 | Sensors/BoschSensorTest#GyroscopeCheckMultiChannelVector/0\_android\_hardware\_sensors\_ISensors\_default | pass |  |
 | Sensors/BoschSensorTest#LinearAccelerationCheckMultiChannelVector/0\_android\_hardware\_sensors\_ISensors\_default | pass |  |
 | Sensors/BoschSensorTest#GravityCheckMultiChannelVector/0\_android\_hardware\_sensors\_ISensors\_default | pass |  |
+| Sensors/BoschSensorTest#AccelerometerCheckTemperature/0\_android\_hardware\_sensors\_ISensors\_default | pass |  |
+| Sensors/BoschSensorTest#GyroscopeCheckTemperature/0\_android\_hardware\_sensors\_ISensors\_default | pass |  |
+| Sensors/BoschSensorTest#AccelerometerIgnoresForeignScanElements/0\_android\_hardware\_sensors\_ISensors\_default | pass |  |
 | Sensors/BoschSensorTest#ConfigCheck/0\_android\_hardware\_sensors\_ISensors\_default | pass |  |

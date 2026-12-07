@@ -1,0 +1,860 @@
+11-27 18:09:31 D/Configuration: Resolve and download remote files from @Option
+11-27 18:09:31 I/TestInvocation: Invocation was started with cmd: vts-bosch -s 192.168.137.14:5555 --primary-abi-only -l INFO
+11-27 18:09:31 D/InvocationExecution: Skip linking external directory as FileProperty was set.
+11-27 18:09:31 D/RunUtil: Running command [adb, version] with timeout: 2m 0s
+11-27 18:09:31 D/TestInvocation: Fetch build duration: 6 ms
+11-27 18:09:31 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:09:31 D/GlobalTestFilter: Setting up global filters
+11-27 18:09:31 D/BackgroundDeviceAction: Sleep for 5000 before starting logcat for 192.168.137.14:5555.
+11-27 18:09:31 I/TestInvocation: Starting invocation for 'vts-bosch' with '[ DeviceBuildInfo{bid=eng.she2rt.20250514.110827, serial=192.168.137.14:5555} on device '192.168.137.14:5555'] 
+11-27 18:09:31 D/RunUtil: Running command [chmod, ug+rwx, /tmp/eng.she2rt.20250514.110827] with timeout: 10s
+11-27 18:09:31 D/RunUtil: Running command [chmod, ug+rwx, /tmp/eng.she2rt.20250514.110827/vts-bosch] with timeout: 10s
+11-27 18:09:31 D/FileUtil: Creating temp directory at /tmp/eng.she2rt.20250514.110827/vts-bosch with prefix "inv_"
+11-27 18:09:31 D/RunUtil: Running command [chmod, ug+rwx, /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476] with timeout: 10s
+11-27 18:09:31 D/FileSystemLogSaver: Using log file directory /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476
+11-27 18:09:31 D/FileUtil: Creating temp directory at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476 with prefix "inv_"
+11-27 18:09:31 I/LogFileSaver: Using log file directory /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800
+11-27 18:09:31 D/CompatibilityProtoResultReporter: Proto Results Directory: /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/results/2026.11.27_18.09.31/proto
+11-27 18:09:31 D/FileUtil: Creating temp file at /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/results/2026.11.27_18.09.31/proto with prefix "tmp-proto" suffix ""
+11-27 18:09:31 D/CertificationSuiteResultReporter: Initializing result directory
+11-27 18:09:31 D/CertificationSuiteResultReporter: Results Directory: /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/results/2026.11.27_18.09.31
+11-27 18:09:31 D/CertificationSuiteResultReporter: Created log dir /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31
+11-27 18:09:31 D/FileUtil: Creating temp directory at /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31 with prefix "inv_"
+11-27 18:09:31 I/LogFileSaver: Using log file directory /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022
+11-27 18:09:31 D/CompatibilityProtoResultReporter: Proto Results Directory: /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/results/2026.11.27_18.09.31/proto
+11-27 18:09:31 D/LogFileSaver: Log data for tradefed-expanded-config is already compressed, skipping compression
+11-27 18:09:31 D/FileUtil: Creating temp file at /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022 with prefix "tradefed-expanded-config_" suffix ".xml"
+11-27 18:09:31 I/LogFileSaver: Saved log file /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022/tradefed-expanded-config_16792155588798179942.xml. [size=5172, elapsed=1ms]
+11-27 18:09:31 D/CertificationSuiteResultReporter: Saved logs for tradefed-expanded-config in /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022/tradefed-expanded-config_16792155588798179942.xml
+11-27 18:09:31 D/LogFileSaver: Log data for tradefed-expanded-config is already compressed, skipping compression
+11-27 18:09:31 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "tradefed-expanded-config_" suffix ".xml"
+11-27 18:09:31 I/LogFileSaver: Saved log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/tradefed-expanded-config_2050201448545369195.xml. [size=5172, elapsed=0ms]
+11-27 18:09:31 D/InvocationExecution: Starting device pre invocation setup for : '192.168.137.14:5555'
+11-27 18:09:31 D/NativeDevice: Using connection: com.android.tradefed.device.connection.DefaultConnection@47309e7e
+11-27 18:09:31 I/CommandInterrupter: Interrupt allowed
+11-27 18:09:31 D/InvocationExecution: Starting setup for device: '192.168.137.14:5555'
+11-27 18:09:31 D/InvocationExecution: starting preparer 'com.android.compatibility.common.tradefed.targetprep.VtsDeviceInfoCollector@3450e7e9' on device: '192.168.137.14:5555'
+11-27 18:09:31 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:09:31 I/NativeDeviceStateMonitor: Waiting 359999 ms for device 192.168.137.14:5555 boot complete
+11-27 18:09:31 I/DeviceStateMonitor: Waiting 359899 ms for device 192.168.137.14:5555 package manager
+11-27 18:09:31 I/NativeDeviceStateMonitor: Waiting 359775 ms for device 192.168.137.14:5555 external store
+11-27 18:09:32 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.vendor.manufacturer] with timeout: 45s
+11-27 18:09:32 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.first_api_level] with timeout: 45s
+11-27 18:09:32 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.vendor.manufacturer] with timeout: 45s
+11-27 18:09:32 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.cpu.abilist32] with timeout: 45s
+11-27 18:09:32 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.reference.fingerprint] with timeout: 45s
+11-27 18:09:33 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.name] with timeout: 45s
+11-27 18:09:33 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.tags] with timeout: 45s
+11-27 18:09:33 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.brand] with timeout: 45s
+11-27 18:09:33 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.fingerprint] with timeout: 45s
+11-27 18:09:33 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.vendor.model] with timeout: 45s
+11-27 18:09:33 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.device] with timeout: 45s
+11-27 18:09:33 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.id] with timeout: 45s
+11-27 18:09:33 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.bootimage.build.fingerprint] with timeout: 45s
+11-27 18:09:33 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:09:33 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.fingerprint] with timeout: 45s
+11-27 18:09:33 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.vendor.model] with timeout: 45s
+11-27 18:09:33 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.serialno] with timeout: 45s
+11-27 18:09:33 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.security_patch] with timeout: 45s
+11-27 18:09:33 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.cpu.abi] with timeout: 45s
+11-27 18:09:34 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.cpu.abilist64] with timeout: 45s
+11-27 18:09:34 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.base_os] with timeout: 45s
+11-27 18:09:34 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.vendor.build.fingerprint] with timeout: 45s
+11-27 18:09:34 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.board] with timeout: 45s
+11-27 18:09:34 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.type] with timeout: 45s
+11-27 18:09:34 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.cpu.abilist] with timeout: 45s
+11-27 18:09:34 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.release] with timeout: 45s
+11-27 18:09:34 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.cpu.abi2] with timeout: 45s
+11-27 18:09:34 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.odm.build.fingerprint] with timeout: 45s
+11-27 18:09:34 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.odm.build.version.incremental] with timeout: 45s
+11-27 18:09:34 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.odm.device] with timeout: 45s
+11-27 18:09:34 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.boot.product.hardware.sku] with timeout: 45s
+11-27 18:09:34 D/InvocationExecution: done with preparer 'com.android.compatibility.common.tradefed.targetprep.VtsDeviceInfoCollector@3450e7e9' on device: '192.168.137.14:5555' in 3s
+11-27 18:09:34 D/InvocationExecution: starting preparer 'com.android.compatibility.common.tradefed.targetprep.DeviceInfoCollector@55829919' on device: '192.168.137.14:5555'
+11-27 18:09:34 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.model] with timeout: 45s
+11-27 18:09:34 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.device] with timeout: 45s
+11-27 18:09:34 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.id] with timeout: 45s
+11-27 18:09:34 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.bootimage.build.fingerprint] with timeout: 45s
+11-27 18:09:34 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.manufacturer] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.serialno] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.security_patch] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.cpu.abilist32] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.reference.fingerprint] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.cpu.abi] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.cpu.abilist64] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.name] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.tags] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.incremental] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.brand] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.fingerprint] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.vendor.build.fingerprint] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.base_os] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.cpu.abilist] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.board] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.type] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.release] with timeout: 45s
+11-27 18:09:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.cpu.abi2] with timeout: 45s
+11-27 18:09:36 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:09:36 I/NativeDeviceStateMonitor: Waiting 360000 ms for device 192.168.137.14:5555 boot complete
+11-27 18:09:36 D/BackgroundDeviceAction: Waiting for device 192.168.137.14:5555 online before starting.
+11-27 18:09:36 D/BackgroundDeviceAction: Device 192.168.137.14:5555 now online.
+11-27 18:09:36 D/BackgroundDeviceAction: Starting logcat for 192.168.137.14:5555.
+11-27 18:09:36 I/DeviceStateMonitor: Waiting 359934 ms for device 192.168.137.14:5555 package manager
+11-27 18:09:36 I/NativeDeviceStateMonitor: Waiting 359832 ms for device 192.168.137.14:5555 external store
+11-27 18:09:36 I/ApkInstrumentationPreparer: Instrumenting package: com.android.compatibility.common.deviceinfo
+11-27 18:09:36 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:09:36 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:09:36 D/AndroidJUnitTest: Disabled test storage as it's not supported on that branch.
+11-27 18:09:36 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:09:37 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:09:37 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:09:37 D/CtsDeviceInfo.apk: Uploading CtsDeviceInfo.apk onto device '192.168.137.14:5555'
+11-27 18:09:37 D/Device: Uploading file onto device '192.168.137.14:5555'
+11-27 18:09:40 D/RunUtil: Running command [aapt, dump, badging, /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/testcases/CtsDeviceInfo/arm64/CtsDeviceInfo.apk] with timeout: 1m 0s
+11-27 18:09:40 W/FileUtil: Filename for prefix: temporary-stdout-[aapt, dump, badging, /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/testcases/CtsDeviceInfo/arm64/CtsDeviceInfo.apk] and suffix: .txt, would be too long for FileSystem,truncating it.
+11-27 18:09:40 W/FileUtil: Filename for prefix: temporary-errout-[aapt, dump, badging, /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/testcases/CtsDeviceInfo/arm64/CtsDeviceInfo.apk] and suffix: .txt, would be too long for FileSystem,truncating it.
+11-27 18:09:40 D/RunUtil: Running command [aapt, dump, xmltree, /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/testcases/CtsDeviceInfo/arm64/CtsDeviceInfo.apk, AndroidManifest.xml] with timeout: 1m 0s
+11-27 18:09:40 W/FileUtil: Filename for prefix: temporary-stdout-[aapt, dump, xmltree, /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/testcases/CtsDeviceInfo/arm64/CtsDeviceInfo.apk, AndroidManifest.xml] and suffix: .txt, would be too long for FileSystem,truncating it.
+11-27 18:09:40 W/FileUtil: Filename for prefix: temporary-errout-[aapt, dump, xmltree, /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/testcases/CtsDeviceInfo/arm64/CtsDeviceInfo.apk, AndroidManifest.xml] and suffix: .txt, would be too long for FileSystem,truncating it.
+11-27 18:09:40 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, appops, write-settings] with timeout: 2m 0s
+11-27 18:09:40 D/ListInstrumentationParser: instrumentation:com.android.compatibility.common.deviceinfo/androidx.test.runner.AndroidJUnitRunner (target=com.android.compatibility.common.deviceinfo)
+11-27 18:09:40 D/ListInstrumentationParser: 
+11-27 18:09:40 I/InstrumentationTest: No runner name specified. Using: androidx.test.runner.AndroidJUnitRunner.
+11-27 18:09:40 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:09:40 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:09:40 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:09:40 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:09:40 D/InstrumentationTest: Initializing com.android.tradefed.device.metric.CountTestCasesCollector for instrumentation.
+11-27 18:09:40 I/RemoteAndroidTest: Running am instrument -w -r --no-isolated-storage   -e newRunListenerMode true -e timeout_msec 300000 com.android.compatibility.common.deviceinfo/androidx.test.runner.AndroidJUnitRunner on raspberry_pi_4-192.168.137.14:5555
+11-27 18:10:08 D/TestDevice: Uninstalling com.android.compatibility.common.deviceinfo with extra args 
+11-27 18:10:08 D/ApkInstrumentationPreparer: Target preparation successful
+11-27 18:10:08 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:10:08 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:10:09 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:10:09 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:10:09 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:10:09 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:10:09 D/TradefedContentProvider.apk14600244170609921951.apk: Uploading TradefedContentProvider.apk14600244170609921951.apk onto device '192.168.137.14:5555'
+11-27 18:10:09 D/Device: Uploading file onto device '192.168.137.14:5555'
+11-27 18:10:10 D/RunUtil: Running command [aapt, dump, badging, /tmp/TradefedContentProvider.apk14600244170609921951.apk] with timeout: 1m 0s
+11-27 18:10:10 D/RunUtil: Running command [aapt, dump, xmltree, /tmp/TradefedContentProvider.apk14600244170609921951.apk, AndroidManifest.xml] with timeout: 1m 0s
+11-27 18:10:10 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, appops, write-settings] with timeout: 2m 0s
+11-27 18:10:10 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, cmd, appops, set, android.tradefed.contentprovider, android:legacy_storage, allow] with timeout: 2m 0s
+11-27 18:10:10 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, cmd, appops, get, android.tradefed.contentprovider] with timeout: 2m 0s
+11-27 18:10:10 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:10:10 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:10:12 D/ContentProviderHandler: Received from content provider:
+Row: 0 name=AppStandbyDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/AppStandbyDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 1 name=CameraDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/CameraDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 2 name=ClientIdDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/ClientIdDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 3 name=ConfigurationDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/ConfigurationDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 4 name=CpuDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/CpuDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 5 name=FeatureDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/FeatureDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 6 name=GenericDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/GenericDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 7 name=GraphicsDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/GraphicsDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 8 name=HapticsDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/HapticsDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 9 name=InputDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/InputDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 10 name=LocaleDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/LocaleDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 11 name=MediaDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/MediaDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 12 name=MemoryDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/MemoryDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 13 name=PackageDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/PackageDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 14 name=ScreenDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/ScreenDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 15 name=SensorDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/SensorDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 16 name=StorageDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/StorageDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 17 name=UserDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/UserDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 18 name=VintfDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/VintfDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 19 name=VulkanDeviceInfo.deviceinfo.json, absolute_path=/sdcard/device-info-files/VulkanDeviceInfo.deviceinfo.json, is_directory=false, mime_type=application/json, metadata=NULL
+Row: 20 name=device_compatibility_matrix.xml, absolute_path=/sdcard/device-info-files/device_compatibility_matrix.xml, is_directory=false, mime_type=text/xml, metadata=NULL
+Row: 21 name=device_manifest.xml, absolute_path=/sdcard/device-info-files/device_manifest.xml, is_directory=false, mime_type=text/xml, metadata=NULL
+Row: 22 name=framework_compatibility_matrix.xml, absolute_path=/sdcard/device-info-files/framework_compatibility_matrix.xml, is_directory=false, mime_type=text/xml, metadata=NULL
+Row: 23 name=framework_manifest.xml, absolute_path=/sdcard/device-info-files/framework_manifest.xml, is_directory=false, mime_type=text/xml, metadata=NULL
+
+11-27 18:10:12 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FAppStandbyDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:13 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FCameraDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:15 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FClientIdDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:16 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FConfigurationDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:18 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FCpuDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:19 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FFeatureDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:21 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FGenericDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:22 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FGraphicsDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:23 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FHapticsDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:25 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FInputDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:26 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FLocaleDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:28 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FMediaDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:29 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FMemoryDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:30 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FPackageDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:32 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FScreenDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:33 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FSensorDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:35 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FStorageDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:36 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FUserDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:38 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FVintfDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:39 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252FVulkanDeviceInfo.deviceinfo.json] with timeout: 2m 0s
+11-27 18:10:40 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252Fdevice_compatibility_matrix.xml] with timeout: 2m 0s
+11-27 18:10:42 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252Fdevice_manifest.xml] with timeout: 2m 0s
+11-27 18:10:43 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252Fframework_compatibility_matrix.xml] with timeout: 2m 0s
+11-27 18:10:45 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, content, read, --user, 10, --uri, content://android.tradefed.contentprovider/%252Fsdcard%252Fdevice-info-files%252Fframework_manifest.xml] with timeout: 2m 0s
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "InputDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/InputDeviceInfo.deviceinfo.json_1734951154428281871.txt.gz. [size=10, elapsed=1ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "CpuDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/CpuDeviceInfo.deviceinfo.json_15050758356865494125.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "ScreenDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/ScreenDeviceInfo.deviceinfo.json_16469234608620041183.txt.gz. [size=10, elapsed=1ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "SensorDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/SensorDeviceInfo.deviceinfo.json_4450612779131808344.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "ClientIdDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/ClientIdDeviceInfo.deviceinfo.json_17193102925294336827.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "UserDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/UserDeviceInfo.deviceinfo.json_11090572026187170814.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022 with prefix "framework_compatibility_matrix.xml_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022/framework_compatibility_matrix.xml_16434400930212028535.txt.gz. [size=10, elapsed=1ms]
+11-27 18:10:46 D/CertificationSuiteResultReporter: Saved logs for framework_compatibility_matrix.xml in /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022/framework_compatibility_matrix.xml_16434400930212028535.txt.gz
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "framework_compatibility_matrix.xml_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/framework_compatibility_matrix.xml_2561095078720692796.txt.gz. [size=10, elapsed=1ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "HapticsDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/HapticsDeviceInfo.deviceinfo.json_18233897575332842639.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "MemoryDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/MemoryDeviceInfo.deviceinfo.json_8219782505876596799.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "ConfigurationDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/ConfigurationDeviceInfo.deviceinfo.json_1961629520498508536.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "GenericDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/GenericDeviceInfo.deviceinfo.json_4833401916561818347.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "VintfDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/VintfDeviceInfo.deviceinfo.json_7545516144663628584.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "MediaDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/MediaDeviceInfo.deviceinfo.json_15426419013304439822.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "VulkanDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/VulkanDeviceInfo.deviceinfo.json_12342522951540291335.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "CameraDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/CameraDeviceInfo.deviceinfo.json_6352873705834784777.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "GraphicsDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/GraphicsDeviceInfo.deviceinfo.json_4535502640814935603.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022 with prefix "framework_manifest.xml_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022/framework_manifest.xml_10949314534762241604.txt.gz. [size=10, elapsed=1ms]
+11-27 18:10:46 D/CertificationSuiteResultReporter: Saved logs for framework_manifest.xml in /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022/framework_manifest.xml_10949314534762241604.txt.gz
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "framework_manifest.xml_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/framework_manifest.xml_9387663207705851535.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "LocaleDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/LocaleDeviceInfo.deviceinfo.json_3521246954461750645.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "FeatureDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/FeatureDeviceInfo.deviceinfo.json_17759291850948939315.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "PackageDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/PackageDeviceInfo.deviceinfo.json_17555276697407626000.txt.gz. [size=21721, elapsed=4ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022 with prefix "device_manifest.xml_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022/device_manifest.xml_1025779518180689262.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/CertificationSuiteResultReporter: Saved logs for device_manifest.xml in /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022/device_manifest.xml_1025779518180689262.txt.gz
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "device_manifest.xml_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/device_manifest.xml_14031148794035549228.txt.gz. [size=10, elapsed=1ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "AppStandbyDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/AppStandbyDeviceInfo.deviceinfo.json_10154979429714586942.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022 with prefix "device_compatibility_matrix.xml_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022/device_compatibility_matrix.xml_8016406067304059854.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/CertificationSuiteResultReporter: Saved logs for device_compatibility_matrix.xml in /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022/device_compatibility_matrix.xml_8016406067304059854.txt.gz
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "device_compatibility_matrix.xml_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/device_compatibility_matrix.xml_5046903382753345782.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "StorageDeviceInfo.deviceinfo.json_" suffix ".txt.gz"
+11-27 18:10:46 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/StorageDeviceInfo.deviceinfo.json_938108559035922140.txt.gz. [size=10, elapsed=0ms]
+11-27 18:10:46 D/InvocationExecution: done with preparer 'com.android.compatibility.common.tradefed.targetprep.DeviceInfoCollector@55829919' on device: '192.168.137.14:5555' in 1m 11s
+11-27 18:10:46 D/InvocationExecution: Done with setup of device: '192.168.137.14:5555'
+11-27 18:10:46 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, uname, -a] with timeout: 2m 0s
+11-27 18:10:46 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.system.build.fingerprint] with timeout: 45s
+11-27 18:10:46 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.vendor.build.fingerprint] with timeout: 45s
+11-27 18:10:46 D/InvocationExecution: Total setup duration: 1m 14s'
+11-27 18:10:46 D/LogFileSaver: Log data for device_logcat_setup_192.168.137.14:5555 is already compressed, skipping compression
+11-27 18:10:46 D/FileUtil: Creating temp file at /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022 with prefix "device_logcat_setup_192.168.137.14:5555_" suffix ".txt"
+11-27 18:10:46 I/LogFileSaver: Saved log file /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022/device_logcat_setup_192.168.137.14:5555_8758006991135541735.txt. [size=2913599, elapsed=7ms]
+11-27 18:10:46 D/CertificationSuiteResultReporter: Saved logs for device_logcat_setup_192.168.137.14:5555 in /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022/device_logcat_setup_192.168.137.14:5555_8758006991135541735.txt
+11-27 18:10:46 D/LogFileSaver: Log data for device_logcat_setup_192.168.137.14:5555 is already compressed, skipping compression
+11-27 18:10:46 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "device_logcat_setup_192.168.137.14:5555_" suffix ".txt"
+11-27 18:10:46 I/LogFileSaver: Saved log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/device_logcat_setup_192.168.137.14:5555_2995845750594734926.txt. [size=2913599, elapsed=4ms]
+11-27 18:10:46 D/PrettyPrintDelimiter: 
+===============================
+===== TEST PHASE STARTING =====
+===============================
+11-27 18:10:46 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, cmd, device_state, print-states] with timeout: 2m 0s
+11-27 18:10:46 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.product.cpu.abi] with timeout: 45s
+11-27 18:10:46 D/BaseTestSuite: Initializing ModuleRepo
+ABIs:[{arm64-v8a, bitness=64}]
+Test Args:[]
+Module Args:[]
+
+Excludes: {arm64-v8a VtsHalConfirmationUIV1_0TargetTest=[VtsHalConfirmationUIV1_0TargetTest *ConfirmationUIHidlTest.AbortTest/*, VtsHalConfirmationUIV1_0TargetTest *ConfirmationUIHidlTest.PortableMessageTest2/*, VtsHalConfirmationUIV1_0TargetTest *ConfirmationUIHidlTest.PortableMessageTest2Magnified/*, VtsHalConfirmationUIV1_0TargetTest *ConfirmationUIHidlTest.PortableMessageTest1/*, VtsHalConfirmationUIV1_0TargetTest *ConfirmationUIHidlTest.PortableMessageTest1Magnified/*, VtsHalConfirmationUIV1_0TargetTest *ConfirmationUIHidlTest.UserOkTest/*, VtsHalConfirmationUIV1_0TargetTest *ConfirmationUIHidlTest.MessageTooLongTest/*, VtsHalConfirmationUIV1_0TargetTest *ConfirmationUIHidlTest.UserCancelTest/*, VtsHalConfirmationUIV1_0TargetTest *ConfirmationUIHidlTest.MalformedUTF8Test3/*, VtsHalConfirmationUIV1_0TargetTest *ConfirmationUIHidlTest.MalformedUTF8Test1/*, VtsHalConfirmationUIV1_0TargetTest *ConfirmationUIHidlTest.MessageWayTooLongTest/*, VtsHalConfirmationUIV1_0TargetTest *ConfirmationUIHidlTest.MalformedUTF8Test2/*], arm64-v8a VtsAidlHalSensorsTargetTest=[VtsAidlHalSensorsTargetTest *SensorsAidlTest.DirectChannelGralloc/*], arm64-v8a vts_virtual_ab_test=[vts_virtual_ab_test VirtualAbRequirementTest.EnabledOnLaunchR]}
+11-27 18:10:46 D/BaseTestSuite: Foldable states: [foldable:0:DEFAULT]
+11-27 18:10:46 D/ITestSuite: Resource not found for allowed preparers: /suite/google-allowed-preparers.txt
+11-27 18:10:46 D/ITestSuite: [Total Unique Modules = 3]
+11-27 18:10:46 D/BaseTestSuite: Filters for 'arm64-v8a BoschAidlHalSensorsTargetTest': []
+11-27 18:10:46 I/ITestSuite: Running system status checker before module execution: arm64-v8a BoschAidlHalSensorsTargetTest
+11-27 18:10:46 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:10:46 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:10:46 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:10:46 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:10:47 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:10:47 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:10:47 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:10:47 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:10:47 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:10:47 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:10:47 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:10:48 I/DeviceBaselineChecker: Enable device baselines disable_os_auto_update,keep_screen_on,disable_usb_app_verification,clear_lock_screen in 1872 millis.
+11-27 18:10:48 D/ModuleDefinition: Running module arm64-v8a BoschAidlHalSensorsTargetTest
+11-27 18:10:48 D/ModuleDefinition: Running setup preparer: RootTargetPreparer
+11-27 18:10:48 I/NativeDevice: adb root on device 192.168.137.14:5555
+11-27 18:10:48 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, root] with timeout: 2m 0s
+11-27 18:10:48 D/BackgroundDeviceAction: Sleep for 5000 before starting logcat for 192.168.137.14:5555.
+11-27 18:10:49 I/NativeDeviceStateMonitor: Waiting for device 192.168.137.14:5555 to be in NOT_AVAILABLE mode for '2s'; it is currently in ONLINE mode...
+11-27 18:10:51 W/NativeDevice: Did not detect device 192.168.137.14:5555 becoming unavailable after root
+11-27 18:10:51 D/ModuleDefinition: Running setup preparer: StopServicesSetup
+11-27 18:10:52 D/ModuleDefinition: Running setup preparer: PushFilePreparer
+11-27 18:10:52 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:10:52 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.id] with timeout: 45s
+11-27 18:10:52 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.revision] with timeout: 45s
+11-27 18:10:52 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, gsm.sim.state] with timeout: 45s
+11-27 18:10:52 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, gsm.operator.alpha] with timeout: 45s
+11-27 18:10:52 D/PushFilePreparer: Trying to push local 'BoschAidlHalSensorsTargetTest' to remote '/data/local/tmp/BoschAidlHalSensorsTargetTest'
+11-27 18:10:52 D/NativeDevice: Using 'ls' to check doesFileExist(/data/local/tmp/BoschAidlHalSensorsTargetTest)
+11-27 18:10:52 D/NativeDevice: /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/testcases/BoschAidlHalSensorsTargetTest/arm directory was not pushed because it was filtered.
+11-27 18:10:52 D/NativeDevice: Using 'ls' to check doesFileExist(/data/local/tmp/BoschAidlHalSensorsTargetTest)
+11-27 18:10:53 I/GTest: Running gtest /data/local/tmp/BoschAidlHalSensorsTargetTest/arm64/BoschAidlHalSensorsTargetTest --gtest_print_time  on 192.168.137.14:5555
+11-27 18:10:53 D/ModuleListener: ModuleListener.testRunStarted(BoschAidlHalSensorsTargetTest, 17, 0) on 192.168.137.14:5555
+11-27 18:10:53 D/ModuleListener: ModuleListener.testStarted(Sensors/BoschSensorTest#SensorListContainsBoschSensor/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:10:53 D/BackgroundDeviceAction: Waiting for device 192.168.137.14:5555 online before starting.
+11-27 18:10:53 D/BackgroundDeviceAction: Device 192.168.137.14:5555 now online.
+11-27 18:10:53 D/BackgroundDeviceAction: Starting logcat for 192.168.137.14:5555.
+11-27 18:10:56 I/ModuleListener: [1/17] 192.168.137.14:5555 BoschAidlHalSensorsTargetTest Sensors/BoschSensorTest#SensorListContainsBoschSensor/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:10:56 D/ModuleListener: ModuleListener.testStarted(Sensors/BoschSensorTest#AccelerometerCheckSensorVector/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:11:04 I/ModuleListener: [2/17] 192.168.137.14:5555 BoschAidlHalSensorsTargetTest Sensors/BoschSensorTest#AccelerometerCheckSensorVector/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:11:04 D/ModuleListener: ModuleListener.testStarted(Sensors/BoschSensorTest#GyroscopeCheckSensorVector/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:11:07 I/ModuleListener: [3/17] 192.168.137.14:5555 BoschAidlHalSensorsTargetTest Sensors/BoschSensorTest#GyroscopeCheckSensorVector/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:11:07 D/ModuleListener: ModuleListener.testStarted(Sensors/BoschSensorTest#GravityCheckSensorVector/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:11:11 I/ModuleListener: [4/17] 192.168.137.14:5555 BoschAidlHalSensorsTargetTest Sensors/BoschSensorTest#GravityCheckSensorVector/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:11:11 D/ModuleListener: ModuleListener.testStarted(Sensors/BoschSensorTest#LinearAccelerationCheckSensorVector/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:11:15 I/ModuleListener: [5/17] 192.168.137.14:5555 BoschAidlHalSensorsTargetTest Sensors/BoschSensorTest#LinearAccelerationCheckSensorVector/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:11:15 D/ModuleListener: ModuleListener.testStarted(Sensors/BoschSensorTest#AccelerometerCheckDirectChVector/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:11:21 I/ModuleListener: [6/17] 192.168.137.14:5555 BoschAidlHalSensorsTargetTest Sensors/BoschSensorTest#AccelerometerCheckDirectChVector/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:11:21 D/ModuleListener: ModuleListener.testStarted(Sensors/BoschSensorTest#GyroscopeCheckDirectChVector/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:11:27 I/ModuleListener: [7/17] 192.168.137.14:5555 BoschAidlHalSensorsTargetTest Sensors/BoschSensorTest#GyroscopeCheckDirectChVector/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:11:27 D/ModuleListener: ModuleListener.testStarted(Sensors/BoschSensorTest#GravityCheckDirectChVector/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:11:33 I/ModuleListener: [8/17] 192.168.137.14:5555 BoschAidlHalSensorsTargetTest Sensors/BoschSensorTest#GravityCheckDirectChVector/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:11:33 D/ModuleListener: ModuleListener.testStarted(Sensors/BoschSensorTest#LinearAccelerationCheckDirectChVector/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:11:39 I/ModuleListener: [9/17] 192.168.137.14:5555 BoschAidlHalSensorsTargetTest Sensors/BoschSensorTest#LinearAccelerationCheckDirectChVector/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:11:39 D/ModuleListener: ModuleListener.testStarted(Sensors/BoschSensorTest#AccelerometerCheckMultiChannelVector/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:11:45 I/ModuleListener: [10/17] 192.168.137.14:5555 BoschAidlHalSensorsTargetTest Sensors/BoschSensorTest#AccelerometerCheckMultiChannelVector/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:11:45 D/ModuleListener: ModuleListener.testStarted(Sensors/BoschSensorTest#GyroscopeCheckMultiChannelVector/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:11:51 I/ModuleListener: [11/17] 192.168.137.14:5555 BoschAidlHalSensorsTargetTest Sensors/BoschSensorTest#GyroscopeCheckMultiChannelVector/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:11:51 D/ModuleListener: ModuleListener.testStarted(Sensors/BoschSensorTest#LinearAccelerationCheckMultiChannelVector/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:11:57 I/ModuleListener: [12/17] 192.168.137.14:5555 BoschAidlHalSensorsTargetTest Sensors/BoschSensorTest#LinearAccelerationCheckMultiChannelVector/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:11:57 D/ModuleListener: ModuleListener.testStarted(Sensors/BoschSensorTest#GravityCheckMultiChannelVector/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:12:04 I/ModuleListener: [13/17] 192.168.137.14:5555 BoschAidlHalSensorsTargetTest Sensors/BoschSensorTest#GravityCheckMultiChannelVector/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:12:04 D/ModuleListener: ModuleListener.testStarted(Sensors/BoschSensorTest#AccelerometerCheckTemperature/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:12:07 I/ModuleListener: [14/17] 192.168.137.14:5555 BoschAidlHalSensorsTargetTest Sensors/BoschSensorTest#AccelerometerCheckTemperature/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:12:07 D/ModuleListener: ModuleListener.testStarted(Sensors/BoschSensorTest#GyroscopeCheckTemperature/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:12:10 I/ModuleListener: [15/17] 192.168.137.14:5555 BoschAidlHalSensorsTargetTest Sensors/BoschSensorTest#GyroscopeCheckTemperature/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:12:10 D/ModuleListener: ModuleListener.testStarted(Sensors/BoschSensorTest#AccelerometerIgnoresForeignScanElements/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:12:14 I/ModuleListener: [16/17] 192.168.137.14:5555 BoschAidlHalSensorsTargetTest Sensors/BoschSensorTest#AccelerometerIgnoresForeignScanElements/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:12:14 D/ModuleListener: ModuleListener.testStarted(Sensors/BoschSensorTest#ConfigCheck/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:12:17 I/ModuleListener: [17/17] 192.168.137.14:5555 BoschAidlHalSensorsTargetTest Sensors/BoschSensorTest#ConfigCheck/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:12:17 D/ModuleListener: ModuleListener.testRunEnded(83926) on 192.168.137.14:5555
+11-27 18:12:17 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:12:17 I/NativeDeviceStateMonitor: Waiting 360000 ms for device 192.168.137.14:5555 boot complete
+11-27 18:12:45 D/BackgroundDeviceAction: Sleep for 5000 before starting logcat for 192.168.137.14:5555.
+11-27 18:12:46 I/DeviceStateMonitor: Waiting 331031 ms for device 192.168.137.14:5555 package manager
+11-27 18:12:46 I/NativeDeviceStateMonitor: Waiting 330938 ms for device 192.168.137.14:5555 external store
+11-27 18:12:47 I/NativeDevice: adb unroot on device 192.168.137.14:5555
+11-27 18:12:47 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, unroot] with timeout: 2m 0s
+11-27 18:12:47 I/NativeDeviceStateMonitor: Waiting for device 192.168.137.14:5555 to be in NOT_AVAILABLE mode for '5s'; it is currently in ONLINE mode...
+11-27 18:12:50 D/BackgroundDeviceAction: Waiting for device 192.168.137.14:5555 online before starting.
+11-27 18:12:50 D/BackgroundDeviceAction: Device 192.168.137.14:5555 now online.
+11-27 18:12:50 D/BackgroundDeviceAction: Starting logcat for 192.168.137.14:5555.
+11-27 18:12:52 W/NativeDevice: Did not detect device 192.168.137.14:5555 becoming unavailable after unroot
+11-27 18:12:52 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:12:52 D/RemoteAndroidDevice: adb connect output: status: SUCCESS stdout: already connected to 192.168.137.14:5555
+
+11-27 18:12:52 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:12:52 D/RemoteAndroidDevice: adb connect confirmed:
+stdout: already connected to 192.168.137.14:5555
+
+
+11-27 18:12:52 I/RemoteAndroidDevice: Waiting 120000 ms for adb connection.
+11-27 18:12:52 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:12:52 D/RemoteAndroidDevice: adb connect confirmed:
+stdout: already connected to 192.168.137.14:5555
+
+
+11-27 18:12:52 D/RemoteAndroidDevice: Adb connection confirmed.
+11-27 18:12:52 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:12:52 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:12:52 I/NativeDeviceStateMonitor: Waiting 359999 ms for device 192.168.137.14:5555 boot complete
+11-27 18:12:52 I/DeviceStateMonitor: Waiting 359927 ms for device 192.168.137.14:5555 package manager
+11-27 18:12:52 I/NativeDeviceStateMonitor: Waiting 359830 ms for device 192.168.137.14:5555 external store
+11-27 18:12:53 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:12:53 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, persist.sys.boot.reason.history] with timeout: 45s
+11-27 18:12:53 W/NativeDevice: There is no reboot history since 1795635190000
+11-27 18:12:53 E/ModuleDefinition: Detected a soft-restart after module arm64-v8a BoschAidlHalSensorsTargetTest
+11-27 18:12:53 I/ConsoleReporter: [192.168.137.14:5555] Starting arm64-v8a BoschAidlHalSensorsTargetTest with 17 tests
+11-27 18:12:53 I/ConsoleReporter: [1/17 arm64-v8a BoschAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/BoschSensorTest#SensorListContainsBoschSensor/0_android_hardware_sensors_ISensors_default pass
+11-27 18:12:53 I/ConsoleReporter: [2/17 arm64-v8a BoschAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/BoschSensorTest#AccelerometerCheckSensorVector/0_android_hardware_sensors_ISensors_default pass
+11-27 18:12:53 I/ConsoleReporter: [3/17 arm64-v8a BoschAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/BoschSensorTest#GyroscopeCheckSensorVector/0_android_hardware_sensors_ISensors_default pass
+11-27 18:12:53 I/ConsoleReporter: [4/17 arm64-v8a BoschAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/BoschSensorTest#GravityCheckSensorVector/0_android_hardware_sensors_ISensors_default pass
+11-27 18:12:53 I/ConsoleReporter: [5/17 arm64-v8a BoschAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/BoschSensorTest#LinearAccelerationCheckSensorVector/0_android_hardware_sensors_ISensors_default pass
+11-27 18:12:53 I/ConsoleReporter: [6/17 arm64-v8a BoschAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/BoschSensorTest#AccelerometerCheckDirectChVector/0_android_hardware_sensors_ISensors_default pass
+11-27 18:12:53 I/ConsoleReporter: [7/17 arm64-v8a BoschAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/BoschSensorTest#GyroscopeCheckDirectChVector/0_android_hardware_sensors_ISensors_default pass
+11-27 18:12:53 I/ConsoleReporter: [8/17 arm64-v8a BoschAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/BoschSensorTest#GravityCheckDirectChVector/0_android_hardware_sensors_ISensors_default pass
+11-27 18:12:53 I/ConsoleReporter: [9/17 arm64-v8a BoschAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/BoschSensorTest#LinearAccelerationCheckDirectChVector/0_android_hardware_sensors_ISensors_default pass
+11-27 18:12:53 I/ConsoleReporter: [10/17 arm64-v8a BoschAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/BoschSensorTest#AccelerometerCheckMultiChannelVector/0_android_hardware_sensors_ISensors_default pass
+11-27 18:12:53 I/ConsoleReporter: [11/17 arm64-v8a BoschAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/BoschSensorTest#GyroscopeCheckMultiChannelVector/0_android_hardware_sensors_ISensors_default pass
+11-27 18:12:53 I/ConsoleReporter: [12/17 arm64-v8a BoschAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/BoschSensorTest#LinearAccelerationCheckMultiChannelVector/0_android_hardware_sensors_ISensors_default pass
+11-27 18:12:53 I/ConsoleReporter: [13/17 arm64-v8a BoschAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/BoschSensorTest#GravityCheckMultiChannelVector/0_android_hardware_sensors_ISensors_default pass
+11-27 18:12:53 I/ConsoleReporter: [14/17 arm64-v8a BoschAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/BoschSensorTest#AccelerometerCheckTemperature/0_android_hardware_sensors_ISensors_default pass
+11-27 18:12:53 I/ConsoleReporter: [15/17 arm64-v8a BoschAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/BoschSensorTest#GyroscopeCheckTemperature/0_android_hardware_sensors_ISensors_default pass
+11-27 18:12:53 I/ConsoleReporter: [16/17 arm64-v8a BoschAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/BoschSensorTest#AccelerometerIgnoresForeignScanElements/0_android_hardware_sensors_ISensors_default pass
+11-27 18:12:53 I/ConsoleReporter: [17/17 arm64-v8a BoschAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/BoschSensorTest#ConfigCheck/0_android_hardware_sensors_ISensors_default pass
+11-27 18:12:53 I/ConsoleReporter: [192.168.137.14:5555] arm64-v8a BoschAidlHalSensorsTargetTest completed in 2m 0s. 17 passed, 0 failed, 0 not executed
+11-27 18:12:53 I/ITestSuite: Running system status checker after module execution: arm64-v8a BoschAidlHalSensorsTargetTest
+11-27 18:12:53 D/FileUtil: Creating temp file at /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/results/2026.11.27_18.09.31/proto with prefix "tmp-proto" suffix ""
+11-27 18:12:53 D/BaseTestSuite: Filters for 'arm64-v8a VtsAidlHalSensorsTargetTest': [VtsAidlHalSensorsTargetTest *SensorsAidlTest.DirectChannelGralloc/*]
+11-27 18:12:53 I/ITestSuite: Running system status checker before module execution: arm64-v8a VtsAidlHalSensorsTargetTest
+11-27 18:12:53 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:12:53 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:12:53 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:12:53 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:12:53 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:12:53 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:12:54 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:12:54 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:12:54 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:12:54 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:12:54 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:12:55 I/DeviceBaselineChecker: Enable device baselines disable_os_auto_update,keep_screen_on,disable_usb_app_verification,clear_lock_screen in 1872 millis.
+11-27 18:12:55 D/ModuleDefinition: Running module arm64-v8a VtsAidlHalSensorsTargetTest
+11-27 18:12:55 D/ModuleDefinition: Running setup preparer: RootTargetPreparer
+11-27 18:12:55 I/NativeDevice: adb root on device 192.168.137.14:5555
+11-27 18:12:55 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, root] with timeout: 2m 0s
+11-27 18:12:55 D/BackgroundDeviceAction: Sleep for 5000 before starting logcat for 192.168.137.14:5555.
+11-27 18:12:56 I/NativeDeviceStateMonitor: Waiting for device 192.168.137.14:5555 to be in NOT_AVAILABLE mode for '2s'; it is currently in ONLINE mode...
+11-27 18:12:58 W/NativeDevice: Did not detect device 192.168.137.14:5555 becoming unavailable after root
+11-27 18:12:58 D/ModuleDefinition: Running setup preparer: StopServicesSetup
+11-27 18:12:58 D/ModuleDefinition: Running setup preparer: PushFilePreparer
+11-27 18:12:58 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:12:59 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.id] with timeout: 45s
+11-27 18:12:59 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.revision] with timeout: 45s
+11-27 18:12:59 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, gsm.sim.state] with timeout: 45s
+11-27 18:12:59 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, gsm.operator.alpha] with timeout: 45s
+11-27 18:12:59 D/PushFilePreparer: Trying to push local 'VtsAidlHalSensorsTargetTest' to remote '/data/local/tmp/VtsAidlHalSensorsTargetTest'
+11-27 18:12:59 D/NativeDevice: Using 'ls' to check doesFileExist(/data/local/tmp/VtsAidlHalSensorsTargetTest)
+11-27 18:12:59 D/NativeDevice: /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/testcases/VtsAidlHalSensorsTargetTest/arm directory was not pushed because it was filtered.
+11-27 18:12:59 D/NativeDevice: Using 'ls' to check doesFileExist(/data/local/tmp/VtsAidlHalSensorsTargetTest)
+11-27 18:13:00 I/GTest: Running gtest /data/local/tmp/VtsAidlHalSensorsTargetTest/arm64/VtsAidlHalSensorsTargetTest --gtest_print_time --gtest_filter=-*SensorsAidlTest.DirectChannelGralloc/* on 192.168.137.14:5555
+11-27 18:13:00 D/ModuleListener: ModuleListener.testRunStarted(VtsAidlHalSensorsTargetTest, 12, 0) on 192.168.137.14:5555
+11-27 18:13:00 D/ModuleListener: ModuleListener.testStarted(Sensors/SensorsAidlTest#SensorListValid/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:13:00 D/BackgroundDeviceAction: Waiting for device 192.168.137.14:5555 online before starting.
+11-27 18:13:00 D/BackgroundDeviceAction: Device 192.168.137.14:5555 now online.
+11-27 18:13:00 D/BackgroundDeviceAction: Starting logcat for 192.168.137.14:5555.
+11-27 18:13:03 I/ModuleListener: [1/12] 192.168.137.14:5555 VtsAidlHalSensorsTargetTest Sensors/SensorsAidlTest#SensorListValid/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:13:03 D/ModuleListener: ModuleListener.testStarted(Sensors/SensorsAidlTest#SetOperationMode/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:13:06 I/ModuleListener: [2/12] 192.168.137.14:5555 VtsAidlHalSensorsTargetTest Sensors/SensorsAidlTest#SetOperationMode/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:13:06 D/ModuleListener: ModuleListener.testStarted(Sensors/SensorsAidlTest#InjectSensorEventData/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:13:09 I/ModuleListener: [3/12] 192.168.137.14:5555 VtsAidlHalSensorsTargetTest Sensors/SensorsAidlTest#InjectSensorEventData/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:13:09 D/ModuleListener: ModuleListener.testStarted(Sensors/SensorsAidlTest#CallInitializeTwice/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:13:19 I/ModuleListener: [4/12] 192.168.137.14:5555 VtsAidlHalSensorsTargetTest Sensors/SensorsAidlTest#CallInitializeTwice/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:13:19 D/ModuleListener: ModuleListener.testStarted(Sensors/SensorsAidlTest#CleanupConnectionsOnInitialize/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:13:27 I/ModuleListener: [5/12] 192.168.137.14:5555 VtsAidlHalSensorsTargetTest Sensors/SensorsAidlTest#CleanupConnectionsOnInitialize/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:13:27 D/ModuleListener: ModuleListener.testStarted(Sensors/SensorsAidlTest#FlushSensor/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:13:30 I/ModuleListener: [6/12] 192.168.137.14:5555 VtsAidlHalSensorsTargetTest Sensors/SensorsAidlTest#FlushSensor/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:13:30 D/ModuleListener: ModuleListener.testStarted(Sensors/SensorsAidlTest#FlushOneShotSensor/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:13:33 I/ModuleListener: [7/12] 192.168.137.14:5555 VtsAidlHalSensorsTargetTest Sensors/SensorsAidlTest#FlushOneShotSensor/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:13:33 D/ModuleListener: ModuleListener.testStarted(Sensors/SensorsAidlTest#FlushInactiveSensor/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:13:37 I/ModuleListener: [8/12] 192.168.137.14:5555 VtsAidlHalSensorsTargetTest Sensors/SensorsAidlTest#FlushInactiveSensor/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:13:37 D/ModuleListener: ModuleListener.testStarted(Sensors/SensorsAidlTest#Batch/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:13:40 I/ModuleListener: [9/12] 192.168.137.14:5555 VtsAidlHalSensorsTargetTest Sensors/SensorsAidlTest#Batch/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:13:40 D/ModuleListener: ModuleListener.testStarted(Sensors/SensorsAidlTest#Activate/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:13:43 I/ModuleListener: [10/12] 192.168.137.14:5555 VtsAidlHalSensorsTargetTest Sensors/SensorsAidlTest#Activate/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:13:43 D/ModuleListener: ModuleListener.testStarted(Sensors/SensorsAidlTest#NoStaleEvents/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:13:47 I/ModuleListener: [11/12] 192.168.137.14:5555 VtsAidlHalSensorsTargetTest Sensors/SensorsAidlTest#NoStaleEvents/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:13:47 D/ModuleListener: ModuleListener.testStarted(Sensors/SensorsAidlTest#DirectChannelAshmem/0_android_hardware_sensors_ISensors_default) on 192.168.137.14:5555
+11-27 18:13:50 I/ModuleListener: [12/12] 192.168.137.14:5555 VtsAidlHalSensorsTargetTest Sensors/SensorsAidlTest#DirectChannelAshmem/0_android_hardware_sensors_ISensors_default PASSED
+11-27 18:13:50 D/ModuleListener: ModuleListener.testRunEnded(50045) on 192.168.137.14:5555
+11-27 18:13:50 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:13:50 I/NativeDeviceStateMonitor: Waiting 360000 ms for device 192.168.137.14:5555 boot complete
+11-27 18:14:18 D/BackgroundDeviceAction: Sleep for 5000 before starting logcat for 192.168.137.14:5555.
+11-27 18:14:19 I/DeviceStateMonitor: Waiting 331248 ms for device 192.168.137.14:5555 package manager
+11-27 18:14:19 I/NativeDeviceStateMonitor: Waiting 331145 ms for device 192.168.137.14:5555 external store
+11-27 18:14:19 I/NativeDevice: adb unroot on device 192.168.137.14:5555
+11-27 18:14:19 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, unroot] with timeout: 2m 0s
+11-27 18:14:20 I/NativeDeviceStateMonitor: Waiting for device 192.168.137.14:5555 to be in NOT_AVAILABLE mode for '5s'; it is currently in ONLINE mode...
+11-27 18:14:23 D/BackgroundDeviceAction: Waiting for device 192.168.137.14:5555 online before starting.
+11-27 18:14:23 D/BackgroundDeviceAction: Device 192.168.137.14:5555 now online.
+11-27 18:14:23 D/BackgroundDeviceAction: Starting logcat for 192.168.137.14:5555.
+11-27 18:14:25 W/NativeDevice: Did not detect device 192.168.137.14:5555 becoming unavailable after unroot
+11-27 18:14:25 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:14:25 D/RemoteAndroidDevice: adb connect output: status: SUCCESS stdout: already connected to 192.168.137.14:5555
+
+11-27 18:14:25 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:14:25 D/RemoteAndroidDevice: adb connect confirmed:
+stdout: already connected to 192.168.137.14:5555
+
+
+11-27 18:14:25 I/RemoteAndroidDevice: Waiting 120000 ms for adb connection.
+11-27 18:14:25 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:14:25 D/RemoteAndroidDevice: adb connect confirmed:
+stdout: already connected to 192.168.137.14:5555
+
+
+11-27 18:14:25 D/RemoteAndroidDevice: Adb connection confirmed.
+11-27 18:14:25 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:14:25 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:14:25 I/NativeDeviceStateMonitor: Waiting 359999 ms for device 192.168.137.14:5555 boot complete
+11-27 18:14:25 I/DeviceStateMonitor: Waiting 359928 ms for device 192.168.137.14:5555 package manager
+11-27 18:14:25 I/NativeDeviceStateMonitor: Waiting 359835 ms for device 192.168.137.14:5555 external store
+11-27 18:14:26 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:14:26 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, persist.sys.boot.reason.history] with timeout: 45s
+11-27 18:14:26 W/NativeDevice: There is no reboot history since 1795635282000
+11-27 18:14:26 E/ModuleDefinition: Detected a soft-restart after module arm64-v8a VtsAidlHalSensorsTargetTest
+11-27 18:14:26 I/ConsoleReporter: [192.168.137.14:5555] Starting arm64-v8a VtsAidlHalSensorsTargetTest with 12 tests
+11-27 18:14:26 I/ConsoleReporter: [1/12 arm64-v8a VtsAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/SensorsAidlTest#SensorListValid/0_android_hardware_sensors_ISensors_default pass
+11-27 18:14:26 I/ConsoleReporter: [2/12 arm64-v8a VtsAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/SensorsAidlTest#SetOperationMode/0_android_hardware_sensors_ISensors_default pass
+11-27 18:14:26 I/ConsoleReporter: [3/12 arm64-v8a VtsAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/SensorsAidlTest#InjectSensorEventData/0_android_hardware_sensors_ISensors_default pass
+11-27 18:14:26 I/ConsoleReporter: [4/12 arm64-v8a VtsAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/SensorsAidlTest#CallInitializeTwice/0_android_hardware_sensors_ISensors_default pass
+11-27 18:14:26 I/ConsoleReporter: [5/12 arm64-v8a VtsAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/SensorsAidlTest#CleanupConnectionsOnInitialize/0_android_hardware_sensors_ISensors_default pass
+11-27 18:14:26 I/ConsoleReporter: [6/12 arm64-v8a VtsAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/SensorsAidlTest#FlushSensor/0_android_hardware_sensors_ISensors_default pass
+11-27 18:14:26 I/ConsoleReporter: [7/12 arm64-v8a VtsAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/SensorsAidlTest#FlushOneShotSensor/0_android_hardware_sensors_ISensors_default pass
+11-27 18:14:26 I/ConsoleReporter: [8/12 arm64-v8a VtsAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/SensorsAidlTest#FlushInactiveSensor/0_android_hardware_sensors_ISensors_default pass
+11-27 18:14:26 I/ConsoleReporter: [9/12 arm64-v8a VtsAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/SensorsAidlTest#Batch/0_android_hardware_sensors_ISensors_default pass
+11-27 18:14:26 I/ConsoleReporter: [10/12 arm64-v8a VtsAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/SensorsAidlTest#Activate/0_android_hardware_sensors_ISensors_default pass
+11-27 18:14:26 I/ConsoleReporter: [11/12 arm64-v8a VtsAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/SensorsAidlTest#NoStaleEvents/0_android_hardware_sensors_ISensors_default pass
+11-27 18:14:26 I/ConsoleReporter: [12/12 arm64-v8a VtsAidlHalSensorsTargetTest 192.168.137.14:5555] Sensors/SensorsAidlTest#DirectChannelAshmem/0_android_hardware_sensors_ISensors_default pass
+11-27 18:14:26 I/ConsoleReporter: [192.168.137.14:5555] arm64-v8a VtsAidlHalSensorsTargetTest completed in 1m 26s. 12 passed, 0 failed, 0 not executed
+11-27 18:14:26 I/ITestSuite: Running system status checker after module execution: arm64-v8a VtsAidlHalSensorsTargetTest
+11-27 18:14:26 D/FileUtil: Creating temp file at /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/results/2026.11.27_18.09.31/proto with prefix "tmp-proto" suffix ""
+11-27 18:14:26 D/BaseTestSuite: Filters for 'arm64-v8a VtsHalSensorManagerV1_0TargetTest': []
+11-27 18:14:26 I/ITestSuite: Running system status checker before module execution: arm64-v8a VtsHalSensorManagerV1_0TargetTest
+11-27 18:14:26 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:14:26 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:14:26 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:14:26 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:14:26 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:14:26 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:14:26 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.codename] with timeout: 45s
+11-27 18:14:26 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:14:26 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:14:26 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:14:26 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:14:28 I/DeviceBaselineChecker: Enable device baselines disable_os_auto_update,keep_screen_on,disable_usb_app_verification,clear_lock_screen in 1907 millis.
+11-27 18:14:28 D/ModuleDefinition: Running module arm64-v8a VtsHalSensorManagerV1_0TargetTest
+11-27 18:14:28 D/ModuleDefinition: Running setup preparer: RootTargetPreparer
+11-27 18:14:28 I/NativeDevice: adb root on device 192.168.137.14:5555
+11-27 18:14:28 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, root] with timeout: 2m 0s
+11-27 18:14:28 D/BackgroundDeviceAction: Sleep for 5000 before starting logcat for 192.168.137.14:5555.
+11-27 18:14:28 I/NativeDeviceStateMonitor: Waiting for device 192.168.137.14:5555 to be in NOT_AVAILABLE mode for '2s'; it is currently in ONLINE mode...
+11-27 18:14:30 W/NativeDevice: Did not detect device 192.168.137.14:5555 becoming unavailable after root
+11-27 18:14:30 D/ModuleDefinition: Running setup preparer: PushFilePreparer
+11-27 18:14:30 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:14:30 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.id] with timeout: 45s
+11-27 18:14:31 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.revision] with timeout: 45s
+11-27 18:14:31 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, gsm.sim.state] with timeout: 45s
+11-27 18:14:31 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, gsm.operator.alpha] with timeout: 45s
+11-27 18:14:31 D/PushFilePreparer: Trying to push local 'VtsHalSensorManagerV1_0TargetTest' to remote '/data/local/tmp/VtsHalSensorManagerV1_0TargetTest'
+11-27 18:14:31 D/NativeDevice: Using 'ls' to check doesFileExist(/data/local/tmp/VtsHalSensorManagerV1_0TargetTest)
+11-27 18:14:31 D/NativeDevice: /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/testcases/VtsHalSensorManagerV1_0TargetTest/arm directory was not pushed because it was filtered.
+11-27 18:14:31 D/NativeDevice: Using 'ls' to check doesFileExist(/data/local/tmp/VtsHalSensorManagerV1_0TargetTest)
+11-27 18:14:32 I/GTest: Running gtest /data/local/tmp/VtsHalSensorManagerV1_0TargetTest/arm64/VtsHalSensorManagerV1_0TargetTest --gtest_print_time  on 192.168.137.14:5555
+11-27 18:14:32 D/ModuleListener: ModuleListener.testRunStarted(VtsHalSensorManagerV1_0TargetTest, 4, 0) on 192.168.137.14:5555
+11-27 18:14:32 D/ModuleListener: ModuleListener.testStarted(PerInstance/SensorManagerTest#List/0_default) on 192.168.137.14:5555
+11-27 18:14:32 I/ModuleListener: [1/4] 192.168.137.14:5555 VtsHalSensorManagerV1_0TargetTest PerInstance/SensorManagerTest#List/0_default PASSED
+11-27 18:14:32 D/ModuleListener: ModuleListener.testStarted(PerInstance/SensorManagerTest#Ashmem/0_default) on 192.168.137.14:5555
+11-27 18:14:32 I/ModuleListener: [2/4] 192.168.137.14:5555 VtsHalSensorManagerV1_0TargetTest PerInstance/SensorManagerTest#Ashmem/0_default PASSED
+11-27 18:14:32 D/ModuleListener: ModuleListener.testStarted(PerInstance/SensorManagerTest#GetDefaultAccelerometer/0_default) on 192.168.137.14:5555
+11-27 18:14:32 I/ModuleListener: [3/4] 192.168.137.14:5555 VtsHalSensorManagerV1_0TargetTest PerInstance/SensorManagerTest#GetDefaultAccelerometer/0_default PASSED
+11-27 18:14:32 D/ModuleListener: ModuleListener.testStarted(PerInstance/SensorManagerTest#Accelerometer/0_default) on 192.168.137.14:5555
+11-27 18:14:32 I/ModuleListener: [4/4] 192.168.137.14:5555 VtsHalSensorManagerV1_0TargetTest PerInstance/SensorManagerTest#Accelerometer/0_default PASSED
+11-27 18:14:32 D/ModuleListener: ModuleListener.testRunEnded(523) on 192.168.137.14:5555
+11-27 18:14:32 I/NativeDevice: adb unroot on device 192.168.137.14:5555
+11-27 18:14:32 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, unroot] with timeout: 2m 0s
+11-27 18:14:33 D/BackgroundDeviceAction: Waiting for device 192.168.137.14:5555 online before starting.
+11-27 18:14:33 D/BackgroundDeviceAction: Device 192.168.137.14:5555 now online.
+11-27 18:14:33 D/BackgroundDeviceAction: Starting logcat for 192.168.137.14:5555.
+11-27 18:14:36 W/NativeDevice: Command exited with status: FAILED
+11-27 18:14:36 W/NativeDevice: Command stdout:
+restarting adbd as non root
+
+
+11-27 18:14:36 W/NativeDevice: Command stderr:
+timeout expired while waiting for device
+
+
+11-27 18:14:36 I/NativeDeviceStateMonitor: Waiting for device 192.168.137.14:5555 to be in NOT_AVAILABLE mode for '5s'; it is currently in ONLINE mode...
+11-27 18:14:41 W/NativeDevice: Did not detect device 192.168.137.14:5555 becoming unavailable after unroot
+11-27 18:14:41 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:14:41 D/RemoteAndroidDevice: adb connect output: status: SUCCESS stdout: already connected to 192.168.137.14:5555
+
+11-27 18:14:41 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:14:41 D/RemoteAndroidDevice: adb connect confirmed:
+stdout: already connected to 192.168.137.14:5555
+
+
+11-27 18:14:41 I/RemoteAndroidDevice: Waiting 120000 ms for adb connection.
+11-27 18:14:41 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:14:41 D/RemoteAndroidDevice: adb connect confirmed:
+stdout: already connected to 192.168.137.14:5555
+
+
+11-27 18:14:41 D/RemoteAndroidDevice: Adb connection confirmed.
+11-27 18:14:41 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:14:41 W/NativeDevice: AdbCommandRejectedException (device offline) when attempting shell id on device 192.168.137.14:5555
+11-27 18:14:41 I/RemoteAndroidDevice: Reconnecting to 192.168.137.14:5555 for recovery
+11-27 18:14:41 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:14:41 D/RemoteAndroidDevice: adb connect output: status: SUCCESS stdout: already connected to 192.168.137.14:5555
+
+11-27 18:14:41 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:14:41 D/RemoteAndroidDevice: adb connect confirmed:
+stdout: already connected to 192.168.137.14:5555
+
+
+11-27 18:14:41 I/RemoteAndroidDevice: Waiting 120000 ms for adb connection.
+11-27 18:14:41 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:14:41 D/RemoteAndroidDevice: adb connect confirmed:
+stdout: already connected to 192.168.137.14:5555
+
+
+11-27 18:14:41 D/RemoteAndroidDevice: Adb connection confirmed.
+11-27 18:14:41 I/NativeDevice: Attempting recovery on 192.168.137.14:5555
+11-27 18:14:41 I/WaitDeviceRecovery: Pausing for 5000 for 192.168.137.14:5555 to recover
+11-27 18:14:43 D/BackgroundDeviceAction: com.android.ddmlib.AdbCommandRejectedException while running logcat on 192.168.137.14:5555. May see duplicated content in log.
+11-27 18:14:43 D/BackgroundDeviceAction: Waiting for device 192.168.137.14:5555 online before starting.
+11-27 18:14:43 D/BackgroundDeviceAction: Device 192.168.137.14:5555 now online.
+11-27 18:14:43 D/BackgroundDeviceAction: Sleep for 5000 before starting logcat for 192.168.137.14:5555.
+11-27 18:14:46 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:14:46 I/NativeDeviceStateMonitor: Waiting 30000 ms for device 192.168.137.14:5555 shell to be responsive
+11-27 18:14:46 I/NativeDeviceStateMonitor: shell ready. id output: uid=2000(shell) gid=2000(shell) groups=2000(shell),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:shell:s0
+
+11-27 18:14:46 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:14:46 I/NativeDeviceStateMonitor: Waiting 239999 ms for device 192.168.137.14:5555 boot complete
+11-27 18:14:46 I/DeviceStateMonitor: Waiting 239928 ms for device 192.168.137.14:5555 package manager
+11-27 18:14:46 I/NativeDeviceStateMonitor: Waiting 239830 ms for device 192.168.137.14:5555 external store
+11-27 18:14:46 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:14:46 D/NativeDevice: postBootSetup started
+11-27 18:14:46 I/NativeDevice: adb root on device 192.168.137.14:5555
+11-27 18:14:46 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, root] with timeout: 2m 0s
+11-27 18:14:47 I/NativeDeviceStateMonitor: Waiting for device 192.168.137.14:5555 to be in NOT_AVAILABLE mode for '2s'; it is currently in ONLINE mode...
+11-27 18:14:48 D/BackgroundDeviceAction: Waiting for device 192.168.137.14:5555 online before starting.
+11-27 18:14:48 D/BackgroundDeviceAction: Device 192.168.137.14:5555 now online.
+11-27 18:14:48 D/BackgroundDeviceAction: Starting logcat for 192.168.137.14:5555.
+11-27 18:14:49 W/NativeDevice: Did not detect device 192.168.137.14:5555 becoming unavailable after root
+11-27 18:14:49 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:14:49 I/TestDevice: Attempting to disable keyguard on 192.168.137.14:5555 using wm dismiss-keyguard
+11-27 18:14:49 I/TestDevice: output of wm dismiss-keyguard: 
+11-27 18:14:49 D/NativeDevice: postBootSetup done: 2s
+11-27 18:14:49 I/NativeDevice: Recovery successful for 192.168.137.14:5555
+11-27 18:14:49 W/NativeDevice: 'adb unroot' on 192.168.137.14:5555 unsuccessful on attempt 1 of 3. Output: 'restarting adbd as non root
+'
+11-27 18:14:49 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, unroot] with timeout: 2m 0s
+11-27 18:14:49 D/BackgroundDeviceAction: Sleep for 5000 before starting logcat for 192.168.137.14:5555.
+11-27 18:14:52 W/NativeDevice: Command exited with status: FAILED
+11-27 18:14:52 W/NativeDevice: Command stdout:
+restarting adbd as non root
+
+
+11-27 18:14:52 W/NativeDevice: Command stderr:
+timeout expired while waiting for device
+
+
+11-27 18:14:52 I/NativeDeviceStateMonitor: Waiting for device 192.168.137.14:5555 to be in NOT_AVAILABLE mode for '5s'; it is currently in ONLINE mode...
+11-27 18:14:54 D/BackgroundDeviceAction: Waiting for device 192.168.137.14:5555 online before starting.
+11-27 18:14:54 D/BackgroundDeviceAction: Device 192.168.137.14:5555 now online.
+11-27 18:14:54 D/BackgroundDeviceAction: Starting logcat for 192.168.137.14:5555.
+11-27 18:14:57 W/NativeDevice: Did not detect device 192.168.137.14:5555 becoming unavailable after unroot
+11-27 18:14:57 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:14:57 D/RemoteAndroidDevice: adb connect output: status: SUCCESS stdout: already connected to 192.168.137.14:5555
+
+11-27 18:14:57 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:14:57 D/RemoteAndroidDevice: adb connect confirmed:
+stdout: already connected to 192.168.137.14:5555
+
+
+11-27 18:14:57 I/RemoteAndroidDevice: Waiting 120000 ms for adb connection.
+11-27 18:14:57 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:14:57 D/RemoteAndroidDevice: adb connect confirmed:
+stdout: already connected to 192.168.137.14:5555
+
+
+11-27 18:14:57 D/RemoteAndroidDevice: Adb connection confirmed.
+11-27 18:14:57 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:14:57 W/NativeDevice: AdbCommandRejectedException (device offline) when attempting shell id on device 192.168.137.14:5555
+11-27 18:14:57 I/RemoteAndroidDevice: Reconnecting to 192.168.137.14:5555 for recovery
+11-27 18:14:57 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:14:57 D/RemoteAndroidDevice: adb connect output: status: SUCCESS stdout: already connected to 192.168.137.14:5555
+
+11-27 18:14:57 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:14:57 D/RemoteAndroidDevice: adb connect confirmed:
+stdout: already connected to 192.168.137.14:5555
+
+
+11-27 18:14:57 I/RemoteAndroidDevice: Waiting 120000 ms for adb connection.
+11-27 18:14:57 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:14:57 D/RemoteAndroidDevice: adb connect confirmed:
+stdout: already connected to 192.168.137.14:5555
+
+
+11-27 18:14:57 D/RemoteAndroidDevice: Adb connection confirmed.
+11-27 18:14:57 I/NativeDevice: Attempting recovery on 192.168.137.14:5555
+11-27 18:14:57 I/WaitDeviceRecovery: Pausing for 5000 for 192.168.137.14:5555 to recover
+11-27 18:15:02 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:15:02 I/NativeDeviceStateMonitor: Waiting 30000 ms for device 192.168.137.14:5555 shell to be responsive
+11-27 18:15:02 I/NativeDeviceStateMonitor: shell ready. id output: uid=2000(shell) gid=2000(shell) groups=2000(shell),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:shell:s0
+
+11-27 18:15:02 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:15:02 I/NativeDeviceStateMonitor: Waiting 239999 ms for device 192.168.137.14:5555 boot complete
+11-27 18:15:02 I/DeviceStateMonitor: Waiting 239927 ms for device 192.168.137.14:5555 package manager
+11-27 18:15:02 I/NativeDeviceStateMonitor: Waiting 239830 ms for device 192.168.137.14:5555 external store
+11-27 18:15:03 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:15:03 D/NativeDevice: postBootSetup started
+11-27 18:15:03 I/NativeDevice: adb root on device 192.168.137.14:5555
+11-27 18:15:03 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, root] with timeout: 2m 0s
+11-27 18:15:03 I/NativeDeviceStateMonitor: Waiting for device 192.168.137.14:5555 to be in NOT_AVAILABLE mode for '2s'; it is currently in ONLINE mode...
+11-27 18:15:04 D/BackgroundDeviceAction: com.android.ddmlib.AdbCommandRejectedException while running logcat on 192.168.137.14:5555. May see duplicated content in log.
+11-27 18:15:04 D/BackgroundDeviceAction: Waiting for device 192.168.137.14:5555 online before starting.
+11-27 18:15:04 D/BackgroundDeviceAction: Device 192.168.137.14:5555 now online.
+11-27 18:15:04 D/BackgroundDeviceAction: Sleep for 5000 before starting logcat for 192.168.137.14:5555.
+11-27 18:15:05 W/NativeDevice: Did not detect device 192.168.137.14:5555 becoming unavailable after root
+11-27 18:15:05 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:15:05 I/TestDevice: Attempting to disable keyguard on 192.168.137.14:5555 using wm dismiss-keyguard
+11-27 18:15:05 I/TestDevice: output of wm dismiss-keyguard: 
+11-27 18:15:05 D/NativeDevice: postBootSetup done: 2s
+11-27 18:15:05 I/NativeDevice: Recovery successful for 192.168.137.14:5555
+11-27 18:15:05 W/NativeDevice: 'adb unroot' on 192.168.137.14:5555 unsuccessful on attempt 2 of 3. Output: 'restarting adbd as non root
+'
+11-27 18:15:05 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, unroot] with timeout: 2m 0s
+11-27 18:15:09 W/NativeDevice: Command exited with status: FAILED
+11-27 18:15:09 W/NativeDevice: Command stdout:
+restarting adbd as non root
+
+
+11-27 18:15:09 W/NativeDevice: Command stderr:
+timeout expired while waiting for device
+
+
+11-27 18:15:09 I/NativeDeviceStateMonitor: Waiting for device 192.168.137.14:5555 to be in NOT_AVAILABLE mode for '5s'; it is currently in ONLINE mode...
+11-27 18:15:09 D/BackgroundDeviceAction: Waiting for device 192.168.137.14:5555 online before starting.
+11-27 18:15:09 D/BackgroundDeviceAction: Device 192.168.137.14:5555 now online.
+11-27 18:15:09 D/BackgroundDeviceAction: Starting logcat for 192.168.137.14:5555.
+11-27 18:15:14 W/NativeDevice: Did not detect device 192.168.137.14:5555 becoming unavailable after unroot
+11-27 18:15:14 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:15:14 D/RemoteAndroidDevice: adb connect output: status: SUCCESS stdout: already connected to 192.168.137.14:5555
+
+11-27 18:15:14 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:15:14 D/RemoteAndroidDevice: adb connect confirmed:
+stdout: already connected to 192.168.137.14:5555
+
+
+11-27 18:15:14 I/RemoteAndroidDevice: Waiting 120000 ms for adb connection.
+11-27 18:15:14 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:15:14 D/RemoteAndroidDevice: adb connect confirmed:
+stdout: already connected to 192.168.137.14:5555
+
+
+11-27 18:15:14 D/RemoteAndroidDevice: Adb connection confirmed.
+11-27 18:15:14 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:15:14 W/NativeDevice: AdbCommandRejectedException (device offline) when attempting shell id on device 192.168.137.14:5555
+11-27 18:15:14 I/RemoteAndroidDevice: Reconnecting to 192.168.137.14:5555 for recovery
+11-27 18:15:14 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:15:14 D/RemoteAndroidDevice: adb connect output: status: SUCCESS stdout: already connected to 192.168.137.14:5555
+
+11-27 18:15:14 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:15:14 D/RemoteAndroidDevice: adb connect confirmed:
+stdout: already connected to 192.168.137.14:5555
+
+
+11-27 18:15:14 I/RemoteAndroidDevice: Waiting 120000 ms for adb connection.
+11-27 18:15:14 D/RunUtil: Running command [adb, connect, 192.168.137.14:5555] with timeout: 20s
+11-27 18:15:14 D/RemoteAndroidDevice: adb connect confirmed:
+stdout: already connected to 192.168.137.14:5555
+
+
+11-27 18:15:14 D/RemoteAndroidDevice: Adb connection confirmed.
+11-27 18:15:14 I/NativeDevice: Attempting recovery on 192.168.137.14:5555
+11-27 18:15:14 I/WaitDeviceRecovery: Pausing for 5000 for 192.168.137.14:5555 to recover
+11-27 18:15:19 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:15:19 I/NativeDeviceStateMonitor: Waiting 30000 ms for device 192.168.137.14:5555 shell to be responsive
+11-27 18:15:19 I/NativeDeviceStateMonitor: shell ready. id output: uid=2000(shell) gid=2000(shell) groups=2000(shell),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:shell:s0
+
+11-27 18:15:19 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:15:19 I/NativeDeviceStateMonitor: Waiting 240000 ms for device 192.168.137.14:5555 boot complete
+11-27 18:15:19 I/DeviceStateMonitor: Waiting 239928 ms for device 192.168.137.14:5555 package manager
+11-27 18:15:19 I/NativeDeviceStateMonitor: Waiting 239830 ms for device 192.168.137.14:5555 external store
+11-27 18:15:19 D/BackgroundDeviceAction: com.android.ddmlib.AdbCommandRejectedException while running logcat on 192.168.137.14:5555. May see duplicated content in log.
+11-27 18:15:19 D/BackgroundDeviceAction: Waiting for device 192.168.137.14:5555 online before starting.
+11-27 18:15:19 D/BackgroundDeviceAction: Device 192.168.137.14:5555 now online.
+11-27 18:15:19 D/BackgroundDeviceAction: Sleep for 5000 before starting logcat for 192.168.137.14:5555.
+11-27 18:15:19 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:15:19 D/NativeDevice: postBootSetup started
+11-27 18:15:19 I/NativeDevice: adb root on device 192.168.137.14:5555
+11-27 18:15:19 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, root] with timeout: 2m 0s
+11-27 18:15:20 I/NativeDeviceStateMonitor: Waiting for device 192.168.137.14:5555 to be in NOT_AVAILABLE mode for '2s'; it is currently in ONLINE mode...
+11-27 18:15:22 W/NativeDevice: Did not detect device 192.168.137.14:5555 becoming unavailable after root
+11-27 18:15:22 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:15:22 I/TestDevice: Attempting to disable keyguard on 192.168.137.14:5555 using wm dismiss-keyguard
+11-27 18:15:22 I/TestDevice: output of wm dismiss-keyguard: 
+11-27 18:15:22 D/NativeDevice: postBootSetup done: 2s
+11-27 18:15:22 I/NativeDevice: Recovery successful for 192.168.137.14:5555
+11-27 18:15:22 W/NativeDevice: 'adb unroot' on 192.168.137.14:5555 unsuccessful on attempt 3 of 3. Output: 'restarting adbd as non root
+'
+11-27 18:15:22 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:15:22 I/NativeDeviceStateMonitor: Waiting 360000 ms for device 192.168.137.14:5555 boot complete
+11-27 18:15:22 I/DeviceStateMonitor: Waiting 359922 ms for device 192.168.137.14:5555 package manager
+11-27 18:15:22 I/NativeDeviceStateMonitor: Waiting 359825 ms for device 192.168.137.14:5555 external store
+11-27 18:15:23 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, ro.build.version.sdk] with timeout: 45s
+11-27 18:15:23 D/RunUtil: Running command [adb, -s, 192.168.137.14:5555, shell, getprop, persist.sys.boot.reason.history] with timeout: 45s
+11-27 18:15:23 W/NativeDevice: There is no reboot history since 1795635340000
+11-27 18:15:23 E/ModuleDefinition: Detected a soft-restart after module arm64-v8a VtsHalSensorManagerV1_0TargetTest
+11-27 18:15:23 I/ConsoleReporter: [192.168.137.14:5555] Starting arm64-v8a VtsHalSensorManagerV1_0TargetTest with 4 tests
+11-27 18:15:23 I/ConsoleReporter: [1/4 arm64-v8a VtsHalSensorManagerV1_0TargetTest 192.168.137.14:5555] PerInstance/SensorManagerTest#List/0_default pass
+11-27 18:15:23 I/ConsoleReporter: [2/4 arm64-v8a VtsHalSensorManagerV1_0TargetTest 192.168.137.14:5555] PerInstance/SensorManagerTest#Ashmem/0_default pass
+11-27 18:15:23 I/ConsoleReporter: [3/4 arm64-v8a VtsHalSensorManagerV1_0TargetTest 192.168.137.14:5555] PerInstance/SensorManagerTest#GetDefaultAccelerometer/0_default pass
+11-27 18:15:23 I/ConsoleReporter: [4/4 arm64-v8a VtsHalSensorManagerV1_0TargetTest 192.168.137.14:5555] PerInstance/SensorManagerTest#Accelerometer/0_default pass
+11-27 18:15:23 I/ConsoleReporter: [192.168.137.14:5555] arm64-v8a VtsHalSensorManagerV1_0TargetTest completed in 52s. 4 passed, 0 failed, 0 not executed
+11-27 18:15:23 I/ITestSuite: Running system status checker after module execution: arm64-v8a VtsHalSensorManagerV1_0TargetTest
+11-27 18:15:23 D/FileUtil: Creating temp file at /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/results/2026.11.27_18.09.31/proto with prefix "tmp-proto" suffix ""
+11-27 18:15:23 D/PrettyPrintDelimiter: 
+=============================
+===== TEST PHASE ENDING =====
+=============================
+11-27 18:15:23 D/LogFileSaver: Log data for device_logcat_test_192.168.137.14:5555 is already compressed, skipping compression
+11-27 18:15:23 D/FileUtil: Creating temp file at /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022 with prefix "device_logcat_test_192.168.137.14:5555_" suffix ".txt"
+11-27 18:15:23 I/LogFileSaver: Saved log file /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022/device_logcat_test_192.168.137.14:5555_1063839724726799961.txt. [size=15123135, elapsed=8ms]
+11-27 18:15:23 D/CertificationSuiteResultReporter: Saved logs for device_logcat_test_192.168.137.14:5555 in /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022/device_logcat_test_192.168.137.14:5555_1063839724726799961.txt
+11-27 18:15:23 D/LogFileSaver: Log data for device_logcat_test_192.168.137.14:5555 is already compressed, skipping compression
+11-27 18:15:23 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "device_logcat_test_192.168.137.14:5555_" suffix ".txt"
+11-27 18:15:23 I/LogFileSaver: Saved log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/device_logcat_test_192.168.137.14:5555_686745751237739139.txt. [size=15123135, elapsed=10ms]
+11-27 18:15:23 I/CommandInterrupter: Interrupt blocked
+11-27 18:15:23 D/FileUtil: Creating temp file at /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022 with prefix "executeShellCommandLog_192.168.137.14:5555_" suffix ".txt.gz"
+11-27 18:15:23 I/LogFileSaver: Saved gzip log file /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022/executeShellCommandLog_192.168.137.14:5555_4733665433479681599.txt.gz. [size=10, elapsed=0ms]
+11-27 18:15:23 D/CertificationSuiteResultReporter: Saved logs for executeShellCommandLog_192.168.137.14:5555 in /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022/executeShellCommandLog_192.168.137.14:5555_4733665433479681599.txt.gz
+11-27 18:15:23 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "executeShellCommandLog_192.168.137.14:5555_" suffix ".txt.gz"
+11-27 18:15:23 I/LogFileSaver: Saved gzip log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/executeShellCommandLog_192.168.137.14:5555_15153488165079602917.txt.gz. [size=10, elapsed=1ms]
+11-27 18:15:23 D/TestInvocation: Checking that devices are online.
+11-27 18:15:23 I/NativeDeviceStateMonitor: Device 192.168.137.14:5555 is already ONLINE
+11-27 18:15:23 I/NativeDeviceStateMonitor: Waiting 360000 ms for device 192.168.137.14:5555 boot complete
+11-27 18:15:23 I/DeviceStateMonitor: Waiting 359929 ms for device 192.168.137.14:5555 package manager
+11-27 18:15:23 I/NativeDeviceStateMonitor: Waiting 359831 ms for device 192.168.137.14:5555 external store
+11-27 18:15:24 D/InvocationExecution: starting tearDown 'com.android.compatibility.common.tradefed.targetprep.DeviceInfoCollector@55829919' on device: '192.168.137.14:5555'
+11-27 18:15:24 D/InvocationExecution: done with tearDown 'com.android.compatibility.common.tradefed.targetprep.DeviceInfoCollector@55829919' on device: '192.168.137.14:5555' in 2 ms
+11-27 18:15:24 D/InvocationExecution: starting tearDown 'com.android.compatibility.common.tradefed.targetprep.VtsDeviceInfoCollector@3450e7e9' on device: '192.168.137.14:5555'
+11-27 18:15:24 D/InvocationExecution: done with tearDown 'com.android.compatibility.common.tradefed.targetprep.VtsDeviceInfoCollector@3450e7e9' on device: '192.168.137.14:5555' in 0 ms
+11-27 18:15:24 D/TestDevice: Uninstalling android.tradefed.contentprovider with extra args 
+11-27 18:15:24 D/RunUtil: Running command [id, -u, btm5rt] with timeout: 1m 0s
+11-27 18:15:24 D/RunUtil: Running command [tail, -c, 10MB, /tmp/adb.1914105774.log] with timeout: 1m 0s
+11-27 18:15:24 D/LogFileSaver: Log data for host_adb_log is already compressed, skipping compression
+11-27 18:15:24 D/FileUtil: Creating temp file at /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022 with prefix "host_adb_log_" suffix ".txt"
+11-27 18:15:24 I/LogFileSaver: Saved log file /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022/host_adb_log_646441545439087299.txt. [size=21782, elapsed=1ms]
+11-27 18:15:24 D/CertificationSuiteResultReporter: Saved logs for host_adb_log in /home/btm5rt/jenkins/RT-C-008FN/SMI240-rpi4-arm64-spi-android/workspace/Bosch-MEMS-Android-HAL_PR-81/build/SMI240/out_hal/android13/multihal/aidl/host/linux-x86/vts/android-vts/logs/2026.11.27_18.09.31/inv_7375250079828256022/host_adb_log_646441545439087299.txt
+11-27 18:15:24 D/LogFileSaver: Log data for host_adb_log is already compressed, skipping compression
+11-27 18:15:24 D/FileUtil: Creating temp file at /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800 with prefix "host_adb_log_" suffix ".txt"
+11-27 18:15:24 I/LogFileSaver: Saved log file /tmp/eng.she2rt.20250514.110827/vts-bosch/inv_16707532233057282476/inv_3343897436529706800/host_adb_log_15411378883446977446.txt. [size=21782, elapsed=0ms]
+11-27 18:15:24 I/TestInvocation: Done stopping logcat for 192.168.137.14:5555
+11-27 18:15:24 D/RunUtil: sleep interrupted
+11-27 18:15:24 D/BackgroundDeviceAction: Waiting for device 192.168.137.14:5555 online before starting.
+11-27 18:15:24 D/CommandScheduler: TestDeviceState for releasing '192.168.137.14:5555(class com.android.tradefed.device.RemoteAndroidDevice)' is 'ONLINE'
+11-27 18:15:24 I/NativeDeviceStateMonitor: Waiting 30000 ms for device 192.168.137.14:5555 shell to be responsive
+11-27 18:15:24 I/NativeDeviceStateMonitor: shell ready. id output: uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:su:s0
+
+11-27 18:15:24 D/CommandScheduler: Release map of the devices: {com.android.tradefed.device.RemoteAndroidDevice@c96828f=AVAILABLE}
+11-27 18:15:24 W/NativeDevice: Attempting to stop logcat when not capturing for 192.168.137.14:5555

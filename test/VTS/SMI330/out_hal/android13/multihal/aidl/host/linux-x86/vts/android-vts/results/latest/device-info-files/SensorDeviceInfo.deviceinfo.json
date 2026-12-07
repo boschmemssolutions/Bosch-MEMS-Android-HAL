@@ -18,7 +18,7 @@
       "is_wake_up_sensor": false,
       "is_dynamic_sensor": false,
       "is_additional_info_supported": true,
-      "highest_direct_report_rate_level": 1,
+      "highest_direct_report_rate_level": 2,
       "supported_direct_channel_type": [
         1
       ]
@@ -41,30 +41,53 @@
       "is_wake_up_sensor": false,
       "is_dynamic_sensor": false,
       "is_additional_info_supported": true,
-      "highest_direct_report_rate_level": 1,
+      "highest_direct_report_rate_level": 2,
       "supported_direct_channel_type": [
         1
       ]
     },
     {
       "reporting_mode": 0,
-      "name": "SMI330 BOSCH Accelerometer Uncalibrated Sensor",
+      "name": "SMI330 BOSCH Gravity Sensor",
       "vendor": "Robert Bosch GmbH",
-      "type": 35,
+      "type": 9,
       "version": 1,
       "maximum_range": 78.45320129394531,
       "resolution": 0.002394201699644327,
-      "power": 0.4000000059604645,
+      "power": 0.800000011920929,
       "min_delay": 5000,
       "fifo_reserved_event_count": 0,
       "fifo_max_event_count": 0,
-      "string_type": "android.sensor.accelerometer_uncalibrated",
+      "string_type": "android.sensor.gravity",
       "id": 0,
       "max_delay": 2000000,
       "is_wake_up_sensor": false,
       "is_dynamic_sensor": false,
       "is_additional_info_supported": true,
-      "highest_direct_report_rate_level": 1,
+      "highest_direct_report_rate_level": 2,
+      "supported_direct_channel_type": [
+        1
+      ]
+    },
+    {
+      "reporting_mode": 0,
+      "name": "SMI330 BOSCH Linear Accelerometer Sensor",
+      "vendor": "Robert Bosch GmbH",
+      "type": 10,
+      "version": 1,
+      "maximum_range": 78.45320129394531,
+      "resolution": 0.002394201699644327,
+      "power": 0.800000011920929,
+      "min_delay": 5000,
+      "fifo_reserved_event_count": 0,
+      "fifo_max_event_count": 0,
+      "string_type": "android.sensor.linear_acceleration",
+      "id": 0,
+      "max_delay": 2000000,
+      "is_wake_up_sensor": false,
+      "is_dynamic_sensor": false,
+      "is_additional_info_supported": true,
+      "highest_direct_report_rate_level": 2,
       "supported_direct_channel_type": [
         1
       ]
@@ -87,53 +110,30 @@
       "is_wake_up_sensor": false,
       "is_dynamic_sensor": false,
       "is_additional_info_supported": true,
-      "highest_direct_report_rate_level": 1,
+      "highest_direct_report_rate_level": 2,
       "supported_direct_channel_type": [
         1
       ]
     },
     {
       "reporting_mode": 0,
-      "name": "SMI330 BOSCH Gravity Sensor",
+      "name": "SMI330 BOSCH Accelerometer Uncalibrated Sensor",
       "vendor": "Robert Bosch GmbH",
-      "type": 9,
+      "type": 35,
       "version": 1,
       "maximum_range": 78.45320129394531,
       "resolution": 0.002394201699644327,
-      "power": 0.800000011920929,
+      "power": 0.4000000059604645,
       "min_delay": 5000,
       "fifo_reserved_event_count": 0,
       "fifo_max_event_count": 0,
-      "string_type": "android.sensor.gravity",
+      "string_type": "android.sensor.accelerometer_uncalibrated",
       "id": 0,
-      "max_delay": 20000,
+      "max_delay": 2000000,
       "is_wake_up_sensor": false,
       "is_dynamic_sensor": false,
       "is_additional_info_supported": true,
-      "highest_direct_report_rate_level": 1,
-      "supported_direct_channel_type": [
-        1
-      ]
-    },
-    {
-      "reporting_mode": 0,
-      "name": "SMI330 BOSCH Linear Accelerometer Sensor",
-      "vendor": "Robert Bosch GmbH",
-      "type": 10,
-      "version": 1,
-      "maximum_range": 78.45320129394531,
-      "resolution": 0.002394201699644327,
-      "power": 0.800000011920929,
-      "min_delay": 5000,
-      "fifo_reserved_event_count": 0,
-      "fifo_max_event_count": 0,
-      "string_type": "android.sensor.linear_acceleration",
-      "id": 0,
-      "max_delay": 20000,
-      "is_wake_up_sensor": false,
-      "is_dynamic_sensor": false,
-      "is_additional_info_supported": true,
-      "highest_direct_report_rate_level": 1,
+      "highest_direct_report_rate_level": 2,
       "supported_direct_channel_type": [
         1
       ]

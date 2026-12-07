@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2023 Robert Bosch GmbH
+ * Copyright (C) 2023,2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -14,6 +14,12 @@
  * limitations under the License.
  */
 
+cc_library_headers {
+    name: "libboschsensorcore_headers",
+    vendor: true,
+    export_include_dirs: ["."],
+}
+
 cc_library_static {
     name: "libboschsensorcore",
     owner: "Robert Bosch GmbH",
@@ -21,6 +27,9 @@ cc_library_static {
     proprietary: true,
     export_include_dirs: ["."],
     static_libs: [
+      "android.hardware.sensors@hwctl.bosch",
+    ],
+    export_static_lib_headers: [
       "android.hardware.sensors@hwctl.bosch",
     ],
     shared_libs: [
@@ -37,5 +46,7 @@ cc_library_static {
         "DirectChannel.cpp",
         "Accelerometer.cpp",
         "Gyroscope.cpp",
+        "DynamicCalibrator.cpp",
+        "StillnessMonitor.cpp",
     ],
 }

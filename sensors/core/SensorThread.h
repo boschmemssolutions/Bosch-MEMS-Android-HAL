@@ -1,5 +1,7 @@
 /*
- * Copyright (C) 2024-2026 Robert Bosch GmbH
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -55,18 +57,25 @@ private:
   static constexpr size_t kOpModeChangeWmLimit = 5;
   static constexpr size_t kPollTimeoutMs = 200;
 
-  static constexpr int kAccXIdx = Mode == IioDevice::ACC_AND_GYRO_COMBINED ? 0 : 0;
-  static constexpr int kAccYIdx = Mode == IioDevice::ACC_AND_GYRO_COMBINED ? 2 : 2;
-  static constexpr int kAccZIdx = Mode == IioDevice::ACC_AND_GYRO_COMBINED ? 4 : 4;
-  static constexpr int kGyroXIdx = Mode == IioDevice::ACC_AND_GYRO_COMBINED ? 6 : 0;
-  static constexpr int kGyroYIdx = Mode == IioDevice::ACC_AND_GYRO_COMBINED ? 8 : 2;
-  static constexpr int kGyroZIdx = Mode == IioDevice::ACC_AND_GYRO_COMBINED ? 10 : 4;
-  static constexpr int kTimestampIdx = Mode == IioDevice::ACC_AND_GYRO_COMBINED ? 16 : 8;
-  static constexpr int kFrameLength = Mode == IioDevice::ACC_AND_GYRO_COMBINED ? 24 : 16;
+  // Scan elements of one sensor: x/y/z, each stored as 16-bit little-endian value.
+  static constexpr size_t kAxisCount = 3;
+  static constexpr size_t kAxisStorageBytes = 2;
+  static constexpr size_t kTimestampBytes = sizeof(int64_t);
+  // Largest frame: accel x/y/z + gyro x/y/z (combined device) and the 8-byte aligned timestamp.
+  static constexpr size_t kMaxFrameLength = Mode == IioDevice::ACC_AND_GYRO_COMBINED ? 24 : 16;
 
-  static constexpr size_t kMaxLocalFrames = 32;
-  static constexpr size_t kIioBufferLength = 32 * kMaxLocalFrames;
-  static constexpr size_t kMaxLocalBufferSize = kMaxLocalFrames * kFrameLength;
+  static constexpr size_t kMaxLocalBufferSize = MAX_LOCAL_FRAMES * kMaxFrameLength;
+
+  // Layout of one frame in the IIO buffer. The IIO core packs the enabled scan elements in scan
+  // index order (accel before gyro) and aligns the timestamp to its size, so the layout depends
+  // on which sensors have their scan elements enabled.
+  struct FrameLayout {
+    std::array<bool, IDX_LENGTH> scanEnabled{false, false};
+    std::array<size_t, IDX_LENGTH> dataOffset{0, 0};
+    size_t timestampOffset{0};
+    size_t length{0};
+  };
+  static FrameLayout computeFrameLayout(const std::array<bool, IDX_LENGTH>& scanEnabled);
 
   static void startThread(SensorThread* sensor);
 
@@ -78,9 +87,13 @@ private:
   void switchToHwFifoMode();
   void switchToSwTimerMode(SensorTypeIndex idx);
   void setPowerMode(const std::string& sysfsPwr, const std::string& mode);
-  void updateSamplingRate(bool isRunning);
+  bool updateScanElements(const std::array<bool, IDX_LENGTH>& enable);
+  bool writeScanElements(SensorTypeIndex idx, bool enable);
+  bool disableOtherScanElements();
+  bool updateSamplingRate(bool isRunning);
+  size_t capToHwFifoWatermark(size_t watermark);
   void readIioBufferAndNotify(int fd);
-  void notify(const std::array<uint8_t, kMaxLocalBufferSize>& buf, int readSize, bool flushRequest);
+  void notify(const std::array<uint8_t, kMaxLocalBufferSize>& buf, ssize_t readSize, bool flushRequest);
   void cleanAndCopyObservers(SensorTypeIndex idx, std::vector<std::weak_ptr<ISensorValues>>& observersCopy);
 
   enum ScanType mScanType;
@@ -96,11 +109,15 @@ private:
   std::array<float, 9> mRotationMatrix{};
 
   std::array<bool, IDX_LENGTH> mIsEnabled{false, false};
+  // Sensors whose scan elements belong to this IIO device (set by init()).
+  std::array<bool, IDX_LENGTH> mHasScanElements{false, false};
+  // Layout of the frames in the IIO buffer; changed only while the buffer is disabled.
+  FrameLayout mFrameLayout{};
+  // A scan element write and its rollback failed: the IIO buffer layout is unknown, the buffer
+  // stays disabled until all scan elements are written again (sensor thread only, after init()).
+  bool mScanUnconfirmed{false};
   std::array<int64_t, IDX_LENGTH> mSamplingPeriodNs{0, 0};
   std::array<int64_t, IDX_LENGTH> mReportLatencyNs{0, 0};
-  int64_t mHwSamplingPeriodNs{0};
-  int64_t mLastSampleTime{0};
-  int64_t mCurrentTime{0};
   int64_t mWatermark{1};
 
   std::atomic_size_t mFlushRequestCount{0};

@@ -1,0 +1,6 @@
+service vendor.bosch.sensors.calibrate /vendor/bin/hw/vendor.bosch.sensors.calibrate
+    class vendor
+    user system
+    group system
+    disabled
+    oneshot

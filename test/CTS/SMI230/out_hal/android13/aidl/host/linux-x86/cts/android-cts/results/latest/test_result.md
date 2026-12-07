@@ -12,12 +12,12 @@ Test Report
 | Suite / Plan | CTS / cts |
 | Suite / Build | 13\_r5 / eng.she2rt.20251128.190128 |
 | Host Info | Result/@start RT-C-008FN (Linux - 5.15.0-139-generic) |
-| Start time / End Time | Thu Jan 22 09:30:38 UTC 2026 / Thu Jan 22 11:54:55 UTC 2026 |
+| Start time / End Time | Fri Nov 27 22:09:52 UTC 2026 / Sat Nov 28 00:42:46 UTC 2026 |
 | Tests Passed | 1215 |
 | Tests Failed | 0 |
 | Modules Done | 3 |
 | Modules Total | 3 |
-| Fingerprint | Raspberry/bosch\_hal\_aidl/rpi4:13/TQ3A.230901.001/4:userdebug/test-keys |
+| Fingerprint | Raspberry/bosch\_hal\_aidl/rpi4:13/TQ3A.230901.001/3:userdebug/test-keys |
 | Security Patch | 2023-09-01 |
 | Release (SDK) | 13 (33) |
 | ABIs | arm64-v8a,armeabi-v7a,armeabi |

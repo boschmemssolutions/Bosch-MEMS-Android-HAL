@@ -1,5 +1,7 @@
 /*
- * Copyright (C) 2026 Robert Bosch GmbH
+ * Parts of this file are created by GenAI by using GitHub Copilot.
+ *
+ * Copyright (C) 2024,2025,2026 Robert Bosch GmbH
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -16,6 +18,7 @@
 
 #include "CompositeSensors.h"
 
+#include <inttypes.h>
 #include <log/log.h>
 
 using namespace bosch::sensors;
@@ -85,7 +88,8 @@ void CompositeSensorCore::init() {
   mSensorData.range = mDependencyList[0]->getSensorData().range;
   mSensorData.resolution = mDependencyList[0]->getSensorData().resolution;
 
-  batch(mSensorData.minDelayUs * 1000, 0);  // Set default batch parameters
+  mOdrNs = mSensorData.minDelayUs * 1000;
+  batch(mOdrNs, 0);  // Set default batch parameters
 }
 
 void CompositeSensorCore::registerObserver(const std::shared_ptr<ISensorValues>& observer) {
@@ -143,15 +147,19 @@ void CompositeSensorCore::flush() {
 
 void CompositeSensorCore::updateValidTimestampFactor(int64_t odrNs) {
   std::lock_guard<std::mutex> lock(mMutex);
-  const float factor = (mSamplingPeriodNs / odrNs) / (mSamplingPeriodNs / static_cast<float>(odrNs));
-  mMinValidDiffNs = mSamplingPeriodNs * std::max(factor * VALID_TIMESTAMP_FACTOR, MIN_VALID_TIMESTAMP_FACTOR);
-  ALOGD("CompositeSensorCore[%s]: Set check diff to %ld ns\n", mSensorData.sensorName.c_str(), mMinValidDiffNs);
+  mOdrNs = odrNs;
+  mDecimationFactor = mSamplingPeriodNs / odrNs;
+  ALOGD("CompositeSensorCore[%s]: Set decimation factor to %" PRId64 "\n", mSensorData.sensorName.c_str(),
+        mDecimationFactor);
 }
 
 CompositeSensor::CompositeSensor(const std::shared_ptr<SensorCore> accel, const std::shared_ptr<SensorCore> gyro,
                                  std::function<SensorValues(const SensorValues&, const SensorValues&)> calcCallback)
   : mCalcCallback(calcCallback) {
+  mSensorData.minDelayUs = std::max<int64_t>(accel->getSensorData().minDelayUs, gyro->getSensorData().minDelayUs);
+  mSensorData.maxDelayUs = std::min<int64_t>(accel->getSensorData().maxDelayUs, gyro->getSensorData().maxDelayUs);
   mSensorData.power = accel->getSensorData().power + gyro->getSensorData().power;
+  mSensorData.reportMode = accel->getSensorData().reportMode;
 
   mDependencyList.push_back(accel);
   mDependencyList.push_back(gyro);
@@ -175,6 +183,15 @@ void CompositeSensor::activate(bool enable) {
     mGyroValues.clear();
     mMetaValues.clear();
     mJustStarted = true;
+
+    if (mDependencyList.size() < 2) {
+      ALOGE("CompositeSensor[%s]: Not enough dependencies to activate", mSensorData.sensorName.c_str());
+      return;
+    }
+    mAccBias = mDependencyList[0]->getBias();
+    mGyroBias = mDependencyList[1]->getBias();
+    mAccHasBias = (mAccBias[0] != 0.0f || mAccBias[1] != 0.0f || mAccBias[2] != 0.0f);
+    mGyroHasBias = (mGyroBias[0] != 0.0f || mGyroBias[1] != 0.0f || mGyroBias[2] != 0.0f);
   }
 
   for (const auto& sensor : mDependencyList) {
@@ -194,6 +211,9 @@ void CompositeSensor::startThread(CompositeSensor* sensor) { sensor->run(); }
 
 void CompositeSensor::run() {
   std::unique_lock<std::mutex> lock(mMutex);
+  std::vector<SensorValues> values;
+  std::vector<std::weak_ptr<ISensorValues>> observersCopy;
+
   while (!mStopThread) {
     mWaitCV.wait(
       lock, [this] { return mStopThread || (!mAccValues.empty() && !mGyroValues.empty()) || !mMetaValues.empty(); });
@@ -228,11 +248,11 @@ void CompositeSensor::run() {
       continue;  // nothing to process
     }
 
-    std::vector<std::weak_ptr<ISensorValues>> observersCopy;
+    observersCopy.clear();
     cleanAndCopyObservers(observersCopy);
     lock.unlock();  // allow update function to push new values while we are processing
 
-    std::vector<SensorValues> values;
+    values.clear();
 
     for (size_t i = 0; i < minSize; ++i) {
       const SensorValues result = mCalcCallback(accValues[i], gyroValues[i]);
@@ -261,26 +281,38 @@ void CompositeSensor::update(const std::vector<SensorValues>& values) {
       if (value.flushRequest) {
         mAccelFlushRequestCount++;
       } else {
-        const int64_t timeDiff = value.timestamp - mLastAccTimestampNs;
-        if (timeDiff >= mMinValidDiffNs) {
-          if (mAccValues.size() >= MAX_QUEUE_SIZE) {
+        mAccSampleCounter++;
+        if (mAccSampleCounter >= mDecimationFactor) {
+          if (mAccValues.size() > IIO_BUFFER_LENGTH) {
             mAccValues.pop_front();
           }
-          mAccValues.push_back(value);
-          mLastAccTimestampNs = value.timestamp;
+          SensorValues calibratedValue = value;
+          if (mAccHasBias && value.data.size() == 3) {
+            calibratedValue.data[0] -= mAccBias[0];
+            calibratedValue.data[1] -= mAccBias[1];
+            calibratedValue.data[2] -= mAccBias[2];
+          }
+          mAccValues.push_back(calibratedValue);
+          mAccSampleCounter = 0;
         }
       }
     } else if (value.type == BoschSensorType::GYRO) {
       if (value.flushRequest) {
         mGyroFlushRequestCount++;
       } else {
-        const int64_t timeDiff = value.timestamp - mLastGyroTimestampNs;
-        if (timeDiff >= mMinValidDiffNs) {
-          if (mGyroValues.size() >= MAX_QUEUE_SIZE) {
+        mGyroSampleCounter++;
+        if (mGyroSampleCounter >= mDecimationFactor) {
+          if (mGyroValues.size() > IIO_BUFFER_LENGTH) {
             mGyroValues.pop_front();
           }
-          mGyroValues.push_back(value);
-          mLastGyroTimestampNs = value.timestamp;
+          SensorValues calibratedValue = value;
+          if (mGyroHasBias && value.data.size() == 3) {
+            calibratedValue.data[0] -= mGyroBias[0];
+            calibratedValue.data[1] -= mGyroBias[1];
+            calibratedValue.data[2] -= mGyroBias[2];
+          }
+          mGyroValues.push_back(calibratedValue);
+          mGyroSampleCounter = 0;
         }
       }
     }
@@ -520,6 +552,7 @@ SensorValues CompositeSensor::calculateGravity(const SensorValues& accValues, co
     std::lock_guard<std::mutex> lock(mMutex);
     if (mJustStarted) {
       initRodrParams(accel);
+      mLastTimestamp = gyroValues.timestamp;
       mJustStarted = false;
     }
   }
@@ -549,9 +582,9 @@ SensorValues CompositeSensor::calculateGravity(const SensorValues& accValues, co
   const android::mat33_t R(android::quatToMatrix(mX0));
 
   g = R[2] * NOMINAL_GRAVITY;
-  result.data.push_back(g.x);
-  result.data.push_back(g.y);
-  result.data.push_back(g.z);
+  result.data[0] = g.x;
+  result.data[1] = g.y;
+  result.data[2] = g.z;
   result.timestamp = (accValues.timestamp + gyroValues.timestamp) / 2;
 
   return result;
@@ -583,7 +616,7 @@ SensorValues Gravity::calc(const SensorValues& accValues, const SensorValues& gy
   return result;
 }
 
-Dummy::Dummy(const std::shared_ptr<SensorCore> base) {
+Uncalibrated::Uncalibrated(const std::shared_ptr<SensorCore> base) {
   mSensorData.minDelayUs = base->getSensorData().minDelayUs;
   mSensorData.maxDelayUs = base->getSensorData().maxDelayUs;
   mSensorData.power = base->getSensorData().power;
@@ -594,7 +627,7 @@ Dummy::Dummy(const std::shared_ptr<SensorCore> base) {
   mRunThread = std::thread(startThread, this);
 }
 
-Dummy::~Dummy() {
+Uncalibrated::~Uncalibrated() {
   {
     std::lock_guard<std::mutex> lock(mMutex);
     mStopThread = true;
@@ -603,7 +636,7 @@ Dummy::~Dummy() {
   mRunThread.join();
 }
 
-void Dummy::activate(bool enable) {
+void Uncalibrated::activate(bool enable) {
   {
     std::lock_guard<std::mutex> lock(mMutex);
     mValues.clear();
@@ -622,19 +655,22 @@ void Dummy::activate(bool enable) {
   }
 }
 
-void Dummy::startThread(Dummy* sensor) { sensor->run(); }
+void Uncalibrated::startThread(Uncalibrated* sensor) { sensor->run(); }
 
-void Dummy::run() {
+void Uncalibrated::run() {
   std::unique_lock<std::mutex> lock(mMutex);
+  std::vector<SensorValues> values;
+  std::vector<std::weak_ptr<ISensorValues>> observersCopy;
+
   while (!mStopThread) {
     mWaitCV.wait(lock, [this] { return mStopThread || !mValues.empty(); });
 
     if (mStopThread) break;
 
-    std::vector<SensorValues> values;
+    values.clear();
     values.swap(mValues);
 
-    std::vector<std::weak_ptr<ISensorValues>> observersCopy;
+    observersCopy.clear();
     cleanAndCopyObservers(observersCopy);
     lock.unlock();
 
@@ -648,7 +684,7 @@ void Dummy::run() {
   }
 }
 
-void Dummy::update(const std::vector<SensorValues>& values) {
+void Uncalibrated::update(const std::vector<SensorValues>& values) {
   std::lock_guard<std::mutex> lock(mMutex);
 
   for (const auto& value : values) {
@@ -658,17 +694,12 @@ void Dummy::update(const std::vector<SensorValues>& values) {
       metaData.flushRequest = true;
       mValues.push_back(metaData);
     } else {
-      const int64_t timeDiff = value.timestamp - mLastTimestampNs;
-      if (timeDiff >= mMinValidDiffNs) {
+      mSampleCounter++;
+      if (mSampleCounter >= mDecimationFactor) {
         SensorValues val{value};
-        if (mSensorData.type == BoschSensorType::GYRO_UNCALIBRATED) {
-          for (auto& data : val.data) {
-            data += mSensorData.resolution;
-          }
-        }
         val.type = mSensorData.type;
         mValues.push_back(val);
-        mLastTimestampNs = value.timestamp;
+        mSampleCounter = 0;
       }
     }
   }
@@ -676,4 +707,18 @@ void Dummy::update(const std::vector<SensorValues>& values) {
   if (!mValues.empty()) {
     mWaitCV.notify_all();
   }
+}
+
+std::array<float, 3> Uncalibrated::getBias() const {
+  if (!mDependencyList.empty()) {
+    return mDependencyList[0]->getBias();
+  }
+  return {0.0f, 0.0f, 0.0f};
+}
+
+std::array<float, 3> Uncalibrated::getEstimatedBias() const {
+  if (!mDependencyList.empty()) {
+    return mDependencyList[0]->getEstimatedBias();
+  }
+  return {0.0f, 0.0f, 0.0f};
 }

@@ -11,13 +11,13 @@ Test Report
 | --- | --- |
 | Suite / Plan | CTS / cts |
 | Suite / Build | 15\_r1 / eng.coder |
-| Host Info | Result/@start CLJ-C-005DF (Linux - 6.5.0-26-generic) |
-| Start time / End Time | Thu Jan 22 11:19:29 UTC 2026 / Thu Jan 22 12:57:33 UTC 2026 |
+| Host Info | Result/@start CLJ-C-005DF (Linux - 6.8.0-147-generic) |
+| Start time / End Time | Sat Nov 28 00:03:32 UTC 2026 / Sat Nov 28 01:43:21 UTC 2026 |
 | Tests Passed | 846 |
 | Tests Failed | 0 |
 | Modules Done | 2 |
 | Modules Total | 2 |
-| Fingerprint | Raspberry/bosch\_hal\_aidl/rpi4:15/BP1A.250505.005/2:userdebug/test-keys |
+| Fingerprint | Raspberry/bosch\_hal\_aidl/rpi4:15/BP1A.250505.005/3:userdebug/test-keys |
 | Security Patch | 2025-05-05 |
 | Release (SDK) | 15 (35) |
 | ABIs | arm64-v8a |

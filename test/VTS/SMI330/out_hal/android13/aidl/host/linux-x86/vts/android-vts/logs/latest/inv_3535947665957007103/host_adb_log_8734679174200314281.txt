@@ -1,0 +1,222 @@
+--- adb starting (pid 74) ---
+adb I 11-27 17:35:23    74    74 main.cpp:60] Android Debug Bridge version 1.0.41
+adb I 11-27 17:35:23    74    74 main.cpp:60] Version 28.0.2-debian
+adb I 11-27 17:35:23    74    74 main.cpp:60] Installed as /usr/lib/android-sdk/platform-tools/adb
+adb I 11-27 17:35:23    74    74 main.cpp:60] 
+adb I 11-27 17:35:23    74    74 auth.cpp:405] adb_auth_init...
+adb I 11-27 17:35:23    74    74 auth.cpp:380] adb_auth_inotify_init...
+adb I 11-27 17:35:26    74    83 transport.cpp:294] 192.168.137.17:5555: write thread spawning
+adb I 11-27 17:35:26    74    82 transport.cpp:281] 192.168.137.17:5555: read thread spawning
+adb I 11-27 17:35:26    74    74 adb.cpp:108] 192.168.137.17:5555: already offline
+adb I 11-27 17:47:57    74    82 transport.cpp:285] 192.168.137.17:5555: read failed: Success
+adb I 11-27 17:47:57    74    82 transport.cpp:698] 192.168.137.17:5555: connection terminated: read failed
+adb I 11-27 17:47:57    74    74 adb.cpp:112] 192.168.137.17:5555: offline
+adb I 11-27 17:47:57    74    74 transport.cpp:785] destroying transport 192.168.137.17:5555
+adb I 11-27 17:47:57    74    74 transport.cpp:357] BlockingConnectionAdapter(192.168.137.17:5555): stopping
+adb I 11-27 17:47:57    74    74 transport.cpp:375] BlockingConnectionAdapter(192.168.137.17:5555): stopped
+adb W 11-27 17:47:58    74    75 network.cpp:147] failed to connect to '192.168.137.17:5555': Connection refused
+adb I 11-27 17:49:13    74    75 transport.cpp:269] BlockingConnectionAdapter(192.168.137.17:5555): destructing
+adb I 11-27 17:49:13    74    75 transport.cpp:349] BlockingConnectionAdapter(192.168.137.17:5555): already stopped
+adb I 11-27 17:49:13    74 43312 transport.cpp:281] 192.168.137.17:5555: read thread spawning
+adb I 11-27 17:49:13    74 43313 transport.cpp:294] 192.168.137.17:5555: write thread spawning
+adb I 11-27 17:49:13    74    74 adb.cpp:108] 192.168.137.17:5555: already offline
+adb I 11-27 17:50:31    74 43312 transport.cpp:285] 192.168.137.17:5555: read failed: Connection reset by peer
+adb I 11-27 17:50:31    74 43312 transport.cpp:698] 192.168.137.17:5555: connection terminated: read failed
+adb I 11-27 17:50:31    74    74 adb.cpp:112] 192.168.137.17:5555: offline
+adb I 11-27 17:50:31    74    74 transport.cpp:785] destroying transport 192.168.137.17:5555
+adb I 11-27 17:50:31    74    74 transport.cpp:357] BlockingConnectionAdapter(192.168.137.17:5555): stopping
+adb I 11-27 17:50:31    74    74 transport.cpp:375] BlockingConnectionAdapter(192.168.137.17:5555): stopped
+adb I 11-27 17:50:32    74    75 transport.cpp:269] BlockingConnectionAdapter(192.168.137.17:5555): destructing
+adb I 11-27 17:50:32    74    75 transport.cpp:349] BlockingConnectionAdapter(192.168.137.17:5555): already stopped
+adb I 11-27 17:50:32    74 44120 transport.cpp:281] 192.168.137.17:5555: read thread spawning
+adb I 11-27 17:50:32    74 44121 transport.cpp:294] 192.168.137.17:5555: write thread spawning
+adb I 11-27 17:50:32    74    74 adb.cpp:108] 192.168.137.17:5555: already offline
+adb I 11-27 17:52:29    74 44120 transport.cpp:285] 192.168.137.17:5555: read failed: Connection reset by peer
+adb I 11-27 17:52:29    74 44120 transport.cpp:698] 192.168.137.17:5555: connection terminated: read failed
+adb I 11-27 17:52:29    74    74 adb.cpp:112] 192.168.137.17:5555: offline
+adb I 11-27 17:52:29    74    74 transport.cpp:785] destroying transport 192.168.137.17:5555
+adb I 11-27 17:52:29    74    74 transport.cpp:357] BlockingConnectionAdapter(192.168.137.17:5555): stopping
+adb I 11-27 17:52:29    74    74 transport.cpp:375] BlockingConnectionAdapter(192.168.137.17:5555): stopped
+adb I 11-27 17:52:29    74    75 transport.cpp:269] BlockingConnectionAdapter(192.168.137.17:5555): destructing
+adb I 11-27 17:52:29    74    75 transport.cpp:349] BlockingConnectionAdapter(192.168.137.17:5555): already stopped
+adb I 11-27 17:52:29    74 44220 transport.cpp:281] 192.168.137.17:5555: read thread spawning
+adb I 11-27 17:52:29    74 44221 transport.cpp:294] 192.168.137.17:5555: write thread spawning
+adb I 11-27 17:52:29    74    74 adb.cpp:108] 192.168.137.17:5555: already offline
+adb I 11-27 17:52:30    74 44220 transport.cpp:285] 192.168.137.17:5555: read failed: Success
+adb I 11-27 17:52:30    74 44220 transport.cpp:698] 192.168.137.17:5555: connection terminated: read failed
+adb I 11-27 17:52:30    74    74 adb.cpp:112] 192.168.137.17:5555: offline
+adb I 11-27 17:52:30    74    74 transport.cpp:785] destroying transport 192.168.137.17:5555
+adb I 11-27 17:52:30    74    74 transport.cpp:357] BlockingConnectionAdapter(192.168.137.17:5555): stopping
+adb I 11-27 17:52:30    74    74 transport.cpp:375] BlockingConnectionAdapter(192.168.137.17:5555): stopped
+adb I 11-27 17:52:30    74    75 transport.cpp:269] BlockingConnectionAdapter(192.168.137.17:5555): destructing
+adb I 11-27 17:52:30    74    75 transport.cpp:349] BlockingConnectionAdapter(192.168.137.17:5555): already stopped
+adb I 11-27 17:52:30    74 44231 transport.cpp:281] 192.168.137.17:5555: read thread spawning
+adb I 11-27 17:52:30    74 44232 transport.cpp:294] 192.168.137.17:5555: write thread spawning
+adb I 11-27 17:52:30    74    74 adb.cpp:108] 192.168.137.17:5555: already offline
+adb I 11-27 17:52:36    74 44238 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:52:36    74 44238 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:52:36    74 44241 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:52:36    74 44241 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:52:36    74 44244 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:52:36    74 44244 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:52:39    74 44231 transport.cpp:285] 192.168.137.17:5555: read failed: Connection reset by peer
+adb I 11-27 17:52:39    74 44231 transport.cpp:698] 192.168.137.17:5555: connection terminated: read failed
+adb I 11-27 17:52:39    74    74 adb.cpp:112] 192.168.137.17:5555: offline
+adb I 11-27 17:52:39    74    74 transport.cpp:785] destroying transport 192.168.137.17:5555
+adb I 11-27 17:52:39    74    74 transport.cpp:357] BlockingConnectionAdapter(192.168.137.17:5555): stopping
+adb I 11-27 17:52:39    74    74 transport.cpp:375] BlockingConnectionAdapter(192.168.137.17:5555): stopped
+adb I 11-27 17:52:39    74    75 transport.cpp:269] BlockingConnectionAdapter(192.168.137.17:5555): destructing
+adb I 11-27 17:52:39    74    75 transport.cpp:349] BlockingConnectionAdapter(192.168.137.17:5555): already stopped
+adb I 11-27 17:52:39    74 44301 transport.cpp:281] 192.168.137.17:5555: read thread spawning
+adb I 11-27 17:52:39    74 44302 transport.cpp:294] 192.168.137.17:5555: write thread spawning
+adb I 11-27 17:52:39    74    74 adb.cpp:108] 192.168.137.17:5555: already offline
+adb I 11-27 17:54:14    74 44301 transport.cpp:285] 192.168.137.17:5555: read failed: Connection reset by peer
+adb I 11-27 17:54:14    74 44301 transport.cpp:698] 192.168.137.17:5555: connection terminated: read failed
+adb I 11-27 17:54:14    74    74 adb.cpp:112] 192.168.137.17:5555: offline
+adb I 11-27 17:54:14    74    74 transport.cpp:785] destroying transport 192.168.137.17:5555
+adb I 11-27 17:54:14    74    74 transport.cpp:357] BlockingConnectionAdapter(192.168.137.17:5555): stopping
+adb I 11-27 17:54:14    74    74 transport.cpp:375] BlockingConnectionAdapter(192.168.137.17:5555): stopped
+adb I 11-27 17:54:14    74    75 transport.cpp:269] BlockingConnectionAdapter(192.168.137.17:5555): destructing
+adb I 11-27 17:54:14    74    75 transport.cpp:349] BlockingConnectionAdapter(192.168.137.17:5555): already stopped
+adb I 11-27 17:54:14    74 44381 transport.cpp:281] 192.168.137.17:5555: read thread spawning
+adb I 11-27 17:54:14    74 44382 transport.cpp:294] 192.168.137.17:5555: write thread spawning
+adb I 11-27 17:54:14    74    74 adb.cpp:108] 192.168.137.17:5555: already offline
+adb I 11-27 17:54:15    74 44381 transport.cpp:285] 192.168.137.17:5555: read failed: Connection reset by peer
+adb I 11-27 17:54:15    74 44381 transport.cpp:698] 192.168.137.17:5555: connection terminated: read failed
+adb I 11-27 17:54:15    74    74 adb.cpp:112] 192.168.137.17:5555: offline
+adb I 11-27 17:54:15    74    74 transport.cpp:785] destroying transport 192.168.137.17:5555
+adb I 11-27 17:54:15    74    74 transport.cpp:357] BlockingConnectionAdapter(192.168.137.17:5555): stopping
+adb I 11-27 17:54:15    74    74 transport.cpp:375] BlockingConnectionAdapter(192.168.137.17:5555): stopped
+adb I 11-27 17:54:16    74    75 transport.cpp:269] BlockingConnectionAdapter(192.168.137.17:5555): destructing
+adb I 11-27 17:54:16    74    75 transport.cpp:349] BlockingConnectionAdapter(192.168.137.17:5555): already stopped
+adb I 11-27 17:54:16    74 44392 transport.cpp:281] 192.168.137.17:5555: read thread spawning
+adb I 11-27 17:54:16    74 44393 transport.cpp:294] 192.168.137.17:5555: write thread spawning
+adb I 11-27 17:54:16    74    74 adb.cpp:108] 192.168.137.17:5555: already offline
+adb I 11-27 17:54:21    74 44399 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:54:21    74 44399 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:54:21    74 44404 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:54:21    74 44404 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:54:21    74 44407 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:54:21    74 44407 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:54:24    74 44392 transport.cpp:285] 192.168.137.17:5555: read failed: Connection reset by peer
+adb I 11-27 17:54:24    74 44392 transport.cpp:698] 192.168.137.17:5555: connection terminated: read failed
+adb I 11-27 17:54:24    74    74 adb.cpp:112] 192.168.137.17:5555: offline
+adb I 11-27 17:54:24    74    74 transport.cpp:785] destroying transport 192.168.137.17:5555
+adb I 11-27 17:54:24    74    74 transport.cpp:357] BlockingConnectionAdapter(192.168.137.17:5555): stopping
+adb I 11-27 17:54:24    74    74 transport.cpp:375] BlockingConnectionAdapter(192.168.137.17:5555): stopped
+adb I 11-27 17:54:24    74    75 transport.cpp:269] BlockingConnectionAdapter(192.168.137.17:5555): destructing
+adb I 11-27 17:54:24    74    75 transport.cpp:349] BlockingConnectionAdapter(192.168.137.17:5555): already stopped
+adb I 11-27 17:54:24    74 44460 transport.cpp:281] 192.168.137.17:5555: read thread spawning
+adb I 11-27 17:54:24    74 44461 transport.cpp:294] 192.168.137.17:5555: write thread spawning
+adb I 11-27 17:54:24    74    74 adb.cpp:108] 192.168.137.17:5555: already offline
+adb I 11-27 17:54:29    74 44460 transport.cpp:285] 192.168.137.17:5555: read failed: Connection reset by peer
+adb I 11-27 17:54:29    74 44460 transport.cpp:698] 192.168.137.17:5555: connection terminated: read failed
+adb I 11-27 17:54:29    74    74 adb.cpp:112] 192.168.137.17:5555: offline
+adb I 11-27 17:54:29    74    74 transport.cpp:785] destroying transport 192.168.137.17:5555
+adb I 11-27 17:54:29    74    74 transport.cpp:357] BlockingConnectionAdapter(192.168.137.17:5555): stopping
+adb I 11-27 17:54:29    74    74 transport.cpp:375] BlockingConnectionAdapter(192.168.137.17:5555): stopped
+adb W 11-27 17:54:29    74    75 network.cpp:147] failed to connect to '192.168.137.17:5555': Connection refused
+adb W 11-27 17:54:29    74    74 sockets.cpp:278] timeout expired while flushing socket, closing
+adb W 11-27 17:54:33    74    74 sockets.cpp:278] timeout expired while flushing socket, closing
+adb I 11-27 17:54:37    74 44494 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:54:37    74 44494 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:54:37    74 44497 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:54:37    74 44497 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:54:37    74 44500 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:54:37    74 44500 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:54:37    74 44503 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:54:37    74 44503 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:54:37    74 44506 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:54:37    74 44506 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:54:37    74 44509 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:54:37    74 44509 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:54:39    74    75 transport.cpp:269] BlockingConnectionAdapter(192.168.137.17:5555): destructing
+adb I 11-27 17:54:39    74    75 transport.cpp:349] BlockingConnectionAdapter(192.168.137.17:5555): already stopped
+adb I 11-27 17:54:39    74 44510 transport.cpp:281] 192.168.137.17:5555: read thread spawning
+adb I 11-27 17:54:39    74 44511 transport.cpp:294] 192.168.137.17:5555: write thread spawning
+adb I 11-27 17:54:39    74    74 adb.cpp:108] 192.168.137.17:5555: already offline
+adb I 11-27 17:54:42    74 44510 transport.cpp:285] 192.168.137.17:5555: read failed: Connection reset by peer
+adb I 11-27 17:54:42    74 44510 transport.cpp:698] 192.168.137.17:5555: connection terminated: read failed
+adb I 11-27 17:54:42    74    74 adb.cpp:112] 192.168.137.17:5555: offline
+adb I 11-27 17:54:42    74    74 transport.cpp:785] destroying transport 192.168.137.17:5555
+adb I 11-27 17:54:42    74    74 transport.cpp:357] BlockingConnectionAdapter(192.168.137.17:5555): stopping
+adb I 11-27 17:54:42    74    74 transport.cpp:375] BlockingConnectionAdapter(192.168.137.17:5555): stopped
+adb I 11-27 17:54:43    74    75 transport.cpp:269] BlockingConnectionAdapter(192.168.137.17:5555): destructing
+adb I 11-27 17:54:43    74    75 transport.cpp:349] BlockingConnectionAdapter(192.168.137.17:5555): already stopped
+adb I 11-27 17:54:43    74 44522 transport.cpp:281] 192.168.137.17:5555: read thread spawning
+adb I 11-27 17:54:43    74 44523 transport.cpp:294] 192.168.137.17:5555: write thread spawning
+adb I 11-27 17:54:43    74    74 adb.cpp:108] 192.168.137.17:5555: already offline
+adb I 11-27 17:54:45    74 44522 transport.cpp:285] 192.168.137.17:5555: read failed: Success
+adb I 11-27 17:54:45    74 44522 transport.cpp:698] 192.168.137.17:5555: connection terminated: read failed
+adb I 11-27 17:54:45    74    74 adb.cpp:112] 192.168.137.17:5555: offline
+adb I 11-27 17:54:45    74    74 transport.cpp:785] destroying transport 192.168.137.17:5555
+adb I 11-27 17:54:45    74    74 transport.cpp:357] BlockingConnectionAdapter(192.168.137.17:5555): stopping
+adb I 11-27 17:54:45    74    74 transport.cpp:375] BlockingConnectionAdapter(192.168.137.17:5555): stopped
+adb W 11-27 17:54:45    74    75 network.cpp:147] failed to connect to '192.168.137.17:5555': Connection refused
+adb W 11-27 17:54:46    74    74 sockets.cpp:278] timeout expired while flushing socket, closing
+adb W 11-27 17:54:49    74    74 sockets.cpp:278] timeout expired while flushing socket, closing
+adb I 11-27 17:54:53    74 44541 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:54:53    74 44541 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:54:53    74 44544 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:54:53    74 44544 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:54:53    74 44547 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:54:53    74 44547 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:54:53    74 44550 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:54:53    74 44550 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:54:53    74 44553 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:54:53    74 44553 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:54:53    74 44556 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:54:53    74 44556 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:54:55    74    75 transport.cpp:269] BlockingConnectionAdapter(192.168.137.17:5555): destructing
+adb I 11-27 17:54:55    74    75 transport.cpp:349] BlockingConnectionAdapter(192.168.137.17:5555): already stopped
+adb I 11-27 17:54:55    74 44560 transport.cpp:294] 192.168.137.17:5555: write thread spawning
+adb I 11-27 17:54:55    74 44559 transport.cpp:281] 192.168.137.17:5555: read thread spawning
+adb I 11-27 17:54:55    74    74 adb.cpp:108] 192.168.137.17:5555: already offline
+adb I 11-27 17:54:59    74 44559 transport.cpp:285] 192.168.137.17:5555: read failed: Connection reset by peer
+adb I 11-27 17:54:59    74 44559 transport.cpp:698] 192.168.137.17:5555: connection terminated: read failed
+adb I 11-27 17:54:59    74    74 adb.cpp:112] 192.168.137.17:5555: offline
+adb I 11-27 17:54:59    74    74 transport.cpp:785] destroying transport 192.168.137.17:5555
+adb I 11-27 17:54:59    74    74 transport.cpp:357] BlockingConnectionAdapter(192.168.137.17:5555): stopping
+adb I 11-27 17:54:59    74    74 transport.cpp:375] BlockingConnectionAdapter(192.168.137.17:5555): stopped
+adb I 11-27 17:54:59    74    75 transport.cpp:269] BlockingConnectionAdapter(192.168.137.17:5555): destructing
+adb I 11-27 17:54:59    74    75 transport.cpp:349] BlockingConnectionAdapter(192.168.137.17:5555): already stopped
+adb I 11-27 17:54:59    74 44569 transport.cpp:281] 192.168.137.17:5555: read thread spawning
+adb I 11-27 17:54:59    74 44570 transport.cpp:294] 192.168.137.17:5555: write thread spawning
+adb I 11-27 17:54:59    74    74 adb.cpp:108] 192.168.137.17:5555: already offline
+adb I 11-27 17:55:02    74 44569 transport.cpp:285] 192.168.137.17:5555: read failed: Connection reset by peer
+adb I 11-27 17:55:02    74 44569 transport.cpp:698] 192.168.137.17:5555: connection terminated: read failed
+adb I 11-27 17:55:02    74    74 adb.cpp:112] 192.168.137.17:5555: offline
+adb I 11-27 17:55:02    74    74 transport.cpp:785] destroying transport 192.168.137.17:5555
+adb I 11-27 17:55:02    74    74 transport.cpp:357] BlockingConnectionAdapter(192.168.137.17:5555): stopping
+adb I 11-27 17:55:02    74    74 transport.cpp:375] BlockingConnectionAdapter(192.168.137.17:5555): stopped
+adb W 11-27 17:55:02    74    75 network.cpp:147] failed to connect to '192.168.137.17:5555': Connection refused
+adb W 11-27 17:55:03    74    74 sockets.cpp:278] timeout expired while flushing socket, closing
+adb W 11-27 17:55:06    74    74 sockets.cpp:278] timeout expired while flushing socket, closing
+adb I 11-27 17:55:10    74 44590 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:55:10    74 44590 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:55:10    74 44593 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:55:10    74 44593 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:55:10    74 44596 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:55:10    74 44596 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:55:10    74 44599 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:55:10    74 44599 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:55:10    74 44602 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:55:10    74 44602 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:55:10    74 44605 transport.cpp:269] BlockingConnectionAdapter(): destructing
+adb I 11-27 17:55:10    74 44605 transport.cpp:344] BlockingConnectionAdapter(): not started
+adb I 11-27 17:55:12    74    75 transport.cpp:269] BlockingConnectionAdapter(192.168.137.17:5555): destructing
+adb I 11-27 17:55:12    74    75 transport.cpp:349] BlockingConnectionAdapter(192.168.137.17:5555): already stopped
+adb I 11-27 17:55:12    74 44608 transport.cpp:281] 192.168.137.17:5555: read thread spawning
+adb I 11-27 17:55:12    74 44609 transport.cpp:294] 192.168.137.17:5555: write thread spawning
+adb I 11-27 17:55:12    74    74 adb.cpp:108] 192.168.137.17:5555: already offline
+adb I 11-27 17:55:16    74 44608 transport.cpp:285] 192.168.137.17:5555: read failed: Connection reset by peer
+adb I 11-27 17:55:16    74 44608 transport.cpp:698] 192.168.137.17:5555: connection terminated: read failed
+adb I 11-27 17:55:16    74    74 adb.cpp:112] 192.168.137.17:5555: offline
+adb I 11-27 17:55:16    74    74 transport.cpp:785] destroying transport 192.168.137.17:5555
+adb I 11-27 17:55:16    74    74 transport.cpp:357] BlockingConnectionAdapter(192.168.137.17:5555): stopping
+adb I 11-27 17:55:16    74    74 transport.cpp:375] BlockingConnectionAdapter(192.168.137.17:5555): stopped
+adb I 11-27 17:55:16    74    75 transport.cpp:269] BlockingConnectionAdapter(192.168.137.17:5555): destructing
+adb I 11-27 17:55:16    74    75 transport.cpp:349] BlockingConnectionAdapter(192.168.137.17:5555): already stopped
+adb I 11-27 17:55:16    74 44618 transport.cpp:281] 192.168.137.17:5555: read thread spawning
+adb I 11-27 17:55:16    74 44619 transport.cpp:294] 192.168.137.17:5555: write thread spawning
+adb I 11-27 17:55:16    74    74 adb.cpp:108] 192.168.137.17:5555: already offline
